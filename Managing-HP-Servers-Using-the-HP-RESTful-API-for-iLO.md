@@ -124,30 +124,34 @@
 [Related information]: https://github.com/myproject/wiki/Home
 [Documentation feedback]: https://github.com/myproject/wiki/Home
 
-4 Contents
-1 Introduction
-The HP RESTful API for iLO 4 and Moonshot iLO Chassis Management Module is a programming
+
+# 1 Introduction
+The HP RESTful API for iLO 4 and iLO Chassis Management Module is a programming
 interface enabling state-of-the-art server management. This document contains helpful information
 about how to interact with the HP RESTful API. The HP RESTful API uses the basic HTTP operations
 (GET, PUT, POST, DELETE, and PATCH) to submit or return a JSON formatted resource to or from
 a URI on iLO 4 or Moonshot iLO Chassis Management Module.
+
 With modern scripting languages, you can easily write simple REST clients for RESTful APIs. Most
 languages, like Python, can transform JSON into internal-data structures, like dictionaries, allowing
 for easy access to data. This enables you to write custom code directly to the HP RESTful API,
 instead of using intermediate tools such as HP’s HPQLOCFG or CONREP.
+
 This document has been updated with examples from iLO 4 version 2.30 firmware.
-5
-2 Redfish 1.0 conformance
+
+# 2 Redfish 1.0 Conformance
 The HP RESTful API was first released with iLO 4 2.00 on HP Gen9 servers. The HP RESTful API
 also functioned as the starting point for the new Redfish 1.0 DMTF standard (see http://
 www.dmtf.org/standards/redfish).
+
 Since the introduction of the HP RESTful API, a number of changes were introduced into the Redfish
 standard by the DMTF SPMF members. At a high level, the changes include:
-• Use of OData annotations throughout the data to communicate meta-data
-• Revision of Error structures
-• Removal or Rename of certain JSON properties
-• Use of different collection schema
-• Use of a different set of entry-point URIs (/redfish/v1/ vs. /rest/v1)
+* Use of OData annotations throughout the data to communicate meta-data
+* Revision of Error structures
+* Removal or Rename of certain JSON properties
+* Use of different collection schema
+* Use of a different set of entry-point URIs (/redfish/v1/ vs. /rest/v1)
+
 iLO 4 2.30 is Redfish 1.0 conformant while remaining backward compatible with the existing HP
 RESTful API. Moving forward, the HP RESTful API will become the iLO 4 enhanced implementation
 of Redfish. While conforming to the Redfish 1.0 standard, the HP RESTful API is extended with
