@@ -1,85 +1,129 @@
-API
-Abstract
-This guide describes how to get started using the HP RESTful API for iLO 4 and Moonshot iLO Chassis Management Module
-to mange HP servers.
-HP Part Number: 795538-004
-Published: October 2015
-Edition: 1
-© Copyright 2015 Hewlett-Packard Development Company, L.P.
-Confidential computer software. Valid license from HP required for possession, use or copying. Consistent with FAR 12.211 and 12.212, Commercial
-Computer Software, Computer Software Documentation, and Technical Data for Commercial Items are licensed to the U.S. Government under
-vendor's standard commercial license.
-The information contained herein is subject to change without notice. The only warranties for HP products and services are set forth in the express
-warranty statements accompanying such products and services. Nothing herein should be construed as constituting an additional warranty. HP shall
-not be liable for technical or editorial errors or omissions contained herein.
-Acknowledgments
-Microsoft® and Windows® are trademarks of the Microsoft group of companies.
-Google Inc.© All rights reserved. Google™ is a trademark of Google Inc.
-Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.
-Contents
-1 Introduction...............................................................................................5
-2 Redfish 1.0 conformance.............................................................................6
-3 Learning about REST APIs architected using HATEOAS....................................7
-Key benefits of the HP RESTful API...............................................................................................7
-Resource operations..................................................................................................................7
-Return codes............................................................................................................................8
-4 Get started using the HP RESTful API.............................................................9
-HP RESTful Interface Tool and Python Examples............................................................................9
-Perform your first REST API operation...........................................................................................9
-Using CURL.......................................................................................................................10
-HTTP response headers.......................................................................................................10
-Root JSON object..............................................................................................................11
-Type and resource version..............................................................................................12
-HP OneView Information................................................................................................12
-Links............................................................................................................................12
-Navigating the data model............................................................................................12
-Basic Authentication................................................................................................................14
-Session management..............................................................................................................15
-Navigating the data model......................................................................................................16
-Collections........................................................................................................................16
-Computer system................................................................................................................18
-Chassis............................................................................................................................18
-Manager..........................................................................................................................19
-Schemas...............................................................................................................................19
-Finding message registries and schema................................................................................19
-Offline .zip file in HP Service Pack for ProLiant..................................................................19
-Handling Schema Version: Forward and backward compatibility.............................................20
-5 Examples using the HP RESTful API for iLO...................................................21
-Accessing the HP RESTful API for iLO using Python......................................................................21
-BIOS.....................................................................................................................................21
-About BIOS.......................................................................................................................21
-Changing settings and understanding SettingsResults.........................................................22
-Reading BIOS Defaults...................................................................................................22
-Attribute registry...........................................................................................................23
-Update the BIOS passwords example...................................................................................26
-Update the BIOS settings example.......................................................................................26
-Enable BIOS UEFI Secure Boot example................................................................................27
-Revert BIOS UEFI settings to default example.........................................................................27
-Configure the iSCSI Software Initiator example......................................................................28
-Boot settings..........................................................................................................................29
-UEFI boot structured name string..........................................................................................30
-Change UEFI boot order example........................................................................................32
-BIOS administrator password considerations.........................................................................33
-Reset all BIOS and boot order settings to factory defaults .......................................................33
-Power...................................................................................................................................33
-Reset a server example.......................................................................................................33
-Contents 3
-6 Error messages and registries in the HP RESTful API for iLO............................35
-7 Creating clients and avoiding incorrect assumptions......................................36
-8 RESTful Events and the Event Service...........................................................38
-Subscribing for Events.............................................................................................................38
-9 Troubleshooting........................................................................................40
-Resetting the HP RESTful API.....................................................................................................40
-10 HP RESTful API functionality for Gen9 servers..............................................42
-11 Support and other resources.....................................................................44
-Information to collect before you contact HP...............................................................................44
-How to contact HP..................................................................................................................44
-Software Technical Support and Update Service.........................................................................44
-How to use Software Technical Support and Update Service....................................................44
-HP Support Center..................................................................................................................44
-HP authorized resellers............................................................................................................45
-Related information.................................................................................................................45
-12 Documentation feedback.........................................................................46
+# Contents
+* [Introduction][introduction]
+* [Redfish 1.0][redfish 1.0]
+* [Learning about REST APIs architected using HATEOAS][Learning about REST APIs architected using HATEOAS]
+* [Key benefits of the HP RESTful API][Key benefits of the HP RESTful API]
+* [Resource Operations][Resource Operations]
+* [Return codes][Return codes]
+* [HP RESTful Interface Tool and Python Examples][HP RESTful Interface Tool and Python Examples]
+* [Perform your first REST API operation][Perform your first REST API operation]
+* [Using CURL][Using CURL]
+* [HTTP response headers][HTTP response headers]
+* [Root JSON object][Root JSON object]
+* [Type and resource version][Type and resource version]
+* [HP OneView Information][HP OneView Information]
+* [Links][Links]
+* [Navigating the data model][Navigating the data model]
+* [Basic Authentication][Basic Authentication]
+* [Session management][Session management]
+* [Navigating the data model][Navigating the data model]
+* [Collections][Collections]
+* [Computer System][Computer System]
+* [Chassis][Chassis]
+* [Manager][Manager]
+* [Schemas][Schemas]
+* [Finding message registries and schema][Finding message registries and schema]
+* [Offline .zip file in HP Service Pack for ProLiant][Offline .zip file in HP Service Pack for ProLiant]
+* [5 Examples using the HP RESTful API for iLO][5 Examples using the HP RESTful API for iLO]
+* [Accessing the HP RESTful API for iLO using Python][Accessing the HP RESTful API for iLO using Python]
+* [BIOS][BIOS]
+* [About BIOS][About BIOS]
+* [Changing settings and understanding Settings Results][Changing settings and understanding Settings Results]
+* [Reading BIOS Defaults][Reading BIOS Defaults]
+* [Attribute registry][Attribute registry]
+* [Update the BIOS Password Example][Update the BIOS Password Example]
+* [Update the BIOS Settings Example][Update the BIOS Settings Example]
+* [Enable BIOS UEFI Secure Boot example][Enable BIOS UEFI Secure Boot example]
+* [Revert BIOS UEFI settings to default example][Revert BIOS UEFI settings to default example]
+* [Configure the iSCSI Software Initiator example][Configure the iSCSI Software Initiator example]
+* [Boot Settings][Boot Settings]
+* [UEFI boot structured name string][UEFI boot structured name string]
+* [Change UEFI boot order example][Change UEFI boot order example]
+* [BIOS administrator password considerations][BIOS administrator password considerations]
+* [Reset all BIOS and boot order settings to factory defaults][Reset all BIOS and boot order settings to factory defaults]
+* [Power][Power]
+* [Reset a Server Example][Reset a Server Example]
+* [Error messages and registries in the HP RESTful API for iLO][Error messages and registries in the HP RESTful API for iLO]
+* [Creating clients and avoiding incorrect assumptions][Creating clients and avoiding incorrect assumptions]
+* [RESTful Events and the Event Service][RESTful Events and the Event Service]
+* [Subscribing for Events][Subscribing for Events]
+* [Troubleshooting][Troubleshooting]
+* [Resetting the HP RESTful API][Resetting the HP RESTful API]
+* [HP RESTful API functionality for Gen9 servers][HP RESTful API functionality for Gen9 servers]
+* [Support and other resources][Support and other resources]
+* [Information to collect before you contact HP][Information to collect before you contact HP]
+* [How to contact HP][How to contact HP]
+* [Software Technical Support and Update Service][Software Technical Support and Update Service]
+* [How to use Software Technical Support and Update Service][How to use Software Technical Support and Update Service]
+* [HP Support Center][HP Support Center]
+* [HP authorized resellers][HP authorized resellers]
+* [Related information][Related information]
+* [Documentation feedback][Documentation feedback]
+
+
+[introduction]: https://github.com/myproject/wiki/Home
+[redfish 1.0]: https://github.com/myproject/wiki/Technical-documentation
+[Learning about REST APIs architected using HATEOAS]: https://github.com/myproject/wiki/User-manual
+[Key benefits of the HP RESTful API]: https://github.com/myproject/wiki/Home
+[Resource Operations]: https://github.com/myproject/wiki/User-manual
+[Return codes]: https://github.com/myproject/wiki/User-manual
+[Get started using the HP RESTful API]: https://github.com/myproject/wiki/User-manual
+[HP RESTful Interface Tool and Python Examples]: https://github.com/myproject/wiki/User-manual
+[Perform your first REST API operation]: https://github.com/myproject/wiki/User-manual
+[Using CURL]: https://github.com/myproject/wiki/User-manual
+[HTTP response headers]: https://github.com/myproject/wiki/User-manual
+[Root JSON object]: https://github.com/myproject/wiki/User-manual
+[Type and resource version]: https://github.com/myproject/wiki/User-manual
+[HP OneView Information]: https://github.com/myproject/wiki/User-manual
+[Links]: https://github.com/myproject/wiki/Home
+[Navigating the data model]: https://github.com/myproject/wiki/Home
+[Basic Authentication]: https://github.com/myproject/wiki/Home
+[Session management]: https://github.com/myproject/wiki/Home
+[Navigating the data model]: https://github.com/myproject/wiki/Home
+[Collections]: https://github.com/myproject/wiki/Home
+[Computer System]: https://github.com/myproject/wiki/Home
+[Chassis]: https://github.com/myproject/wiki/Home
+[Manager]: https://github.com/myproject/wiki/Home
+[Schemas]: https://github.com/myproject/wiki/Home
+[Finding message registries and schema]: https://github.com/myproject/wiki/Home
+[Offline .zip file in HP Service Pack for ProLiant]: https://github.com/myproject/wiki/Home
+[Handling Schema Version: Forward and backward compatibilit]: https://github.com/myproject/wiki/Home
+[5 Examples using the HP RESTful API for iLO]: https://github.com/myproject/wiki/Ho
+[Accessing the HP RESTful API for iLO using Python]: https://github.com/myproject/wiki/Home
+[BIOS]: https://github.com/myproject/wiki/Home
+[About BIOS]: https://github.com/myproject/wiki/Home
+[Changing settings and understanding Settings Results]: https://github.com/myproject/wiki/Home
+[Reading BIOS Defaults]: https://github.com/myproject/wiki/Home
+[Attribute registry]: https://github.com/myproject/wiki/Home
+[Update the BIOS Passwords Example]: https://github.com/myproject/wiki/Home
+[Update the BIOS Settings Example]: https://github.com/myproject/wiki/Home
+[Enable BIOS UEFI Secure Boot example]: https://github.com/myproject/wiki/Home
+[Revert BIOS UEFI settings to default example]: https://github.com/myproject/wiki/Home
+[Configure the iSCSI Software Initiator example]: https://github.com/myproject/wiki/Home
+[Boot Settings]: https://github.com/myproject/wiki/Home
+[UEFI boot structured name string]: https://github.com/myproject/wiki/Home
+[Change UEFI boot order example]: https://github.com/myproject/wiki/Home
+[BIOS administrator password considerations]: https://github.com/myproject/wiki/Home
+[Reset all BIOS and boot order settings to factory defaults]: https://github.com/myproject/wiki/Home
+[Power]: https://github.com/myproject/wiki/Home
+[Reset a Server Example]: https://github.com/myproject/wiki/Home
+[Error messages and registries in the HP RESTful API for iLO]: https://github.com/myproject/wiki/Home
+[Creating clients and avoiding incorrect assumptions]: https://github.com/myproject/wiki/Home
+[RESTful Events and the Event Service]: https://github.com/myproject/wiki/Home
+[Subscribing for Events]: https://github.com/myproject/wiki/Home
+[Troubleshooting]: https://github.com/myproject/wiki/Home
+[Resetting the HP RESTful API]: https://github.com/myproject/wiki/Home
+[HP RESTful API functionality for Gen9 servers]: https://github.com/myproject/wiki/Home
+[Support and other resources]: https://github.com/myproject/wiki/Home
+[Information to collect before you contact HP]: https://github.com/myproject/wiki/Home
+[How to contact HP]: https://github.com/myproject/wiki/Home
+[Software Technical Support and Update Service]: https://github.com/myproject/wiki/Home
+[How to use Software Technical Support and Update Service]: https://github.com/myproject/wiki/Home
+[HP Support Center]: https://github.com/myproject/wiki/Home
+[HP authorized resellers]: https://github.com/myproject/wiki/Home
+[Related information]: https://github.com/myproject/wiki/Home
+[Documentation feedback]: https://github.com/myproject/wiki/Home
+
 4 Contents
 1 Introduction
 The HP RESTful API for iLO 4 and Moonshot iLO Chassis Management Module is a programming
