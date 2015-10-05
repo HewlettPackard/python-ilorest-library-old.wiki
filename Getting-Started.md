@@ -468,10 +468,11 @@ This is a link into the iLO 4 or Moonshot iLO Chassis Management Module itself f
 tasks traditionally done with RIBCL. For example, network settings, license administration, and iLO
 firmware management.
 The collection of Chassis is documented to be /rest/v1/Managers.
-Basic Authentication
+
+## Basic Authentication
 The following shows the error displayed on GET /rest/v1/Systems when no authentication
 is attempted:
-A Look at ExtendedError/ExtendedInfo Responses
+### A Look at ExtendedError/ExtendedInfo Responses
 {
 "@odata.type": "#ExtendedInfo.ExtendedInfo",
 "Messages": [
@@ -490,16 +491,17 @@ A Look at ExtendedError/ExtendedInfo Responses
 "message": "A general error has occurred. See ExtendedInfo for more information."
 }
 }
-Redfish: The above response is the combination of compatibility and Redfish response. The Redfish properties are
-highlighted. If the request includes the OData-Version header, the non-Redfish properties will be hidden. Also, the
-response is compatibility type “ExtendedError”, but is Redfish type “ExtendedInfo”.
+**Redfish:** The above response is the combination of compatibility and Redfish response. The Redfish properties are highlighted. If the request includes the OData-Version header, the non-Redfish properties will be hidden. Also, the response is compatibility type “ExtendedError”, but is Redfish type “ExtendedInfo”.
+
 To add Basic Authentication in Postman:
-1. Click the Basic Auth tab.
-2. Enter the Username and Password.
-3. Click Refresh headers.
-This generates the Basic Authentication Base64 hash.
-4. Click Send.
-14 Get started using the HP RESTful API
+1. Click the **Basic Auth** tab.
+2. Enter the **Username** and **Password**.
+3. Click **Refresh** headers.
+**Result:** This generates the Basic Authentication Base64 hash.
+4. Click **Send**.
+
+**ADD IMAGE**
+
 To add Basic Authentication to a CURL command line, add the following parameter:
 -u username:password
 For example:
