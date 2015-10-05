@@ -274,6 +274,7 @@ use iLO should be configured to use a user-supplied certificate and this option 
 Notice also that we use the –L option to force CURL to follow HTTP redirect responses. If iLO
 changes URI locations for various items, it can indicate to the client where the new location is and
 automatically follow the new link.
+
 _> curl https://myilo/rest/v1 -i --insecure -L_
 _-i returns HTTP response headers, --insecure bypasses TLS/SSL certification verification, -L follows redirects_
 _{"@odata.context":"/redfish/v1/metadata#ServiceRoot","@odata.id":"/redfish/v1/","@odata.type":"#ServiceRoot.1.0.0.ServiceRoot","Id":"v1","Name":"HP RESTful Root Service","Oem":{},"ServiceVersion":"0.9.5","Time":"2014-08-05T13:12:02Z","Type":"ServiceRoot.1.0.0", "UUID":"627490fe-bded-5d10-8176-0af0927c690e","links":{"AccountService":{"href":"/rest/v1/AccountService"},"Chassis":{"href":"/rest/v1/Chassis"},"EventService":{"href":"/rest/v1/EventService"},"JSONSchema":{"href":"/rest/v1/Schemas"},"Managers":{"href":"/rest/v1/Managers"},_
@@ -286,7 +287,7 @@ The first lines are the response HTTP headers identifying the content. Following
 response in compressed form. Even though it looks messy, JSON is highly structured and can be
 “pretty-printed” into easy to read documents.
 
-Z:\Wiki Graphics
+**Z:\Wiki Graphics**
 
 The first detail to notice is a couple of the response headers. The ETag header is a digest of the
 JSON content. ETag handing is an advanced topic, so we will ignore it for now, except to say
@@ -349,6 +350,7 @@ Here is the full version of the above JSON response (edited for length):
 }
 }
 }
+
 In JSON, there is no strong ordering of property names, so iLO may return JSON properties in
 any order. Likewise, iLO cannot assume the order of properties in any submitted JSON. This is
 why the best scripting data structure for a RESTful client is a dictionary: a simple set of unordered
@@ -357,12 +359,12 @@ key/value pairs. This lack of ordering is also the reason you see embedded struc
 aesthetically pleasing to view, and helps avoid property name conflicts or ridiculously long property
 names. It also allows us to use identical blocks of JSON in many places in the data model, like
 status.
-Perform your first REST API operation 11
-Type and resource version
+
+### Type and resource version
 Notice that the JSON response has a property named Type with a value of
 “ServiceRoot.1.0.0”. Type is very important in the HP RESTful API. It is the key to understanding
 what all of the other properties in the object mean. Resources that have the same type follow the
-same schema definition (meaning that like-named properties mean the same thing.)
+same _schema definition _(meaning that like-named properties mean the same thing.)
 Type includes a name (“ServiceRoot”) as well as version information (“1.0.0”). Version
 information is formatted as major.minor.errata. Future iLO firmware releases will certainly
 expand the data included in its various resources, so as a client, you should be prepared to see
@@ -375,21 +377,23 @@ major version is 0. However, as of iLO 4 2.30 many types are transitioning to ve
 have maintained backward compatibility with previous versions of iLO 4, so this type changes
 from 0 to 1 do not indicate breaking changes in this case but a maturing of the HP RESTful API
 data model.
-Redfish: In Redfish, Type has been replaced with @odata.type. In a few cases, the type name string changed as
-well (e.g. PowerMetrics is now simply Power). Note that if you include the OData-Version header specified in the
-Redfish specification, you will not see a Type property in the response but only the @odata.type. Without this header
-you will see both. In the future when iLO removes non-Redfish content, Type will be removed leaving @odata.type
-as the type indicator.
-HP OneView Information
+
+_Redfish: In Redfish, Type has been replaced with @odata.type. In a few cases, the type name string changed as_
+_well (e.g. PowerMetrics is now simply Power). Note that if you include the OData-Version header specified in the_
+_Redfish specification, you will not see a Type property in the response but only the @odata.type. Without this header you will see both. In the future when iLO removes non-Redfish content, Type will be removed leaving @odata.type as the type indicator._
+
+## HP OneView Information
 If the server is managed by HP OneView, information about the HP OneView instance is included
 in this root resource. See the property at JSON pointer path
 /rest/v1#/Oem/Hp/Manager/0/IPManager. The content of this sub-object includes a reference
 back to the HP OneView server.
-NOTE: If the server is managed by HP OneView, many of the settings are specifically configured
+
+**NOTE: **If the server is managed by HP OneView, many of the settings are specifically configured
 for HP OneView use. Use care in modifying any properties in the HP RESTful API directly when
 the server is managed by HP OneView as it might result in the server being out of sync with HP
 OneView’s view of the system for some time.
-Links
+
+## Links
 Finally, let’s take a look at the links property. In the HP RESTful API, the navigation of the data is
 included in the data itself, not in the spec, and can therefore adapt as needed to different servers
 over time without the specification changes. This is called a hypermedia API where the navigation
@@ -398,7 +402,8 @@ resources. Inside the links objects are various defined relationship types, like
 Chassis, or Sessions. Each of these contain a property called href that is the URI of the related
 resource. A relationship type (for example, Systems) distinguishes the various links by what they
 navigate to. For instance, Systems navigates to a collection of ComputerSystem resources.
-Navigating the data model
+
+## Navigating the data model
 The HP RESTful API does not define all of the URIs to various items, like temperatures or power
 supplies on a server. You cannot assume the BIOS version information is always at a particular
 URI. This is more complex for the client, but is necessary to make sure the data model can change
@@ -406,7 +411,6 @@ to accommodate various future server architectures without requiring specificati
 example, if the BIOS version is at /rest/v1/Systems/1, and a client assumed it is always
 there, the client would then break when the interface is implemented on a Moonshot with 180
 compute nodes, each with its own BIOS version. Defining pointers to specific features in the
-12 Get started using the HP RESTful API
 specification makes the HP RESTful API too rigid. For this reason, only a select few URIs are published
 and guaranteed to be stable starting points. Client code must not assume anything about the URIs
 that you see in the data model. You must treat them as opaque strings or your client will not
@@ -414,36 +418,37 @@ interoperate with other implementations of the HP RESTful API.
 Do not hardcode URI parsing templates in your client. Instead, you should start at /rest/v1 or one
 of the fixed entry point URIs below and crawl the data model using the defined relationship types
 and find instances of types that interest you.
-Redfish: Redfish uses the @odata.id property to indicate a link to another resource. These links may be in a “Links”
-section (for related resources) or in the root object itself (for child resources.) Note that Redfish uses a “Links” (capital
-L) vs. “links” for the compatibility HP RESTful API. iLO will render either Links or links based upon the presence
-or absence of the OData-Version HTTP header in the request.
-Fixed Entry Point URIs in the Data Model
+
+_**Redfish:** Redfish uses the @odata.id property to indicate a link to another resource. These links may be in a “Links” section (for related resources) or in the root object itself (for child resources.) Note that Redfish uses a “Links” (capital L) vs. “links” for the compatibility HP RESTful API. iLO will render either Links or links based upon the presence or absence of the OData-Version HTTP header in the request._
+
+## Fixed Entry Point URIs in the Data Model
 The following URIs are fixed in the data model and client software may start with any of these as
 it accesses the HP RESTful API.
-• /rest/v1
-The root resource.
-• /rest/v1/Systems
-The collection of compute nodes.
-• /rest/v1/Chassis
-The collection of chassis.
-• /rest/v1/Managers
-The collection of management processors (iLO).
-• /rest/v1/Sessions
-The Session management API.
-• /rest/v1/Registries
-The collection of Registries.
-• /rest/v1/Schemas
-The collection of Schema.
+* /rest/v1
+  The root resource.
+* /rest/v1/Systems
+  The collection of compute nodes.
+* /rest/v1/Chassis
+  The collection of chassis.
+* /rest/v1/Managers
+  The collection of management processors (iLO).
+* /rest/v1/Sessions
+  The Session management API.
+* /rest/v1/Registries
+  The collection of Registries.
+*/rest/v1/Schemas
+  The collection of Schema.
 Let’s look at some of the links:
-Systems
+
+### Systems
 This is a link to the system node collection. Systems are compute nodes (the terminology came from
 DMTF) with, for example, CPUs, memory, expansion slots, power management, and BIOS version.
 A DL or BL server has a single compute node in the Systems collection while Moonshot might have
 up to 180 items in the collection.
 You should think of the System link as your portal into the logical view of the server or servers. The
 collection of Systems is documented to be /rest/v1/Systems.
-Chassis
+
+### Chassis
 This is the physical view. A Chassis should be thought of as a physical container. The Chassis
 relationship type is a link to the collection of Chassis. On a ProLiant DL/ML/BL server, this will
 be a collection of one chassis. A Moonshot Chassis collection might include the cartridges, as
