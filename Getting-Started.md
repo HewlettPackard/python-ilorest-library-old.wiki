@@ -1,3 +1,5 @@
+# Managing HP Servers Using the HP RESTful API for ILO
+
 # Contents
 * [Introduction][introduction]
 * [Redfish 1.0][redfish 1.0]
