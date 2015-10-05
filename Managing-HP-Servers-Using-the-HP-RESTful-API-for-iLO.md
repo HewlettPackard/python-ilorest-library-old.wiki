@@ -178,7 +178,8 @@ hardcode this simple URL and design the script to discover the REST API URLs tha
 complete a task. To learn more about REST and HATEOAS concepts, see:
 * http://en.wikipedia.org/wiki/Representational_state_transfer 
 * http://en.wikipedia.org/wiki/HATEOAS
-Key benefits of the HP RESTful API
+
+## Key benefits of the HP RESTful API
 The HP RESTful API is becoming the main management interface for iLO 4 and Moonshot iLO
 Chassis Management Module-based HP servers. Its feature set will become larger than the existing
 iLO XML API (RIBCL) and IPMI interfaces. Using the HP RESTful API, you can take full inventory of
@@ -195,30 +196,27 @@ server architectures. The same data model works for traditional rack-mount serve
 as newer types of systems like Moonshot. This advantage comes because the data model is designed
 to self-describe the service’s capabilities to the client and has room for flexibility designed in from
 the start.
-Resource operations
-Operation HTTP Verb Description
-Creates a new resource or invokes a custom action. A synchronous
-POST returns the newly created resource.
-POST resource URI (payload =
-resource data)
-Create
-Read GET resource URI Returns the requested resource representation.
-Updates an existing resource. You can only PATCH properties that are
-marked readonly = false in the schema.
-PATCH or PUT resource URI
-(payload = update data)
-Update
-Delete DELETE resource URI Deletes the specified resource.
-Key benefits of the HP RESTful API 7
-Return codes
-Return code Description
-2xx Successful operation.
-4xx Client-side error with error message returned.
-5xx iLO error with error message returned.
-NOTE: If an error occurs, indicated by a return code 4xx or 5xx, an ExtendedError JSON
+## Resource operations
+
+| Operation  | HTTP Verb  | Description |
+| :------------ |:---------------:| -----:|
+| create      | POST resource URI (payload = resource data) | Creates a new resource or invokes a custom action. A synchronous POST returns the newly created resource. |
+| read      | GET Resource URI        |   Returns the requested resource representation. |
+| update | PATCH or PUT resource URI (payload = update data)        |    Updates an existing resource. You can only PATCH properties that are marked readonly = false in the schema. |
+| Delete | DELETE resource URI        |    Deletes the specified resource. |
+
+## Return codes
+
+Return code  | Description
+------------- | -------------
+2xx  | Successful operation
+4xx  | Client-side error with error message returned
+5xx  | iLO error with error message returned
+
+**NOTE:** If an error occurs, indicated by a return code 4xx or 5xx, an ExtendedError JSON
 response is returned. The expected resource is not returned.
-8 Learning about REST APIs architected using HATEOAS
-4 Get started using the HP RESTful API
+
+# 4 Get started using the HP RESTful API
 The HP RESTful API for iLO is available on HP ProLiant Gen9 servers running iLO 4 2.00 or later
 with the iLO Standard license, although some features in the data might not be available without
 an Advanced license. The HP RESTful API for Moonshot iLO Chassis Management Module is
