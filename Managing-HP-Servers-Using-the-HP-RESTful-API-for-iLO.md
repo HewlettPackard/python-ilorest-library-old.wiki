@@ -159,12 +159,13 @@ HP-specific features such as BIOS configuration. You should plan to update your 
 confirm to the Redfish standard. iLO will eventually remove any properties that do not match the
 Redfish schema definitions (while preserving the OEM extensions.)
 iLO 4 2.30 achieves Redfish 1.0 conformance and backward compatibility by:
+
 1. Mirroring the resource model at both /redfish/v1/ and /rest/v1.
 2. Returning both compatibility and Redfish properties by default.
 3. Returning only Redfish conformant properties (with HP extensions) if the Redfish-required OData
 header is included in the request (OData-Version: 4.0).
-6 Redfish 1.0 conformance
-3 Learning about REST APIs architected using HATEOAS
+
+# 3 Learning about REST APIs architected using HATEOAS
 Representational State Transfer (REST) is a web service that uses basic CRUD (Create, Read, Update,
 Delete, and Patch) operations performed on resources using HTTP commands such as POST, GET,
 PUT, PATCH, and DELETE. The HP RESTful API is designed using a REST architecture called
@@ -175,8 +176,8 @@ in the iLO Data Model. The rest of the data model is discoverable by following c
 URLs. When you create a script to automate tasks using the HP RESTful API, you only need to
 hardcode this simple URL and design the script to discover the REST API URLs that are needed to
 complete a task. To learn more about REST and HATEOAS concepts, see:
-• http://en.wikipedia.org/wiki/Representational_state_transfer
-• http://en.wikipedia.org/wiki/HATEOAS
+* http://en.wikipedia.org/wiki/Representational_state_transfer 
+* http://en.wikipedia.org/wiki/HATEOAS
 Key benefits of the HP RESTful API
 The HP RESTful API is becoming the main management interface for iLO 4 and Moonshot iLO
 Chassis Management Module-based HP servers. Its feature set will become larger than the existing
