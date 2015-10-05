@@ -224,7 +224,8 @@ available on Moonshot servers running iLO Chassis Manager 1.30 or later and does
 a license.
 To access the HP RESTful API, you need an HTTPS-capable client, such as a web browser with the
 Postman REST Client plugin extension or CURL (a popular command line HTTP utility).
-HP RESTful Interface Tool and Python Examples
+
+## HP RESTful Interface Tool and Python Examples
 Although not a requirement, you can use the HP RESTful Interface Tool with the HP RESTful API.
 This command line tool provides a level of abstraction and convenience above direct access to
 the HP RESTful API. For details see: www.hp.com/go/restfulapi.
@@ -232,34 +233,40 @@ Also, HP published example Python code that implements a number of common operat
 HP RESTful API client. This code can be downloaded at https://github.com/HewlettPackard/
 python-proliant-sdk. In some cases the examples in this document may refer to examples in the
 Python code with this notation:
-Python: See ex1_functionname() in the Python example code. This means look for the specified function name in
-the python example code.
+
+_Python: See ex1_functionname() in the Python example code. This means look for the specified function name in_
+_the python example code._
+
 If you prefer not to implement a client in Python, this serves as a good pseudocode implementing
 the logic required to perform an operation.
-Perform your first REST API operation
+
+## Perform your first REST API operation
 Let’s perform our first GET operation using the HP RESTful API. We will do an HTTP GET on the
 iLO HTTPS port, typically port 443 (although it could be different if you have previously configured
 iLO to use another port). Your client should be prepared to handle the HTTPS certificate challenge.
 The interface is not available over open HTTP (port 80), so you must use HTTPS.
+
 Our GET operation will be against a resource at /rest/v1 (without a trailing slash):
 • Correct: GET https://myilo/rest/v1
 • Incorrect: GET https://myilo/rest/v1/
+
 It is best to perform this initial GET with a tool like the CURL or the Postman REST Client mentioned
 above. Later you will want to do this with your own scripting code, but for now it’s useful to see
 the HTTP header information exchanged using a browser.
-NOTE: This tutorial contains pseudocode for accessing resources in the HP RESTful API on iLO.
+
+**NOTE:** This tutorial contains pseudocode for accessing resources in the HP RESTful API on iLO.
 To best follow this code, we highly recommend you perform the operations in the Postman REST
 client or CURL so you can easily see how the data structures match the pseudocode. The same
 principles illustrated here also apply to Moonshot iLO Chassis Management Module.
-Redfish: Redfish changes the entry point URI to /redfish/v1/.
-The trailing slash must be included and iLO returns an HTTP redirect status (308) to the client if the clients accesses the
-following URIs:
-• /redfish
-• /redfish/
-• /redfish/v1
+
+**Redfish:** Redfish changes the entry point URI to /redfish/v1/.
+The trailing slash must be included and iLO returns an HTTP redirect status (308) to the client if the clients accesses the following URIs:
+* /redfish
+* /redfish/
+* /redfish/v1
 In the future, iLO 4 will respond to all /rest/v1/ style URIs with 308 redirect to /redfish/v1/ equivalent URIs.
-HP RESTful Interface Tool and Python Examples 9
-Using CURL
+
+## Using CURL
 CURL is a command line utility available for many Operating Systems that enables easy access to
 the HP RESTful API. CURL is available at http://curl.haxx.se/. Note that all the CURL examples
 will use a flag –insecure. This causes CURL to bypass validation of the HTTPS certificate. In real
@@ -267,21 +274,20 @@ use iLO should be configured to use a user-supplied certificate and this option 
 Notice also that we use the –L option to force CURL to follow HTTP redirect responses. If iLO
 changes URI locations for various items, it can indicate to the client where the new location is and
 automatically follow the new link.
-> curl https://myilo/rest/v1 -i --insecure -L
--i returns HTTP response headers, --insecure bypasses TLS/SSL certification verification, -L follows redirects
-{"@odata.context":"/redfish/v1/$metadata#ServiceRoot","@odata.id":"/redfish/v1/","@odata.type":"#ServiceRoot.1.0.0.ServiceRoot",
-"Id":"v1","Name":"HP RESTful Root
-Service","Oem":{},"ServiceVersion":"0.9.5","Time":"2014-08-05T13:12:02Z","Type":"ServiceRoot.1.0.0",
-"UUID":"627490fe-bded-5d10-8176-0af0927c690e","links":{"AccountService":{"href":"/rest/v1/AccountService"},"Chassis":{"href":"/rest/v1/Chassis"},
-"EventService":{"href":"/rest/v1/EventService"},"JSONSchema":{"href":"/rest/v1/Schemas"},"Managers":{"href":"/rest/v1/Managers"},
-"Registries":{"href":"/rest/v1/Registries"},"Schemas":{"href":"/rest/v1/Schemas"},"SessionService":{"href":"/rest/v1/SessionService"},
-"Sessions":{"href":"/rest/v1/SessionService/Sessions"},"Systems":{"href":"/rest/v1/Systems"},"self":{"href":"/rest/v1"}}}
-HTTP response headers
+_> curl https://myilo/rest/v1 -i --insecure -L_
+_-i returns HTTP response headers, --insecure bypasses TLS/SSL certification verification, -L follows redirects_
+_{"@odata.context":"/redfish/v1/metadata#ServiceRoot","@odata.id":"/redfish/v1/","@odata.type":"#ServiceRoot.1.0.0.ServiceRoot","Id":"v1","Name":"HP RESTful Root Service","Oem":{},"ServiceVersion":"0.9.5","Time":"2014-08-05T13:12:02Z","Type":"ServiceRoot.1.0.0", "UUID":"627490fe-bded-5d10-8176-0af0927c690e","links":{"AccountService":{"href":"/rest/v1/AccountService"},"Chassis":{"href":"/rest/v1/Chassis"},"EventService":{"href":"/rest/v1/EventService"},"JSONSchema":{"href":"/rest/v1/Schemas"},"Managers":{"href":"/rest/v1/Managers"},_
+_"Registries":{"href":"/rest/v1/Registries"},"Schemas":{"href":"/rest/v1/Schemas"},"SessionService":{"href":"/rest/v1/SessionService"}, "Sessions":{"href":"/rest/v1/SessionService/Sessions"},"Systems":{"href":"/rest/v1/Systems"},"self":{"href":"/rest/v1"}}}_
+
+## HTTP response headers
 When you perform a GET operation, you receive a response JSON object. Take a look at this
 JSON object and the HTTP headers returned above.
 The first lines are the response HTTP headers identifying the content. Following that is the JSON
 response in compressed form. Even though it looks messy, JSON is highly structured and can be
 “pretty-printed” into easy to read documents.
+
+Z:\Wiki Graphics
+
 The first detail to notice is a couple of the response headers. The ETag header is a digest of the
 JSON content. ETag handing is an advanced topic, so we will ignore it for now, except to say
 that the string value of an ETag is not intended to be parsed by the client. It is an opaque string
