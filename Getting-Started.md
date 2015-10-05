@@ -462,7 +462,8 @@ location. Chassis contain logical computer nodes (systems) but can also contain 
 nodes). Also, there is no 1:1 relationship between chassis and systems to accommodate multi-node
 systems and systems that spread across more than one chassis.
 The collection of Chassis is documented to be /rest/v1/Chassis.
-Managers
+
+## Managers
 This is a link into the iLO 4 or Moonshot iLO Chassis Management Module itself for iLO management
 tasks traditionally done with RIBCL. For example, network settings, license administration, and iLO
 firmware management.
