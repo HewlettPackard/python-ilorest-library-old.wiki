@@ -617,8 +617,9 @@ you might see either the Members or Items array omitted from a collection:
 
 |  | Contains /links/Member array? | /links/Member array has hrefs to child resources? | Contains Items array? | /links/Member array has frags to Items elements? | Collection operations (if supported)? | Child resource operations (if supported)? |
 | ------------- | ------------- | -----------  | -----------  | -----------  | -----------  | -----------  |
-| Form 1   | Content Cell  | Content Cell | Content Cell | Content Cell | Content Cell | Content Cell |
-| Content Cell  | Content Cell  | Content Cell | Content Cell | Content Cell | Content Cell | Content Cell |
+| Form 1 Links to Child Resources  | Yes  | Yes | No | n/a | GET POST to create | GET PATCH DELETE |
+| Form 2 Links to Child Resources & Embedded Items | Yes  | Yes | Yes Each is full MemberType representative (item peek)| Yes | GET POST to create | GET PATCH DELETE |
+| Form 3 Embedded Items only (read only) | Might be omitted  | n/a | Yes Each is full MemberType representative | Might be omitted | GET | n/a |
 
 
 Child resource
