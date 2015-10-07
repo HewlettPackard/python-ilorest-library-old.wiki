@@ -463,7 +463,7 @@ nodes). Also, there is no 1:1 relationship between chassis and systems to accomm
 systems and systems that spread across more than one chassis.
 The collection of Chassis is documented to be /rest/v1/Chassis.
 
-## Managers
+### Managers
 This is a link into the iLO 4 or Moonshot iLO Chassis Management Module itself for iLO management
 tasks traditionally done with RIBCL. For example, network settings, license administration, and iLO
 firmware management.
@@ -522,14 +522,16 @@ X_HP-CHRP-Service-Version: 1.0.3
 "MemberType":"ComputerSystem.1","Members":[{"@odata.id":"/redfish/v1/Systems/1/"}],"Members@odata.count":1,
 "Name":"Computer Systems","Total":1,"Type":"Collection.1.0.0","links":{"Member":[{"href":"/rest/v1/Syst
 ems/1"}],"self":"/rest/v1/Systems"}}
-Session management
+
+## Session management
 If you perform a GET on any other resource other than the root /rest/v1 resource, you receive
 an HTTP 401 (Forbidden) error indicating that you don’t have the authentication needed to access
 the resource.
 The HP RESTful API allows you to use HTTP Basic Authentication if you wish for one-time operations.
 This is one reason the Postman plugin or CURL is so useful. These tools can easily insert the correct
 base64 encoding for basic authentication credentials into your requests.
-Logging In and Out
+
+### Logging In and Out
 For more complex multi-resource operations, you should log in and establish a session. To log in,
 iLO has a session manager object at the documented URI /rest/v1/Sessions. To create a
 session we need to POST a JSON object to the Session manager:
@@ -539,25 +541,23 @@ POST /rest/v1/Sessions with the required HTTP headers and a body containing
 "UserName": "username",
 "Password": "password"
 }
-IMPORTANT: You must include the HTTP header Content-Type: application/json for
+**IMPORTANT:** You must include the HTTP header Content-Type: application/json for
 all RESTful API operations that include a request body in JSON format.
+
 If the session is created successfully, you receive an HTTP 201 (Created) response from iLO. There
 will also be two additional HTTP headers.
-Header Value Description
-This is a unique string for your login session. It must be included
-as a header in all subsequent HTTP operations in the session.
-X-Auth-Token Your session token (string).
-iLO allocates a new session resource describing your session. This
-is the URI that you must DELETE against in order to log out. If you
-The URI of the newly
-created session resource.
-Location
-lose this location URI, you can find it by crawling the HREF links
-in the Sessions collection. Store this URI to facilitate logging out.
-Navigating the data model
+
+| Header  | Value  | Description |
+| :------------ |:---------------:| -----:|
+|  X-Auth-Token      | Your session token (string). | This is a unique string for your login session. It must be included as a header in all subsequent HTTP operations in the session. |
+| Location      | The URI of the newly created session resource.        |   iLO allocates a new session resource describing your session. This is the URI that you must DELETE against in order to log out. If you lose this location URI, you can find it by crawling the HREF links in the Sessions collection. Store this URI to facilitate logging out. |
+
+## Navigating the Data Model
+
 Once you can log in, you may now traverse the entire data model. Because the model is linked
 together by href links, it is easy to create a client that can crawl the entire model by simply iterating
 on each object (with recursion for sub-objects and arrays) looking for hrefs within links objects.
+
 Note that even though you start at a well-known URI, the data model is not, strictly speaking, a
 tree because there can be cross references throughout the data model (for example, from chassis
 to system and vice versa), so you will need to build a dictionary of visited URIs as you crawl the
@@ -567,8 +567,10 @@ dictionary URI keys as lowercase, for example, tolower(). URIs in the data model
 consistent lowercase and uppercase conventions, but bugs happen, and if there is inconsistency
 in casing, keeping the dictionary keyed as lowercase URI strings protects the traversal algorithm.
 As you crawl the data model, you will notice a large number of objects are of type Collection.
-Collections
-Example collection
+
+## Collections
+
+### Example collection
 > curl https://myilo/rest/v1/Systems -i --insecure -u username:password -L
 {
 "@odata.context": "/redfish/v1/$metadata#Systems",
@@ -594,22 +596,31 @@ Example collection
 ]
 }
 }
-Redfish: Redfish no longer has a generic “Collection” type. Collections still all look alike but there is no common
+**Redfish:** Redfish no longer has a generic “Collection” type. Collections still all look alike but there is no common
 type. Instead there is a ComputerSystemCollection and a ChassisCollection, etc, eliminating the need for
 the MemberType property. The Members array is now in the root of the object and the Total is now replaced by
-Members@odata.count. The Redfish specific properties are highlighted and non-Redfish properties are hidden if
-the client supplies the OData-Version header. The Redfish properties communicate the same information as the compatible
-properties but in a different form.
+Members@odata.count. The Redfish specific properties are **highlighted** and non-Redfish properties are hidden if
+the client supplies the OData-Version header. The Redfish properties communicate the same information as the compatible properties but in a different form.
+
 Collections are a frequently used type of object in the HP RESTful API. Collections always have a
 generic type of Collection (which means they all conform to the same schema and share the same
 property names). Collections are very versatile and are distinguished by a property called
 MemberType that indicates the type of the members it collects. The MemberType only specifies
 down to the type name and major version, allowing mixing of minor versions of the same type in
 the same collection.
+
 Collections are very flexible in implementation and can present members in several different ways.
 The two basic data structures in a collection: the links to the members of the collection
 (/links/Member array) and the Items array. Depending on how the collection is implemented,
 you might see either the Members or Items array omitted from a collection:
+
+
+|  | Contains /links/Member array? | /links/Member array has hrefs to child resources? | Contains Items array? | /links/Member array has frags to Items elements? | Collection operations (if supported)? | Child resource operations (if supported)? |
+| ------------- | ------------- | -----------  | -----------  | -----------  | -----------  | -----------  |
+| Form 1   | Content Cell  | Content Cell | Content Cell | Content Cell | Content Cell | Content Cell |
+| Content Cell  | Content Cell  | Content Cell | Content Cell | Content Cell | Content Cell | Content Cell |
+
+
 Child resource
 operations (if
 supported)?
