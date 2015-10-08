@@ -775,9 +775,10 @@ The examples in this section are not applicable to Moonshot servers running iLO 
 Python: See ex1_change_bios_setting() in the Python example code this demonstrates finding the BIOS settings
 and PATCHing new values.
 
-NOTE: The HP RESTful API for iLO can be used to change BIOS settings on HP ProLiant Gen9
+**NOTE:** The HP RESTful API for iLO can be used to change BIOS settings on HP ProLiant Gen9
 servers or later.
-About BIOS
+
+## About BIOS
 To GET the current BIOS configuration:
 The HP RESTful API for iLO enables a UEFI BIOS configuration. BIOS is a system-level entity on
 current architectures. The link to the BIOS configuration is from the computer system node object.
@@ -786,9 +787,13 @@ For each item in SystemCollection.links.Member # this is a collection
 System = GET item.href
 BIOS = GET System.Oem.Hp.links.BIOS.href
 Accessing the HP RESTful API for iLO using Python 21
+
+**IMAGE**
+
 The result of the GET BIOS operation is in a flat object. You cannot use PATCH to update a property
 value. You can only perform GET operations on this resource.
-Changing settings and understanding SettingsResults
+
+### Changing settings and understanding SettingsResults
 The current configuration object for BIOS is read only. This object contains a link to a Settings
 resource that you can perform a PATCH operation on, which is the pending settings. If you GET
 the Settings resource, you will see that it allows PATCH commands. You can change properties
@@ -797,12 +802,13 @@ server is reset. Before the server is reset, the current and pending settings ar
 available. After the server is reset, the pending settings are applied and you can view any errors
 in the SettingsResults property on the main object.
 Using two separate resources offers the following benefits:
-• Enables offline components (for example, BIOS) to process changes to settings in a deferred
+* Enables offline components (for example, BIOS) to process changes to settings in a deferred
 manner.
-• Allows current and pending values to remain available for review until the offline component
+* Allows current and pending values to remain available for review until the offline component
 processes the pending settings.
-• Avoids the need for complex job queues.
-Reading BIOS Defaults
+* Avoids the need for complex job queues.
+
+## Reading BIOS Defaults
 The BIOS current configuration object contains a link to a separate read-only object, the
 BaseConfigs, which list the BIOS default settings. You can GET the BIOS BaseConfigs resource:
 SystemCollection = GET /rest/v1/Systems
@@ -810,12 +816,16 @@ For each item in SystemCollection.links.Member # this is a collection
 System = GET item.href
 BIOS = GET System.Oem.Hp.links.BIOS.href
 BaseConfig = GET BIOS.links.BaseConfigs.href
-22 Examples using the HP RESTful API for iLO
+
+**IMAGE**
+
+
 Notice that BaseConfigs contains an array of default sets (or base configuration sets). Each
 base config set contains a list of BIOS properties and their default values. The default base config
 set contains the BIOS manufacturing defaults. It is possible for BaseConfigs to contain other sets,
 like default.user for user custom defaults.
-Attribute registry
+
+## Attribute registry
 The BIOS resources are formatted differently than most other resources. BIOS resources do conform
 to a schema type as all objects do. However, BIOS settings vary widely across server types and
 BIOS revisions, so it is extremely difficult to publish a standard schema defining all the possible
@@ -843,8 +853,11 @@ AttributeRegistry = GET language.Uri.extref
 Due to their size, BIOS Attribute Registries are compressed JSON resources (gzip), so the returned
 HTTP headers indicate a content-encoding of gzip. The REST client will need to decompress the
 resource. This is done automatically when using a web client (like the Postman plugin).
-24 Examples using the HP RESTful API for iLO
-• Attributes: List of BIOS attributes (settings) and their meta-data, including:
+  
+**IMAGE**
+
+
+* **Attributes**: List of BIOS attributes (settings) and their meta-data, including:
 ◦ Type of each BIOS attribute (enum, string, numeric, or Boolean).
 ◦ Possible values for enum type attributes.
 ◦ Display strings (localized to the registry language) for the attributes and their possible
@@ -855,25 +868,26 @@ values.
 minimum and maximum character lengths, as well as regular expressions for string
 attributes.
 ◦ And other meta-data.
+
 The BIOS Attribute Registries contains three top-level arrays:
-• Menus: Array containing the BIOS attributes menus and their hierarchy. This can be used (for
+* **Menus**: Array containing the BIOS attributes menus and their hierarchy. This can be used (for
 instance) to build a user interface that resembles the local BIOS Setup, or to group properties
 that are related such as ProcessorOptions and UsbOptions.
-• Dependencies: Array containing a list of dependencies of BIOS attributes on this server. This
+* **Dependencies**: Array containing a list of dependencies of BIOS attributes on this server. This
 includes inter-setting dependencies that might cause one BIOS setting to change its value or
-BIOS 25
 its ReadOnly property based on the value of another BIOS setting.
-• BaseConfigs: Array containing a list of default manufacturing settings of BIOS attributes. This
+• **BaseConfigs**: Array containing a list of default manufacturing settings of BIOS attributes. This
 is equivalent to reading the BaseConfigs resource and parsing the object named default.
 Update the BIOS passwords example
 To change the Administrator and Power On passwords, you must change two properties for each
 password:
-• Administrator password: Set AdminPassword to the new password and OldAdminPassword
+• **Administrator password**: Set AdminPassword to the new password and OldAdminPassword
 to the old password.
-• Power On password: Set PowerOnPassword to the new password and
+• **Power On password**: Set PowerOnPassword to the new password and
 OldPowerOnPassword with the old password.
 If you the old password is not set, you must use a blank string ("") for the old password property.
-Updating the Administrator BIOS password example
+
+## Updating the Administrator BIOS password example
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem.
 Result = {ilo-ip-address}/rest/v1/Systems/1/BIOS
 2. Find a link in the Oem/Hp/links called Bios and note the BiosURI.
