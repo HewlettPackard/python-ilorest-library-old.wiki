@@ -949,7 +949,7 @@ BaseConfigs resource, and view the Capabilities property.
 
 ### Prerequisites
 • Minimum required session ID privileges: Configure
-Revert BIOS UEFI settings to default example
+**Revert BIOS UEFI settings to default example**
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type
 HpBios that allows PUT operations (there might be more than one but for this exercise, just choose the first one).
 {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
@@ -959,13 +959,13 @@ GET {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
 4. Update the BIOS UEFI settings.
 PUT {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
 When the sever is reset, the BIOS UEFI settings are reverted to default.
-NOTE:
-• You might also view the default values for BIOS settings by finding the resource type HpBaseConfigs.
+**NOTE**:
+* You might also view the default values for BIOS settings by finding the resource type HpBaseConfigs.
 {ilo-ip-address}/rest/v1/Systems/1/BIOS/BaseConfigs
-• BaseConfig can be combined with other property values to first reset everything to default and then apply some
+* BaseConfig can be combined with other property values to first reset everything to default and then apply some
 specific settings in one operation.
-BIOS 27
-Configure the iSCSI Software Initiator example
+
+## Configure the iSCSI Software Initiator example
 The iSCSI Software Initiator allows you to configure an iSCSI target device to be used as a boot
 source. The BIOS current configuration object contains a link to a separate resource of type
 HpiSCSISoftwareInitiator. The BIOS current configuration resource and the iSCSI Software
@@ -985,11 +985,11 @@ An additional read-only property, iSCSINicSources, is only shown in the iSCSI cu
 configuration resource. This property is an array of strings representing the possible NIC instances
 that can be used as targets for iSCSI boot configuration. To confirm which NIC device each string
 corresponds to, it is recommended to cross-reference two other resources:
-• A resource of type HpBiosMapping can be found through a Mappings link in the BIOS
+* A resource of type HpBiosMapping can be found through a Mappings link in the BIOS
 current configurations resource. Within its BiosPciSettingsMappings property is an
 array of mappings between BIOS-specific device strings (such as the NIC source string) and
 a CorrelatableID string that can be used to refer to the same device in non-BIOS contexts.
-• A collection of HpServerPciDevices may be found through a PCIDevices link in the
+* A collection of HpServerPciDevices may be found through a PCIDevices link in the
 ComputerSystem resource. The specific PCI device corresponding to the NIC instance can
 be found by searching for the CorrelatableID that will usually match a UEFIDevicePath.
 Once the HpServerPciDevice resource is found, you have access to all the human-readable
@@ -999,8 +999,8 @@ PATCH operations, very similar to how HpBios settings are changed. However, wher
 settings are located in a single flat object, iSCSI settings are nested into arrays and sub-objects.
 When doing a PATCH operation, use empty objects ({}) in place of those boot source objects that
 you do not want to alter.
-28 Examples using the HP RESTful API for iLO
-Example 1 Configuring the iSCSI Software Initiator example
+
+**Example 1 Configuring the iSCSI Software Initiator example**
 This example covers a situation where you have configured two iSCSI boot sources, and you would
 like to edit some existing settings, and add a third source.
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child
@@ -1055,9 +1055,9 @@ containing all the new settings, and most importantly, a new unique value of
 iSCSIBootAttemptInstance.
 4. Change the iSCSI software initiator settings.
 PATCH {ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings
-Boot settings 29
-Boot settings
-UEFI boot structured name string
+
+**Boot settings**
+**UEFI boot structured name string**
 This UEFI boot structured name string is unique and represents each UEFI boot option in the system.
 Software can identify and manipulate devices using the string’s fixed format as defined in this
 specification. Software can assume that the string unique for each boot device in the UEFI BootOrder.
