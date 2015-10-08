@@ -655,7 +655,7 @@ For an example of how to iterate all the ComputerSystem resources in the data mo
 Python: See ex1_change_bios_setting() in the Python example code. This uses the top-level loop using the
 collection iteration function with /rest/v1/Systems.
 
-IMAGE!!!!!!!
+**IMAGE!!!!!!!**
 
 ## Chassis
 Chassis represent physical or virtual containers for compute resources. For instance, a ProLiant DL
@@ -898,10 +898,11 @@ to{"AdminPassword":"@Pa$$w0rd", "OldAdminPassword":""}.
 6. Update the BIOS settings. You only need to send the updated AdminName property in the request body.
 PATCH {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
 When the server is reset, the BIOS settings are validated and adopted.
-Update the BIOS settings example
-Prerequisites
+
+## Update the BIOS settings example
+### Prerequisites
 • Minimum required session ID privileges: Configure
-Updating the BIOS settings example
+**Updating the BIOS settings example**
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem.
 Result = {ilo-ip-address}/rest/v1/Systems/1/BIOS
 2. Find a link in the Oem/Hp/links called Bios and note the BiosURI.
@@ -915,13 +916,14 @@ PATCH {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
 8. Obtain the BIOS settings to verify you made the change to the AdminName property.
 GET {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
 When the server is reset, the BIOS settings are validated and adopted.
+
 Python: See ex1_change_bios_setting() in the Python example code—this demonstrates finding the BIOS
 settings and PATCHing new values.
-26 Examples using the HP RESTful API for iLO
-Enable BIOS UEFI Secure Boot example
-Prerequisites
+
+## Enable BIOS UEFI Secure Boot example
+### Prerequisites
 • Minimum required session ID privileges: Configure
-Enabling BIOS UEFI Secure Boot example
+**Enabling BIOS UEFI Secure Boot example**
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type
 HpSecureBoot that allows PATCH operations (there might be more than one but for this exercise, just choose the
 first one).
@@ -933,16 +935,19 @@ GET {ilo-ip-address}/rest/v1/Systems/1/SecureBoot
 body.
 PATCH {ilo-ip-address}/rest/v1/Systems/1/SecureBoot
 When the sever is reset, the boot settings are validated and adopted.
-Revert BIOS UEFI settings to default example
+
+## Revert BIOS UEFI settings to default example
 The BIOS Settings resource supports a special feature that allows you to revert BIOS settings to
 default for the selected resource. This is accomplished by performing the PATCH or PUT operation
 on a special property in the BIOS settings object: {"BaseConfig": "default"}. This can be
 combined with other property sets to first set default values and then set specific settings all in one
 operation.
-NOTE: The BaseConfig property might not already exist in the BIOS or BIOS Settings resources.
+
+**NOTE: The BaseConfig property might not already exist in the BIOS or BIOS Settings resources.**
 To determine if the BIOS resource supports reverting the settings to default, GET the BIOS
 BaseConfigs resource, and view the Capabilities property.
-Prerequisites
+
+### Prerequisites
 • Minimum required session ID privileges: Configure
 Revert BIOS UEFI settings to default example
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type
