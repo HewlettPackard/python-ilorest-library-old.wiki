@@ -621,68 +621,15 @@ you might see either the Members or Items array omitted from a collection:
 | Form 2 Links to Child Resources & Embedded Items | Yes  | Yes | Yes Each is full MemberType representative (item peek)| Yes | GET POST to create | GET PATCH DELETE |
 | Form 3 Embedded Items only (read only) | Might be omitted  | n/a | Yes Each is full MemberType representative | Might be omitted | GET | n/a |
 
-
-Child resource
-operations (if
-supported)?
-Collection
-operations (if
-supported)?
-/links/Member
-array has
-frags to Items
-elements?
-Contains Items
-array?
-/links/Member
-array has hrefs
-to child
-resources?
-Contains
-/links/Member
-array?
-Form 1 Yes Yes No n/a GET GET
-Links to Child
-Resources
-PATCH
-DELETE
-POST
-to create
-Yes Yes GET GET
-Each is full
-MemberType
-Form 2 Yes Yes
-Links to Child
-Resources &
-Embedded
-Items
-PATCH
-DELETE
-POST
-to create
-representative
-(item peek)
-Might be GET n/a
-omitted
-Yes
-Each is full
-MemberType
-representative
-Might be n/a
-omitted
-Form 3
-Embedded
-Items only
-(read only)
 A description of each form follows:
-• Form 1 is a fully modifiable collection that requires you to iterate by using the GET command
+* Form 1 is a fully modifiable collection that requires you to iterate by using the GET command
 for each href in the Member array. This is the most flexible and generic form, but is less efficient
 because it requires more HTTP operations to fully iterate. Collections of this form might allow
 POST to create items, and the child resources might allow DELETE to remove items. The
 children might allow PATCH to modify items. This form of a collection is used with Sessions
 and Accounts for which creation and deletion of members are supported and iteration of the
 collection is less important.
-• Form 2 is a variant of Form 1 and includes an Items array that contains either a subset or
+* Form 2 is a variant of Form 1 and includes an Items array that contains either a subset or
 the full item representation in the collection object itself, as well as a link to the child resource.
 If the subset of the member is well chosen by the implementer, you might peek at collection
 members by looking at the top-level information in the Items array, and decide to do a
@@ -699,34 +646,42 @@ are size efficiency, no links section, and no need to iterate using separate GET
 This is ideal for things that are best represented as read-only arrays.
 To iterate collection in the HP RESTful API see collection() in the Python example code—this
 is a Python generator function that returns each collection member using the yield keyword.
-Computer system
+
+## Computer system
 ComputerSystems represent compute nodes in the data model. A ProLiant DL rack server may have
 a single compute node while a fully loaded Moonshot chassis may contain 180 compute nodes.
 For an example of how to iterate all the ComputerSystem resources in the data mode:
+
 Python: See ex1_change_bios_setting() in the Python example code. This uses the top-level loop using the
 collection iteration function with /rest/v1/Systems.
-Chassis
+
+IMAGE!!!!!!!
+
+## Chassis
 Chassis represent physical or virtual containers for compute resources. For instance, a ProLiant DL
 rack server has a single chassis representing the metal container of the server. Chassis resources
 describe the physical aspects of the server. For an example of how to iterate all the Chassis resources
 in the data mode:
-NOTE: Python: See ex29_get_PowerMetrics_Average() in the Python example code.
-18 Get started using the HP RESTful API
+**NOTE: **Python: See ex29_get_PowerMetrics_Average() in the Python example code.
+
 After you GET a chassis object, you can see the attributes, including ChassisType, shared
 properties from the system (for example, AssetTag), and dimension information.
 The ChassisType is overloaded to a variety of things, so Chassis can be within another
 Chassis. For example, a blade chassis is within a blade enclosure chassis, which is within a
 rack—also considered a chassis. The contains and contained by relationships are in the
 links section of the chassis object.
-Manager
+
+# Manager
 The Manager resource represents iLO 4 itself. For an example of how to iterate all the Manager
 resources in the data mode:
 Python: See ex7_find_iLO_MAC_address() in the Python example code.
-NOTE: The top level loop using the collection iteration function with /rest/v1/Managers.
+
+**NOTE: **The top level loop using the collection iteration function with /rest/v1/Managers.
 After you GET the iLO object, including Manager, you can see the attributes, including Model
 and Firmware information and links to various iLO services. Services include the license service,
 network service, and iLO NIC information and configuration resources.
-Schemas
+
+# Schemas
 Each resource type has a schema file that defines the form of the object, allowed properties,
 required properties, types, and other information. The data model uses the draft 4 JSON Schema
 standard to do this. For more information, see: http://json-schema.org. To download a package
@@ -736,17 +691,20 @@ strategy to leverage industry-standard tool chains.
 Schema defines the class of resource and each instance of the class might implement a subset of
 the available properties. A client must be aware that not every property in the schema is implemented
 in every instance. Omissions might be the result of one or more of the following:
-• The property might not apply to a specific HP server model.
-NOTE: Each property is identified as readonly = true or readonly = false. This indicates
+* The property might not apply to a specific HP server model.
+
+**NOTE: **Each property is identified as readonly = true or readonly = false. This indicates
 that a PATCH operation can be performed on the property, but only if the resource has an Allow
 header that allows PATCH. Two resources might share the same Type but have different Allow
 headers, that allow or disallow a PATCH operation, even for properties that are readonly =
 false.
-Finding message registries and schema
+
+### Finding message registries and schema
 There are two methods, online and offline, for finding the schema defines the data in the HP RESTful
 API. Online, means the schema information is available by performing a GET operation to iLO.
 Offline means the schema files are available on the HP ProLiant Support Pack DVD.
-Offline .zip file in HP Service Pack for ProLiant
+
+### Offline .zip file in HP Service Pack for ProLiant
 The HP Service Pack for ProLiant (SPP) contains a folder called hp_restful_api which contains
 several ZIP files consisting of the schema and registries of the HP RESTful API.
 Within this .zip file is a structure identical to the structure found in the RESTful interface on iLO
@@ -755,11 +713,11 @@ except that you begin the search by reading either /Schemas/index.json or
 SchemaFile.0.9.5 format of the iLO resources referenced by /rest/v1.Schemas/href.
 In addition, the SPP contains a .zip file of the published schemas and registries for the UEFI BIOS
 of each supported ProLiant server. Those .zip files are named as
-Schemas 19
 hp-rest-classes-bios-P89-1.00_07_11_2014.zip, where the P89 is the ROM family
 name (for each ProLiant system), and the 1.00-07_011_2014 is the ROM version and date.
 To download the offline schema and registry .zip files, see: www.hp.com.
-Handling Schema Version: Forward and backward compatibility
+
+### Handling Schema Version: Forward and backward compatibility
 Resources in the HP RESTful API are typed by name and version (e.g. “ServiceRoot.1.0.0”).
 This provides enough information to identify not only the correct schema but also the precise version.
 There are cases where the precise schema version may not be available either online or offline
@@ -767,33 +725,40 @@ There are cases where the precise schema version may not be available either onl
 For this reason it is necessary for client code to perform some form of best match when searching
 schemas. For instance, a resource may be of type “HpBaseConfigs.1.1.0” and the only
 schema available is “HpBaseConfigs.1.0.3” or vice versa.
+
 In order to facilitate best match, the following guidance is offered:
 1. A schema file (offline in a folder) is typically named for the schema with a .json extension,
 but this is not the official name of the schema. The official name base name of the schema is
 included in the title property of the schema object. Additionally, because of some type
 renames in Redfish, sometimes an old name of the schema is available in an oldtitle
-property. For example:
-"title": "EthernetInterface.1.0.0",
-"oldtitle": "EthernetNetworkInterface.0.92.0",
+property. 
+For example: "title": "EthernetInterface.1.0.0", "oldtitle": "EthernetNetworkInterface.0.92.0",
+
 2. The major version of a schema, along with the name, defines a compatible family of schema.
 For example, EthernetInterface.2.x.y is not necessarily compatible with
 EthernetInterface.1.x.y. The exception is version 1 should be considered forward
 compatible with version 0 schema because the version 0 to 1 transition is a maturing of the
 initial versions of the schema.
+
 3. Higher minor and errata version numbers indicate forward compatible differences. For example,
 EthernetInterface1.1.1 is a superset of EthernetInterface.1.0.0, so if a client
 is only using 1.0.0 property definitions, the client may use the 1.1.1 schema as easily as the
 1.0.0 schema. However, if the client needs to use properties new to 1.1.1, the new data is
 not present in a resource of type 1.0.0.
+
 One possible best-match schema algorithm might attempt to calculate the mathematical difference
 between the version of a resource and all candidate schema, and choose the schema with the
 smallest difference.
-20 Get started using the HP RESTful API
-5 Examples using the HP RESTful API for iLO
+
+# Examples using the HP RESTful API for iLO
 This section contains examples to complete a specific task using the HP REST API for iLO.
-Accessing the HP RESTful API for iLO using Python
+
+## Accessing the HP RESTful API for iLO using Python
 Python is a popular language for REST API development and includes powerful tools for rest queries.
 The following is a simple example of a python query to the ServiceRoot resource:
+
+**IMAGE**
+
 This is a simple request example that shows the basic libraries involved and how to properly form
 the request. There are many additional parameters that can be used to tighten or loosen the security
 around SSL and the certificate verification process. The httplib documentation provides a more
@@ -803,10 +768,13 @@ to perform REST operations. The requests library is one of the most popular HTTP
 available today, and is also well suited for REST API development.
 To see a more complete set of how to use Python with the HP RESTful API, review the set of examples
 at https://github.com/HewlettPackard/python-proliant-sdk .
-BIOS
+
+## BIOS
 The examples in this section are not applicable to Moonshot servers running iLO Chassis Manager.
+
 Python: See ex1_change_bios_setting() in the Python example code this demonstrates finding the BIOS settings
 and PATCHing new values.
+
 NOTE: The HP RESTful API for iLO can be used to change BIOS settings on HP ProLiant Gen9
 servers or later.
 About BIOS
