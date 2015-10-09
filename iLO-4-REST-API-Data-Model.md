@@ -45,8 +45,8 @@ This section documents the resource map. Not all resources will be present in al
 
 
   
-/rest/v1        ServiceRoot      HTTP Allow: GET 
- Links to other resources to resource URI to resource Type 
+/rest/v1                   ServiceRoot                    HTTP Allow: GET 
+                            Links to other resources      to resource URI          to resource Type 
  /links/AccountService /rest/v1/AccountService  AccountService  
  /links/Chassis /rest/v1/Chassis  Collection  
  /links/Managers /rest/v1/Managers  Collection  
