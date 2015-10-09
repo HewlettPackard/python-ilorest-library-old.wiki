@@ -24,23 +24,28 @@ The HP RESTful API is available on HP ProLiant and BladeSystem servers with iLO 
 
 The API is available with the iLO 4 Standard license, although some features in the data may not be available without an Advanced or Select license. 
 
+Redfish 1.0
+
+To learn more about Redfish 1.0 and the HP RESTful API, see Managing HP Servers Using the HP RESTful API at: www.hp.com/support/restfulinterface/docs. 
+
 # How to Use This Document
 
-This document has three main sections.  
+This document has three main sections:  
+* The Resource Map documents the resources in the data model including the URIs and types of the resources as well as the relationships between resources. Not all implementations of the API will contain all the resources in this table and the model may expand in future versions of firmware.
 
-The Resource Map documents the resources in the data model including the URIs and types of the resources as well as the relationships between resources. Not all implementations of the API will contain all the resources in this table and the model may expand in future versions of firmware.
+* The Data Model Type Reference contains a chapter for each resource type and a section for each property in each resource type.  
 
-The Data Model Type Reference contains a chapter for each resource type and a section for each property in each resource type.  
+* The Message Reference documents the MessageID values that may be returned in ExtendedError responses to HTTP operations.
 
-The Message Reference documents the MessageID values that may be returned in ExtendedError responses to HTTP operations.
-
-Resource Map
+# Resource Map
 
 This section documents the resource map. Not all resources will be present in all implementations and the resource model may expand in future versions of the firmware.  The root resource is /rest/v1.
 
+/rest/v1 | ServiceRoot | HTTP Allow: GET | Row
+
 
   
-/rest/v1 ServiceRoot  HTTP Allow: GET 
+/rest/v1        ServiceRoot      HTTP Allow: GET 
  Links to other resources to resource URI to resource Type 
  /links/AccountService /rest/v1/AccountService  AccountService  
  /links/Chassis /rest/v1/Chassis  Collection  
