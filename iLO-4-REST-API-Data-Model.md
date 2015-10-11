@@ -17450,11 +17450,6 @@ This property may be PATCHed if the resource instance of this type supports PATC
 "DcuStreamPrefetcher"
 : DCU Stream Prefetcher</h3>
 
-<h3 class="PropertyName">
-"DcuStreamPrefetcher"
-
-: DCU Stream Prefetcher</h3>
-
 <div>
 <h4>Description</h4>
 <p>
@@ -17462,3 +17457,21 @@ This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a><
 <div class="PropertyDescription">Use this option to disable the processor DCU Stream Prefetcher feature. In some cases, setting this option to disabled can improve performance. Typically, setting this option to enabled provides better performance. Only disable this option after performing application benchmarking to verify improved performance in your environment.</div>
 </div>
 
+<div id="HpBios Attributes:DcuStreamPrefetcher" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"Enabled"
+</td><td class="EnumDescription"><!-- tag4 -->Enabled</td></tr><tr><td class="EnumValue">
+"Disabled"
+</td><td class="EnumDescription"><!-- tag4 -->Disabled</td></tr></table></div>
+
+</div>
