@@ -17863,11 +17863,9 @@ String containing one of the following supported values:</p>
 </code></pre>
 <p></div>
 <div>
-<!-- tag5 --></p>
-
+<!-- tag5 -->
 <h4>HTTP Operations</h4>
-
-<p><table>
+<table>
 <tr>
 <td class="HTTPOperation">GET</td>
 <td class="HTTPSupport">
@@ -18187,14 +18185,12 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </td>
 </tr>
 </table>
-</div></p>
-
+</div>
 <h3 class="PropertyName">
-"EmsConsole"
-
-: EMS Console</h3>
-
-<div>
+"EmsConsole"</p>
+<pre><code> : EMS Console&lt;/h3&gt;
+</code></pre>
+<p><div>
 <h4>Description</h4>
 <p>
 This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
@@ -18203,26 +18199,22 @@ This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a><
 2) When redirecting EMS through a physical serial port, select the value (COM1 or COM2) that corresponds to the resources assigned to the embedded serial port in the System Options menu.
 EMS Console is not supported at 38400 BAUD.</div>
 </div>
-
 <div id="HpBios Attributes:EmsConsole" class="ExternalDoc">
 <!-- tag3 -->
 </div>
-
 <p></p>
-
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
-String containing one of the following supported values:
-
-<table><tr><td class="EnumValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Disabled"
-</td><td class="EnumDescription"><!-- tag4 -->Disabled</td></tr><tr><td class="EnumValue">
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Com1Irq4"
-</td><td class="EnumDescription"><!-- tag4 -->COM 1; IRQ4; I/O: 3F8h-3FFh</td></tr><tr><td class="EnumValue">
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;COM 1; IRQ4; I/O: 3F8h-3FFh&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Com2Irq3"
-</td><td class="EnumDescription"><!-- tag4 -->COM 2; IRQ3; I/O: 2F8h-2FFh</td></tr></table></div>
-
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;COM 2; IRQ3; I/O: 2F8h-2FFh&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
 <p></div>
 <div>
 <!-- tag5 -->
@@ -18935,37 +18927,31 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </td>
 </tr>
 </table>
-</div></p>
-
+</div>
 <h3 class="PropertyName">
-"IntelQpiPowerManagement"
-
-: Intel QPI Link Power Management</h3>
-
-<div>
+"IntelQpiPowerManagement"</p>
+<pre><code> : Intel QPI Link Power Management&lt;/h3&gt;
+</code></pre>
+<p><div>
 <h4>Description</h4>
 <p>
 This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
 <div class="PropertyDescription">Use this option to place the Quick Path Interconnect (QPI) links into a low power state when the links are not being used. This lowers power usage with minimal effect on performance. You can only configure this option if two or more CPUs are present and the Power Profile is set to custom.</div>
 </div>
-
 <div id="HpBios Attributes:IntelQpiPowerManagement" class="ExternalDoc">
 <!-- tag3 -->
 </div>
-
 <p></p>
-
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
-String containing one of the following supported values:
-
-<table><tr><td class="EnumValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Enabled"
-</td><td class="EnumDescription"><!-- tag4 -->Enabled</td></tr><tr><td class="EnumValue">
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Disabled"
-</td><td class="EnumDescription"><!-- tag4 -->Disabled</td></tr></table></div>
-
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
 <p></div>
 <div>
 <!-- tag5 -->
@@ -19254,11 +19240,9 @@ from 0 to 15 characters in length.
 </div>
 </div>
 <div>
-<!-- tag5 --></p>
-
+<!-- tag5 -->
 <h4>HTTP Operations</h4>
-
-<p><table>
+<table>
 <tr>
 <td class="HTTPOperation">GET</td>
 <td class="HTTPSupport">
@@ -19422,271 +19406,4 @@ String containing one of the following supported values:</p>
 "1333"
 &lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;1333 MHz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
 </code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-<tr>
-<td class="HTTPOperation">PATCH</td>
-<td class="HTTPSupport">
-This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
-</td>
-</tr>
-</table>
 </div>
-<h3 class="PropertyName">
-"MaxPcieSpeed"</p>
-<pre><code> : Maximum PCI Express Speed&lt;/h3&gt;
-</code></pre>
-<p><div>
-<h4>Description</h4>
-<p>
-This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
-<div class="PropertyDescription">You can only configure this option if the Power Profile is set to Custom. If a PCI Express device does not run properly at its optimal speed, lowering the speed at which the device is running can address this issue. This option enables you to lower the maximum PCI Express speed at which the server allows PCI Express devices to operate. You can also use it to address issues with problematic PCI Express devices. Setting this value to Maximum Supported configures the platform to run at the maximum speed supported by the platform or the PCIe device, whichever is lower.</div>
-</div>
-<div id="HpBios Attributes:MaxPcieSpeed" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"MaxSupported"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Maximum Supported&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"PcieGen1"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;PCIe Generation 1.0&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-<tr>
-<td class="HTTPOperation">PATCH</td>
-<td class="HTTPSupport">
-This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"MemFastTraining"</p>
-<pre><code> : Memory Fast Training&lt;/h3&gt;
-</code></pre>
-<p><div>
-<h4>Description</h4>
-<p>
-This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
-<div class="PropertyDescription">Use this option to configure memory training on server reboots. When enabled, the platform uses the previously saved memory training parameters determined from the last cold boot of the server, which improves the server boot time. When disabled, the platform performs a full-memory training on every server reboot.</div>
-</div>
-<div id="HpBios Attributes:MemFastTraining" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Enabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Disabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-<tr>
-<td class="HTTPOperation">PATCH</td>
-<td class="HTTPSupport">
-This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"MinProcIdlePkgState"</p>
-<pre><code> : Minimum Processor Idle Power Package C-State&lt;/h3&gt;
-</code></pre>
-<p><div>
-<h4>Description</h4>
-<p>
-This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
-<div class="PropertyDescription">You can configure this option only if the Power Profile is set to Custom. Use this option to select the lowest idle package power state (C-state) of the processor. The processor automatically transitions into package C-states based on the Core C-states in which cores on the processor have transitioned. The higher the package C-state, the lower the power usage of that idle package state. (Package C6 (retention) is the lowest power idle package state supported by the processor).</div>
-</div>
-<div id="HpBios Attributes:MinProcIdlePkgState" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"C6Retention"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Package C6 (retention) State&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"C6NonRetention"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Package C6 (non-retention) State&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"NoState"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;No Package State&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-<tr>
-<td class="HTTPOperation">PATCH</td>
-<td class="HTTPSupport">
-This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"MinProcIdlePower"</p>
-<pre><code> : Minimum Processor Idle Power Core C-State&lt;/h3&gt;
-</code></pre>
-<p><div>
-<h4>Description</h4>
-<p>
-This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
-<div class="PropertyDescription">You can only configure this option if Power Profile is set to Custom. Use this option to select the lowest idle power state (C-state) of the processor that the operating system uses. The higher the C-state, the lower the power usage of that idle state. (C6 is the lowest power idle state supported by the processor).</div>
-</div>
-<div id="HpBios Attributes:MinProcIdlePower" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"C6"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;C6 State&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"C3"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;C3 State&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"C1E"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;C1E State&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"NoCStates"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;No C-states&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-<tr>
-<td class="HTTPOperation">PATCH</td>
-<td class="HTTPSupport">
-This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"MixedPowerSupplyReporting"</p>
-<pre><code> : Mixed Power Supply Reporting&lt;/h3&gt;
-</code></pre>
-<p><div>
-<h4>Description</h4>
-<p>
-This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
-<div class="PropertyDescription">When enabled, the server logs a message that a mixed power supply configuration is present. When disabled, the server no longer logs messages that a mixed power supply configuration is present.</div>
-</div>
-<div id="HpBios Attributes:MixedPowerSupplyReporting" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Enabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Disabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-<tr>
-<td class="HTTPOperation">PATCH</td>
-<td class="HTTPSupport">
-This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"NetworkBootRetry"</p>
-<pre><code> : Network Boot Retry Support&lt;/h3&gt;
-</code></pre>
-<p><div>
-<h4>Description</h4>
-<p>
-This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
-<div class="PropertyDescription">Use this option to disable the Network Boot Retry setting. By default, the System BIOS attempts to boot the Network device (such as a PXE device) up to 20 times before moving to the next IPL device.</div>
-</div>
-<div id="HpBios Attributes:NetworkBootRetry" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Enabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Disabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 --></p>
-
