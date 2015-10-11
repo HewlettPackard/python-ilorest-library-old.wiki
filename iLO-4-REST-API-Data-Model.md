@@ -1,41 +1,5 @@
 # HP RESTful API Data Model Reference for iLO 4—Redfish 1.0 Conformance
 
-### Abstract
-
-This document is a reference to the types, properties, and attributes in the HP RESTFul API for iLO 4 2.20 and later.
-
-| 
-
-HP Part Number: 795535-004
-
- |
-| 
-
-Published: October 2015
-
- |
-| 
-
-Edition: 1
-
- |
-
-### Copyright and Acknowledgements
-
-© Copyright 2015 Hewlett-Packard Development Company, L.P.
-
-Confidential computer software. Valid license from HP required for possession, use or copying. Consistent with FAR 12.211 and 12.212, Commercial Computer Software, Computer Software Documentation, and Technical Data for Commercial Items are licensed to the U.S. Government under vendor's standard commercial license.
-
-The information contained herein is subject to change without notice. The only warranties for HP products and services are set forth in the express warranty statements accompanying such products and services. Nothing herein should be construed as constituting an additional warranty. HP shall not be liable for technical or editorial errors or omissions contained herein.
-
-#### Acknowledgments
-
-Microsoft®, Windows®, Windows® XP, Windows NT®, and Google Chrome® are U.S. registered trademarks of Microsoft Corporation.
-
-Java and Oracle are registered trademarks of Oracle and/or its affiliates.
-
-UNIX® is a registered trademark of The Open Group.
-
 # Prerequisites and Audience
 
 This paper assumes the reader is familiar with HTTP operations and RESTful web service APIs. The reader should be familiar with JSON and UTF-8 encoding as well as HTTP operations and headers.
@@ -17486,8 +17450,15 @@ This property may be PATCHed if the resource instance of this type supports PATC
 "DcuStreamPrefetcher"
 : DCU Stream Prefetcher</h3>
 
+<h3 class="PropertyName">
+"DcuStreamPrefetcher"
+
+: DCU Stream Prefetcher</h3>
+
 <div>
 <h4>Description</h4>
 <p>
 This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
-<div class="PropertyDescription">Use this option to disable the processor DCU Stream Prefetcher feature. In some cases, setting this option to disabled can improve performance. Typically, setting this option to enabled provides better performance. Only disable this option after performing application etc....
+<div class="PropertyDescription">Use this option to disable the processor DCU Stream Prefetcher feature. In some cases, setting this option to disabled can improve performance. Typically, setting this option to enabled provides better performance. Only disable this option after performing application benchmarking to verify improved performance in your environment.</div>
+</div>
+
