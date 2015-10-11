@@ -17484,7 +17484,6 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </div>
 <h3 class="PropertyName">
 "DcuStreamPrefetcher"
-
 : DCU Stream Prefetcher</h3>
 
 <div>
@@ -17492,4 +17491,3 @@ This property may be PATCHed if the resource instance of this type supports PATC
 <p>
 This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
 <div class="PropertyDescription">Use this option to disable the processor DCU Stream Prefetcher feature. In some cases, setting this option to disabled can improve performance. Typically, setting this option to enabled provides better performance. Only disable this option after performing application benchmarking to verify improved performance in your environment.</div>
-</div>
