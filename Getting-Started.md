@@ -902,81 +902,34 @@ Existing example resource:<br>
 {<br> &quot;iSCSIBootSources&quot;: [<br> {},<br> {<br> &quot;iSCSIConnectRetry&quot;: 2<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 3,<br> &quot;iSCSIBootAttemptName&quot;: &quot;Name&quot;,<br> &quot;iSCSINicSource&quot;: &quot;NicBootX&quot;,<br> ...<br> },<br> {}<br> ]<br> }<br>
 Use an empty object in the position of instance 1 to indicate that it should not be modified.<br>Use an object in the position of instance 2 containing the properties that should be modified--all<br>omitted properties will remain unmodified.<br>
 To add a new boot source, find any position of instance 0 and replace it with an object<br>containing all the new settings, and most importantly, a new unique value of<br>iSCSIBootAttemptInstance.<br>
-4. 
-Change the iSCSI software initiator settings.<br>
+4. Change the iSCSI software initiator settings.<br>
 PATCH {ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings<br>
-Boot settings<br>
+
+## Boot settings<br>
 29<br>
 <hr>
 <A name=30></a>Boot settings<br>
-UEFI boot structured name string<br>
+### UEFI boot structured name string<br>
 This UEFI boot structured name string is unique and represents each UEFI boot option in the system.<br>Software can identify and manipulate devices using the string's fixed format as defined in this<br>specification. Software can assume that the string unique for each boot device in the UEFI BootOrder.<br>
 The UEFI boot structured name string is divided into sections separated by `.' characters, using the<br>following format:<br>
 <i>&lt;DeviceType&gt;</i>.<i>&lt;Location&gt;</i>.<i>&lt;Instance&gt;</i>.<i>&lt;Sub-instance&gt;</i>.<i>&lt;Qualifier&gt;</i><br>
-·<br>
-DeviceType: The first section describes the device type (For example, HD, CD, NIC, and PCI.).<br>
-·<br>
-Location: The second and the third section together describes the location of the device (For<br>example, Slot.7 or Emb.4).<br>
-·<br>
-Instance: The third section is used with the <i>Location </i>section to describe the device location<br>(for example, the slot number or embedded instance number).<br>
-·<br>
-Sub-instance: The fourth section is optional, and is used as a sub-instance number in case of<br>multiple boot options using the same instance. For example, this can be the port number for<br>a multi-port NIC.<br>
-·<br>
-Qualifier: The fifth section is optional, and describes the logical protocol (for example, IPv4,<br>IPv6, and iSCSI).<br>
+* DeviceType: The first section describes the device type (For example, HD, CD, NIC, and PCI.).<br>
+* Location: The second and the third section together describes the location of the device (For<br>example, Slot.7 or Emb.4).<br>
+* Instance: The third section is used with the <i>Location </i>section to describe the device location<br>(for example, the slot number or embedded instance number).<br>
+* Sub-instance: The fourth section is optional, and is used as a sub-instance number in case of<br>multiple boot options using the same instance. For example, this can be the port number for<br>a multi-port NIC.<br>
+* Qualifier: The fifth section is optional, and describes the logical protocol (for example, IPv4,<br>IPv6, and iSCSI).<br>
 The Structured Boot String information is part of the BootSources[]property in the<br>HpServerBootSettings object and the StructuredName property in the<br>HpServerPciDevice object.<br>
-Table 1 Examples<br>
-HD.Emb.4.2<br>
-The second instance of a hard drive in embedded SA<br>controller bay 4<br>
-NIC.Slot.7.2.IPv4<br>
-Port 2 of a NIC in PCIe slot 7, which is enabled for PXE<br>IPv4<br>
-NIC.FlexLOM.1.1.IPv6<br>
-Port 1 of an embedded NIC FlexLOM, which is enabled<br>for PXE IPv6<br>
-PCI.Slot.6.1<br>
-PCIe card in slot 6<br>
-HD.FrontUSB.2.2<br>
-Second partition of a flash drive in front USB port 2<br>
-Table 2 Examples of currently supported Structured Boot Strings<br>
-Structure Boot String<br>
-Device Type<br>
-Location<br>
-Instance<br>
-Sub instance<br>
-Qualifier<br>
-Examples<br>
-Smart Array Hard Embedded<br>
-Bay number<br>
-Incremental by<br>
-HD.Emb.1.1<br>
-Drive<br>
-LUN<br>
-Slot<br>
-Slot number<br>
-Incremental by<br>
-HD.Slot.1.1<br>
-LUN<br>
-Smart Array<br>
-Embedded<br>
-Controller Instance 1<br>
-RAID.Emb.1.1<br>
-Controller<br>
-Slot<br>
-Slot number<br>
-1<br>
-RAID.Slot.1.1<br>
-Dynamic Smart<br>
-Embedded<br>
-1<br>
-1<br>
-Storage.Emb.1.1<br>
-Array Controller<br>(Software RAID)<br>
-Dynamic Smart<br>
-Slot<br>
-Controller Instance 1<br>
-Storage.Slot.1.1<br>
-Array Controller<br>(Software RAID)<br>
-30<br>
-Examples using the HP RESTful API for iLO<br>
-<hr>
+
+
+**Table 1 Examples**
+
+Table 1 Examples | 
+------------- | -------------
+HD.Emb.4.2  | Successful operation
+NIC.Slot.7.2.IPv4  | Client-side error with error message returned
+5xx  | iLO error with error message returned
+
+
 <A name=31></a>Table 2 Examples of currently supported Structured Boot Strings <i>(continued)</i><br>
 Structure Boot String<br>
 Device Type<br>
