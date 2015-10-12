@@ -1,131 +1,38 @@
 # Managing HP Servers Using the HP RESTful API for ILO
 
 # Contents
-* [Introduction][introduction]
-* [Redfish 1.0][redfish 1.0]
-* [Learning about REST APIs architected using HATEOAS][Learning about REST APIs architected using HATEOAS]
-* [Key benefits of the HP RESTful API][Key benefits of the HP RESTful API]
-* [Resource Operations][Resource Operations]
-* [Return codes][Return codes]
-* [HP RESTful Interface Tool and Python Examples][HP RESTful Interface Tool and Python Examples]
-* [Perform your first REST API operation][Perform your first REST API operation]
-* [Using CURL][Using CURL]
-* [HTTP response headers][HTTP response headers]
-* [Root JSON object][Root JSON object]
-* [Type and resource version][Type and resource version]
-* [HP OneView Information][HP OneView Information]
-* [Links][Links]
-* [Navigating the data model][Navigating the data model]
-* [Basic Authentication][Basic Authentication]
-* [Session management][Session management]
-* [Navigating the data model][Navigating the data model]
-* [Collections][Collections]
-* [Computer System][Computer System]
-* [Chassis][Chassis]
-* [Manager][Manager]
-* [Schemas][Schemas]
-* [Finding message registries and schema][Finding message registries and schema]
-* [Offline .zip file in HP Service Pack for ProLiant][Offline .zip file in HP Service Pack for ProLiant]
-* [5 Examples using the HP RESTful API for iLO][5 Examples using the HP RESTful API for iLO]
-* [Accessing the HP RESTful API for iLO using Python][Accessing the HP RESTful API for iLO using Python]
-* [BIOS][BIOS]
-* [About BIOS][About BIOS]
-* [Changing settings and understanding Settings Results][Changing settings and understanding Settings Results]
-* [Reading BIOS Defaults][Reading BIOS Defaults]
-* [Attribute registry][Attribute registry]
-* [Update the BIOS Password Example][Update the BIOS Password Example]
-* [Update the BIOS Settings Example][Update the BIOS Settings Example]
-* [Enable BIOS UEFI Secure Boot example][Enable BIOS UEFI Secure Boot example]
-* [Revert BIOS UEFI settings to default example][Revert BIOS UEFI settings to default example]
-* [Configure the iSCSI Software Initiator example][Configure the iSCSI Software Initiator example]
-* [Boot Settings][Boot Settings]
-* [UEFI boot structured name string][UEFI boot structured name string]
-* [Change UEFI boot order example][Change UEFI boot order example]
-* [BIOS administrator password considerations][BIOS administrator password considerations]
-* [Reset all BIOS and boot order settings to factory defaults][Reset all BIOS and boot order settings to factory defaults]
-* [Power][Power]
-* [Reset a Server Example][Reset a Server Example]
-* [Error messages and registries in the HP RESTful API for iLO][Error messages and registries in the HP RESTful API for iLO]
-* [Creating clients and avoiding incorrect assumptions][Creating clients and avoiding incorrect assumptions]
-* [RESTful Events and the Event Service][RESTful Events and the Event Service]
-* [Subscribing for Events][Subscribing for Events]
-* [Troubleshooting][Troubleshooting]
-* [Resetting the HP RESTful API][Resetting the HP RESTful API]
-* [HP RESTful API functionality for Gen9 servers][HP RESTful API functionality for Gen9 servers]
-* [Support and other resources][Support and other resources]
-* [Information to collect before you contact HP][Information to collect before you contact HP]
-* [How to contact HP][How to contact HP]
-* [Software Technical Support and Update Service][Software Technical Support and Update Service]
-* [How to use Software Technical Support and Update Service][How to use Software Technical Support and Update Service]
-* [HP Support Center][HP Support Center]
-* [HP authorized resellers][HP authorized resellers]
-* [Related information][Related information]
-* [Documentation feedback][Documentation feedback]
 
-
-[introduction]: https://github.com/myproject/wiki/Home
-[redfish 1.0]: https://github.com/myproject/wiki/Technical-documentation
-[Learning about REST APIs architected using HATEOAS]: https://github.com/myproject/wiki/User-manual
-[Key benefits of the HP RESTful API]: https://github.com/myproject/wiki/Home
-[Resource Operations]: https://github.com/myproject/wiki/User-manual
-[Return codes]: https://github.com/myproject/wiki/User-manual
-[Get started using the HP RESTful API]: https://github.com/myproject/wiki/User-manual
-[HP RESTful Interface Tool and Python Examples]: https://github.com/myproject/wiki/User-manual
-[Perform your first REST API operation]: https://github.com/myproject/wiki/User-manual
-[Using CURL]: https://github.com/myproject/wiki/User-manual
-[HTTP response headers]: https://github.com/myproject/wiki/User-manual
-[Root JSON object]: https://github.com/myproject/wiki/User-manual
-[Type and resource version]: https://github.com/myproject/wiki/User-manual
-[HP OneView Information]: https://github.com/myproject/wiki/User-manual
-[Links]: https://github.com/myproject/wiki/Home
-[Navigating the data model]: https://github.com/myproject/wiki/Home
-[Basic Authentication]: https://github.com/myproject/wiki/Home
-[Session management]: https://github.com/myproject/wiki/Home
-[Navigating the data model]: https://github.com/myproject/wiki/Home
-[Collections]: https://github.com/myproject/wiki/Home
-[Computer System]: https://github.com/myproject/wiki/Home
-[Chassis]: https://github.com/myproject/wiki/Home
-[Manager]: https://github.com/myproject/wiki/Home
-[Schemas]: https://github.com/myproject/wiki/Home
-[Finding message registries and schema]: https://github.com/myproject/wiki/Home
-[Offline .zip file in HP Service Pack for ProLiant]: https://github.com/myproject/wiki/Home
-[Handling Schema Version: Forward and backward compatibilit]: https://github.com/myproject/wiki/Home
-[5 Examples using the HP RESTful API for iLO]: https://github.com/myproject/wiki/Ho
-[Accessing the HP RESTful API for iLO using Python]: https://github.com/myproject/wiki/Home
-[BIOS]: https://github.com/myproject/wiki/Home
-[About BIOS]: https://github.com/myproject/wiki/Home
-[Changing settings and understanding Settings Results]: https://github.com/myproject/wiki/Home
-[Reading BIOS Defaults]: https://github.com/myproject/wiki/Home
-[Attribute registry]: https://github.com/myproject/wiki/Home
-[Update the BIOS Passwords Example]: https://github.com/myproject/wiki/Home
-[Update the BIOS Settings Example]: https://github.com/myproject/wiki/Home
-[Enable BIOS UEFI Secure Boot example]: https://github.com/myproject/wiki/Home
-[Revert BIOS UEFI settings to default example]: https://github.com/myproject/wiki/Home
-[Configure the iSCSI Software Initiator example]: https://github.com/myproject/wiki/Home
-[Boot Settings]: https://github.com/myproject/wiki/Home
-[UEFI boot structured name string]: https://github.com/myproject/wiki/Home
-[Change UEFI boot order example]: https://github.com/myproject/wiki/Home
-[BIOS administrator password considerations]: https://github.com/myproject/wiki/Home
-[Reset all BIOS and boot order settings to factory defaults]: https://github.com/myproject/wiki/Home
-[Power]: https://github.com/myproject/wiki/Home
-[Reset a Server Example]: https://github.com/myproject/wiki/Home
-[Error messages and registries in the HP RESTful API for iLO]: https://github.com/myproject/wiki/Home
-[Creating clients and avoiding incorrect assumptions]: https://github.com/myproject/wiki/Home
-[RESTful Events and the Event Service]: https://github.com/myproject/wiki/Home
-[Subscribing for Events]: https://github.com/myproject/wiki/Home
-[Troubleshooting]: https://github.com/myproject/wiki/Home
-[Resetting the HP RESTful API]: https://github.com/myproject/wiki/Home
-[HP RESTful API functionality for Gen9 servers]: https://github.com/myproject/wiki/Home
-[Support and other resources]: https://github.com/myproject/wiki/Home
-[Information to collect before you contact HP]: https://github.com/myproject/wiki/Home
-[How to contact HP]: https://github.com/myproject/wiki/Home
-[Software Technical Support and Update Service]: https://github.com/myproject/wiki/Home
-[How to use Software Technical Support and Update Service]: https://github.com/myproject/wiki/Home
-[HP Support Center]: https://github.com/myproject/wiki/Home
-[HP authorized resellers]: https://github.com/myproject/wiki/Home
-[Related information]: https://github.com/myproject/wiki/Home
-[Documentation feedback]: https://github.com/myproject/wiki/Home
-
+<A href="displays.html#5">Introduction<br></a><A href="displays.html#6">Redfish 1.0 conformance<br></a><A href="displays.html#7">Learning about REST APIs architected using HATEOAS</a><br>
+<A href="displays.html#7">Key benefits of the HP RESTful API<br>Resource operations<br></a><A href="displays.html#8">Return codes</a><br>
+<A href="displays.html#9">Get started using the HP RESTful API</a><br>
+<A href="displays.html#9">HP RESTful Interface Tool and Python Examples<br>Perform your first REST API operation</a><br>
+<A href="displays.html#10">Using CURL<br>HTTP response headers<br></a><A href="displays.html#11">Root JSON object</a><br>
+<A href="displays.html#12">Type and resource version<br>HP OneView Information<br>Links<br>Navigating the data model</a><br>
+<A href="displays.html#14">Basic Authentication<br></a><A href="displays.html#15">Session management<br></a><A href="displays.html#16">Navigating the data model</a><br>
+<A href="displays.html#16">Collections<br></a><A href="displays.html#18">Computer system<br>Chassis<br></a><A href="displays.html#19">Manager</a><br>
+<A href="displays.html#19">Schemas</a><br>
+<A href="displays.html#19">Finding message registries and schema</a><br>
+<A href="displays.html#19">Offline .zip file in HP Service Pack for ProLiant</a><br>
+<A href="displays.html#20">Handling Schema Version: Forward and backward compatibility</a><br>
+<A href="displays.html#21">Examples using the HP RESTful API for iLO</a><br>
+<A href="displays.html#21">Accessing the HP RESTful API for iLO using Python<br>BIOS</a><br>
+<A href="displays.html#21">About BIOS</a><br>
+<A href="displays.html#22">Changing settings and understanding SettingsResults<br>Reading BIOS Defaults<br></a><A href="displays.html#23">Attribute registry</a><br>
+<A href="displays.html#26">Update the BIOS passwords example<br>Update the BIOS settings example<br></a><A href="displays.html#27">Enable BIOS UEFI Secure Boot example<br>Revert BIOS UEFI settings to default example<br></a><A href="displays.html#28">Configure the iSCSI Software Initiator example</a><br>
+<A href="displays.html#29">Boot settings</a><br>
+<A href="displays.html#30">UEFI boot structured name string<br></a><A href="displays.html#32">Change UEFI boot order example<br></a><A href="displays.html#33">BIOS administrator password considerations<br>Reset all BIOS and boot order settings to factory defaults</a><br>
+<A href="displays.html#33">Power</a><br>
+<A href="displays.html#33">Reset a server example</a><br>
+<A name=4></a><A href="displays.html#35">Error messages and registries in the HP RESTful API for iLO<br></a><A href="displays.html#36">Creating clients and avoiding incorrect assumptions<br></a><A href="displays.html#38">8 RESTful Events and the Event Service</a><br>
+<A href="displays.html#38">Subscribing for Events</a><br>
+<A href="displays.html#40">Troubleshooting</a><br>
+<A href="displays.html#40">Resetting the HP RESTful API</a><br>
+<A href="displays.html#42">HP RESTful API functionality for Gen9 servers<br></a><A href="displays.html#44"> Support and other resources</a><br>
+<A href="displays.html#44">Information to collect before you contact HP<br>How to contact HP<br>Software Technical Support and Update Service</a><br>
+<A href="displays.html#44">How to use Software Technical Support and Update Service</a><br>
+<A href="displays.html#44">HP Support Center<br></a><A href="displays.html#45">HP authorized resellers<br>Related information</a><br>
+<A href="displays.html#46">Documentation feedback</a><br>
+<hr></p>
 
 # 1 Introduction
 The HP RESTful API for iLO 4 and iLO Chassis Management Module is a programming
@@ -966,680 +873,730 @@ When the sever is reset, the BIOS UEFI settings are reverted to default.
 specific settings in one operation.
 
 ## Configure the iSCSI Software Initiator example
-The iSCSI Software Initiator allows you to configure an iSCSI target device to be used as a boot
-source. The BIOS current configuration object contains a link to a separate resource of type
-HpiSCSISoftwareInitiator. The BIOS current configuration resource and the iSCSI Software
-Initiator current configuration resources are read-only. To change iSCSI settings, you need to follow
-another link to the Settings resource, which allows PUT and PATCH operations.
-The iSCSI target configurations are represented in an iSCSIBootSources property, that is an
-array of objects, each containing the settings for a single target. The size of the array represents
-the total number of iSCSI boot sources that can be configured at the same time. Many mutable
-properties exist, including iSCSIBootAttemptInstance, which can be set to a unique integer
-in the range [1, N], where N is the boot sources array size. By default, this instance number is 0
-for all objects, indicating that the object should be ignored when configuring iSCSI.
-Each object also contains two read-only properties—StructuredBootString and
-UEFIDevicePath, which are only populated after the target has been successfully configured
-as a boot source. More information about each property is available in the corresponding schema.
-The iSCSI initiator name is represented by the iSCSIInitiatorName property.
-An additional read-only property, iSCSINicSources, is only shown in the iSCSI current
-configuration resource. This property is an array of strings representing the possible NIC instances
-that can be used as targets for iSCSI boot configuration. To confirm which NIC device each string
-corresponds to, it is recommended to cross-reference two other resources:
-* A resource of type HpBiosMapping can be found through a Mappings link in the BIOS
-current configurations resource. Within its BiosPciSettingsMappings property is an
-array of mappings between BIOS-specific device strings (such as the NIC source string) and
-a CorrelatableID string that can be used to refer to the same device in non-BIOS contexts.
-* A collection of HpServerPciDevices may be found through a PCIDevices link in the
-ComputerSystem resource. The specific PCI device corresponding to the NIC instance can
-be found by searching for the CorrelatableID that will usually match a UEFIDevicePath.
-Once the HpServerPciDevice resource is found, you have access to all the human-readable
-properties useful for describing a NIC source.
-Changing the iSCSIBootSources and iSCSIInitiatorName settings can be done through
-PATCH operations, very similar to how HpBios settings are changed. However, whereas all BIOS
-settings are located in a single flat object, iSCSI settings are nested into arrays and sub-objects.
-When doing a PATCH operation, use empty objects ({}) in place of those boot source objects that
-you do not want to alter.
 
-**Example 1 Configuring the iSCSI Software Initiator example**
-This example covers a situation where you have configured two iSCSI boot sources, and you would
-like to edit some existing settings, and add a third source.
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child
-resource of type HpiSCSISoftwareInitiator that allows PATCH operations.
-{ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings
-2. Inspect the existing iSCSIBootSources array. You need to inspect the
-iSCSIBootAttemptInstance property of each object to find the boot sources you are
-prefer to change.
-Existing example resource:
-{
-"iSCSIBootSources": [
-{
-"iSCSIBootAttemptInstance": 1,
-...
-},
-{
-"iSCSIBootAttemptInstance": 2,
-...
-},
-{
-"iSCSIBootAttemptInstance": 0,
-...
-},
-{
-"iSCSIBootAttemptInstance": 0,
-...
-}
-],
-...
-}
-3. Create a new JSON object with the iSCSIBootSources property.
-{
-"iSCSIBootSources": [
-{},
-{
-"iSCSIConnectRetry": 2
-},
-{
-"iSCSIBootAttemptInstance": 3,
-"iSCSIBootAttemptName": "Name",
-"iSCSINicSource": "NicBootX",
-...
-},
-{}
-]
-}
-Use an empty object in the position of instance 1 to indicate that it should not be modified.
-Use an object in the position of instance 2 containing the properties that should be modified—all
-omitted properties will remain unmodified.
-To add a new boot source, find any position of instance 0 and replace it with an object
-containing all the new settings, and most importantly, a new unique value of
-iSCSIBootAttemptInstance.
-4. Change the iSCSI software initiator settings.
-PATCH {ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings
+The iSCSI Software Initiator allows you to configure an iSCSI target device to be used as a boot<br>source. The BIOS current configuration object contains a link to a separate resource of type<br>HpiSCSISoftwareInitiator. The BIOS current configuration resource and the iSCSI Software<br>Initiator current configuration resources are read-only. To change iSCSI settings, you need to follow<br>another link to the Settings resource, which allows PUT and PATCH operations.<br>
 
-**Boot settings**
-**UEFI boot structured name string**
-This UEFI boot structured name string is unique and represents each UEFI boot option in the system.
-Software can identify and manipulate devices using the string’s fixed format as defined in this
-specification. Software can assume that the string unique for each boot device in the UEFI BootOrder.
-The UEFI boot structured name string is divided into sections separated by ‘.’ characters, using the
-following format:
-<DeviceType>.<Location>.<Instance>.<Sub-instance>.<Qualifier>
-• DeviceType: The first section describes the device type (For example, HD, CD, NIC, and PCI.).
-• Location: The second and the third section together describes the location of the device (For
-example, Slot.7 or Emb.4).
-• Instance: The third section is used with the Location section to describe the device location
-(for example, the slot number or embedded instance number).
-• Sub-instance: The fourth section is optional, and is used as a sub-instance number in case of
-multiple boot options using the same instance. For example, this can be the port number for
-a multi-port NIC.
-• Qualifier: The fifth section is optional, and describes the logical protocol (for example, IPv4,
-IPv6, and iSCSI).
-The Structured Boot String information is part of the BootSources[]property in the
-HpServerBootSettings object and the StructuredName property in the
-HpServerPciDevice object.
-Table 1 Examples
-The second instance of a hard drive in embedded SA
-controller bay 4
-HD.Emb.4.2
-Port 2 of a NIC in PCIe slot 7, which is enabled for PXE
-IPv4
-NIC.Slot.7.2.IPv4
-Port 1 of an embedded NIC FlexLOM, which is enabled
-for PXE IPv6
-NIC.FlexLOM.1.1.IPv6
-PCI.Slot.6.1 PCIe card in slot 6
-HD.FrontUSB.2.2 Second partition of a flash drive in front USB port 2
-Table 2 Examples of currently supported Structured Boot Strings
-Structure Boot String
-Device Type Location Instance Sub instance Qualifier Examples
-Incremental by HD.Emb.1.1
-LUN
-Smart Array Hard Embedded Bay number
-Drive
-Incremental by HD.Slot.1.1
-LUN
-Slot Slot number
-Smart Array Embedded Controller Instance 1 RAID.Emb.1.1
-Controller
-Slot Slot number 1 RAID.Slot.1.1
-Dynamic Smart Embedded 1 1 Storage.Emb.1.1
-Array Controller
-(Software RAID)
-Dynamic Smart Slot Controller Instance 1 Storage.Slot.1.1
-Array Controller
-(Software RAID)
-30 Examples using the HP RESTful API for iLO
-Table 2 Examples of currently supported Structured Boot Strings (continued)
-Structure Boot String
-Device Type Location Instance Sub instance Qualifier Examples
-SATA Hard Drive Embedded SATA port # 1 HD.Emb.1.1
-SATA Controller Embedded Controller Instance 1 SATA.Emb.1.1
-All other storage Embedded 1 1 Storage.Emb.1.1
-controllers (FC,
-SAS, etc…) Slot Slot # 1 Storage.Slot.1.1
-Network Adapter LOM NIC number Port number IPv4 or IPv6 or NIC.LOM.1.2.IPv4
-1 for 1st NIC iSCSI or NIC.LOM.1.2.IPv6
-2 for 2nd NIC FCoE
-FlexibleLOM Port number IPv4 or IPv6 or NIC.FlexLOM.2.1.IPv4
-number
-FlexibleLOM
-iSCSI or NIC.FlexLOM.2.1.IPv6
-1 for 1st FlexLOM FCoE
-2 for 2nd FlexLOM
-Slot Slot number Port number IPv4 or IPv6 or NIC.Slot.3.2.Ipv4
-iSCSI or
-FCoE
-Fiber Channel Slot Slot number Port number IPv4 or IPv6 or PCI.Slot.3.1
-Adapter iSCSI or
-FCoE
-OS Boot entry Slot Incremental HD.Emb.1.2
-(such as Embedded HD.Slot.1.2
-“Windows Boot
-Manager”)
-Incremental by HD.FrontUSB.1.1
-LUN
-USB Key Front USB USB Port #
-Incremental by HD.RearUSB.1.1
-LUN
-Rear USB USB Port #
-Internal USB USB Port # HD.InternalUSB.1.1
-iLO virtual media HD.Virtual.1.1
-ISO image iLO virtual media CD.Virtual.2.1
-Virtual Install Disk Embedded store USB Port # HD.VirtualUSB.1.1
-(VID)
-Embedded User Embedded store USB Port # HD.VirtualUSB.2.1
-Partition
-USB CD/DVD Front USB USB Port # CD.FrontUSB.1.1
-Rear USB USB Port # CD.RearUSB.1.1
-Internal USB USB Port # CD.InternalUSB.1.1
-SD card SD slot USB Port # HD.SD.1.1
-Floppy Front USB USB Port # FD.FrontUSB.1.1
-Rear USB FD.RearUSB.1.1
-Embedded UEFI Embedded 1 1 Shell.Emb.1.1
-Shell
-Boot settings 31
-Table 2 Examples of currently supported Structured Boot Strings (continued)
-Structure Boot String
-Device Type Location Instance Sub instance Qualifier Examples
-UEFI applications Embedded 1 Incremental App.Emb.1.1
-(embedded in the
-ROM firmware)
-App.Emb.1.2
-App.Emb.1.3
-(Diag, System
-Utility, etc..)
-File URL Different URL 1 File.URL.1.1
-Increased by 1
-HP RAM Disk RAM Memory 1 Port number RAMDisk.Emb.1.1
-Device
-Any USB device in 1 Generic.USB.1.1
-the system
-Special USB
-device class with
-Device Path:
-UsbClass(0xFFFF,
-0xFFFF, 0xFF,
-0xFF, 0xFF)
-Empty slot, no Slot Slot number 1 PCI.Slot.2.1
-device
-Unknown device Embedded Slot number or 1 Incremental Unknown.Slot.1.1
-Slot Unknown.Unknown.1.1
-Unknown location
-NVMe drive NVMe.Slot.1.1
-number (The
-NVMe Slot Slot number
-number is based
-on bus
-enumeration
-sequence).
-1 (Each drive bay NVMe.Emb.1.1
-has 1 NVMe
-drive.)
-NVMe Embedded Bay number
-Change UEFI boot order example
-The BIOS current configuration object contains a link to a separate read-only resource of type
-HpServerBootSettings that lists the UEFI Boot Order current configuration. This is the system
-boot order when the system is configured in the UEFI Boot Mode. The UEFI Boot Order current
-configuration resource contains a BootSources property, which is an array of UEFI boot sources.
-Each object in that array has a unique StructuredBootString, among other properties that
-identify that boot source.
-The UEFI boot order list itself is represented in a separate PersistentBootConfigOrder
-property that is an ordered array of boot sources, each referenced by its
-StructuredBootString. In addition, a DesiredBootDevices property lists a separate
-ordered list of desired boot sources that might not be listed in the BootSources property. This is
-useful for configuring boot from a specific SCSI or FC LUN or iSCSI target that might have not
-been configured (and discovered by BIOS) yet.
-As with the BIOS current configuration resource, the UEFI Boot Order current configuration resource
-is read only (as evident by the allow header, which do not list PATCH as an allowed operation).
-To change the UEFI Boot Order, you need to follow the link to a separate Settings resource that
-you can perform a PATCH operation on that contains the pending UEFI Boot Order settings, and
-32 Examples using the HP RESTful API for iLO
-update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in
-that Settings resource. The settings remain pending until next reboot, and the results are reflected
-back in the SettingsResults property in the UEFI Boot Order current configuration resource.
-Prerequisites
-• Minimum required session ID privileges: Configure
-Changing UEFI boot order example
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type
-HpServerBootSettings that allows PATCH operations (there might be more than one but for this exercise, just
-choose the first one).
-{ilo-ip-address}/rest/v1/Systems/1/BIOS/Boot/Settings
-2. Obtain the UEFI boot order.
-GET {ilo-ip-address}/rest/v1/Systems/1/BIOS/Boot/Settings
-3. Create a new JSON object with the PersistentBootConfigOrder property and change the boot order.
-4. Change the UEFI boot order. You only need to send the updated PersistentBootConfigOrder property in
-the request body.
-PATCH {ilo-ip-address}/rest/v1/Systems/1/BIOS/Boot/Settings
-When the sever is reset, the new boot order is validated and used.
-BIOS administrator password considerations
-If you have enabled a BIOS administrator password, you must supply extra information upon a
-BIOS Settings PATCH or PUT operation. The PATCH or PUT operation must include an extra HTTP
-header:
-HTTP Header Name Value
-A string consisting of the uppercase SHA256 hex digest of the administrator password.
-In Python this is
-hashlib.sha256(bios_password.encode()).hexdigest().upper().
-X-HPRESTFULAPI-AuthToken
-Reset all BIOS and boot order settings to factory defaults
-Reseting all BIOS and boot order settings to factory defaults
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type
-HpBios that allows PATCH operations (there might be more than one but for this exercise, just choose the first one).
-{ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
-2. Obtain the BIOS and boot order settings.
-GET {ilo-ip-address}/rest/v1/Systems/1/BIOS
-3. Create a new JSON object with the RestoreManufacturingDefaults property and change the value to yes.
-4. Reset the BIOS and boot order settings. You only need to send the updated RestoreManufacturingDefaults
-property in the request body.
-PATCH {ilo-ip-address}/rest/v1/Systems/1/BIOS
-Power
-Reset a server example
-Python: See ex2_reset_server() in the Python example code.
-Power 33
-Server power control is a system-node-level entity, not a chassis-level control. For example, you
-can turn on one node in a multi-node chassis. You control power by performing an HTTP operation
-on a computer system node object. For more information about computer system node objects,
-see “Computer system” (page 18).
-Some operations in the interface are not truly RESTful GET, PUT, POST, DELETE, or PATCH. They
-are called custom actions and are performed with an HTTP POST containing a specific request
-payload. Typically, actions are defined when the action you want to perform is not adequately
-represented by the properties available in the type. For example, a power button is not readable,
-so you cannot GET the status of the power button. In this case, pressing the power button is an
-action.
-Actions are POST operations with an Action property that names the action to perform and zero
-or more parameter properties.
-Prerequisites
-• Minimum required session ID privileges: Configure
-Resetting a server example
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem that allows POST operations.
-{ilo-ip-address}/rest/v1/Systems/1
-2. Construct an Action object to submit to iLO.
-{"Action":"Reset","ResetType":"ForceRestart"}
-3. Change the Action and ResetType properties to {"Action":"Reset","ResetType":"ForceRestart"}.
-4. Reset the server.
-POST {ilo-ip-address}/rest/v1/Systems/1
-The server resets and reboots.
-34 Examples using the HP RESTful API for iLO
-6 Error messages and registries in the HP RESTful API for
-iLO
-Error messages appear in several places in the HP RESTful API for iLO.
-• An immediate response to an HTTP operation.
-• A SettingsResult in the data model where other providers, such as BIOS, processed the
-settings at some point and want to communicate status in the model.
-All error cases use a basic error JSON structure called ExtendedError (ExtendedInfo in
-Redfish), which has a Type of ExtendedError.0.9.5. The most important property in
-ExtendedError is MessageID, a string containing a lookup key into a message registry.
-MessageID helps to keep the iLO service small by keeping much of the explanatory text for an
-error out of the code. Instead, iLO supplies an ExtendedError response, where the MessageID
-provides enough information so that you can look up more details from another file.
-For example, if you POST to the iLO license service to install an iLO license, but you supply an
-incorrect key string, iLO responds with an error similar to the following:
-HTTP response 400
-{
-"Type": "ExtendedError.0.9.5",
-"MessageID": "iLO.1.0.InvalidLicenseKey"
-}
-HTTP response 400 is the standard RESTful API response to an error. In the example above, the
-error is easy to understand, but some errors are not easy to understand. To display a more
-meaningful error message, parse the string iLO.0.9.InvalidLicenseKey into the following
-components:
-• iLO.0.9—This is the base name of the message registry to consult. Look for a matching
-registry file.
-• InvalidLicenseKey—This is the lookup key into the message registry.
-The search returns a result similar to the following:
-"InvalidLicenseKey":{
-"Description": "The supplied license key is not valid.",
-"Message": "The supplied license key is not valid.",
-"Severity": "Warning",
-"NumberofArgs": 0,
-"ParamTypes": [],
-"Resolution": "Provide a valid license key."
-}
-Many error messages can also return parameters. These parameters might be plugged into the
-strings in the registry to form detailed messages tailored to the instance of the error message.
-Redfish: Redfish has an alternate error response. Consult the Redfish 1.0 specification and consult the ExtendedInfo
-schema.
-35
-7 Creating clients and avoiding incorrect assumptions
-When developing a client for the HP RESTful API, be sure to not code based upon assumptions
-that are not guaranteed. The reason avoiding these assumptions is so important is that
-implementations may vary across systems and firmware versions, and we want your code to work
-consistently.
-API Architecture
-The HP RESTful API is a hypermedia API by design. This is to avoid building in restrictive assumptions
-to the data model that will make it difficult to adapt to future hardware implementations. A
-hypermedia API avoids these assumptions by making the data model discoverable via links between
-resources.
-The client should not interact with a URI as if it will remain static. Only specific top-level URIs (any
-URI in this sample code) can be assumed as static.
-All URIs, with the exception of known top-level URIs, must be discovered dynamically by following
-the href links in the data model. Clients should not make assumptions about the URIs for the resource
-members of a collection. For instance, the URI of a collection member will NOT always be
-/rest/v1/.../collection/1, or 2. On Moonshot a System collection member might be
-/rest/v1/Systems/C1N1.
-Traversing the data model to find URIs
-Although the resources in the data model are linked together, because of cross link references
-between resources, a client may not assume the resource model is a tree. It is a graph instead, so
-any crawl of the data model should keep track of visited resources to avoid an infinite traversal
-loop.
-A reference to another resource is any property called href (@odata.id in Redfish) no matter
-whereit occurs in a resource.
-An external reference to a resource outside the data model is referred to by a property called
-"extref". Any resource referred to by extref should not be assumed to follow the conventions of the
-API.
-Type Names and Versions
-Each resource has a Type property with a value of the format Typename.x.y.z where:
-• x = major version - incrementing this is a breaking change to the schema.
-• y = minor version - incrementing this is a non-breaking additive change to the schema.
-• z = errata - non-breaking change. . For example alternate description text, spelling fixes, and
-so forth.
-On HTTP POST to Create new Resources
-When POSTing to create a resource (e.g. create an account or session), a successful response
-includes a Location HTTP header indicating the resource URI of the newly created resource. The
-POST may also include a representation of the newly created object in a JSON response body
-but may not. Do not assume the response body, but test it. It may also be an ExtendedError
-object.
-HTTP Redirect
-All clients must correctly handle HTTP redirect (e.g. 308, 301, and so on.) iLO 4 will use redirection
-as a way to alias portions of the data model and to migrate the data model to the Redfish specified
-URIs (for example, /redfish/…).
-36 Creating clients and avoiding incorrect assumptions
-FUTURE: Asynchronous tasks
-In the future some operations may start asynchronous tasks. In this case, the client should recognized
-and handle HTTP 202 if needed and the Location header will point to a resource with task
-information and status.
-Schema vs. Implementation
-The json-schema available at /rest/v1/Schemas governs the content of the resources, but keep
-in mind:
-• not every property in the schema is implemented in every implementation.
-• some properties are schemed to allow both null and another type like string or integer.
-Robust client code should check both the existence and type of interesting properties and fail
-gracefully if expectations are not met.
-Additional client information
-Clients should always be prepared for:
-• Unimplemented properties (for example, a property doesn't apply in a particular case)
-• Null values in some cases if the value of a property is not currently known due to system
-conditions
-• HTTP status codes other than 200 OK. Can your code handle an HTTP 500 Internal Server
-Error with no other info?
-• URIs are case insensitive
-• HTTP header names are case insensitive
-• JSON Properties and Enum values are case sensitive
-• A client should be tolerant of any set of HTTP headers the service returns
-37
-8 RESTful Events and the Event Service
-Starting with iLO 4 2.30, iLO now features a new event subscription service that enables you to
-subscribe to receive notifications when the REST data changes or when certain alerts occur. These
-notifications are in the form of HTTPS POST operations to a URI of your choice.
-The event service is located in the data model at /rest/v1/EventService. This resource includes a
-link to a collection of subscriptions (called EventSubscriptions located at
-/rest/v1/EventService/EventSubscriptions).
-Subscribing for Events
-In order to receive events, you must provide an HTTPS server accessible to iLO’s network with a
-URI you designate as the target for iLO-initiated HTTPS POST operations.
-Construct a JSON object conforming to the type ListenerDestination (see example) and
-POST this to the collection indicated by the EventSubscriptions link at
-/rest/v1/EventService/EventSubscriptions. If you receive an HTTP 201 Created
-response, a new subscription has been added. Note that iLO does not test the destination URI
-during this phase, so if the indicated URI is not valid, this will not be flagged until events are emitted
-and the connection to the destination fails.
-Example 2 Example POST payload to EventSubscriptions collection (ListenerDestination)
-{
-"Destination": "https://myeventreciever/eventreceiver",
-"EventTypes": [
-"ResourceAdded",
-"ResourceRemoved",
-"ResourceUpdated",
-"StatusChange",
-"Alert"
-],
-"HttpHeaders": {
-"Header”:”HeaderValue”
-},
-"TTLCount": 1440,
-"TTLUnits": "minutes",
-"Context": "context string",
-"Oem": {
-"Hp": {
-"DeliveryRetryIntervalInSeconds": 30,
-"RequestedMaxEventsToQueue": 20,
-"DeliveryRetryAttempts": 5,
-"RetireOldEventInMinutes": 10
-}
-}
-}
-Much of the above content depends entirely upon your needs and setup:
-• Destination must be an HTTPS URI accessible to iLO’s network.
-• EventTypes in the example is everything but you could remove types from the array.
-• HttpHeaders gives you an opportunity to specify any arbitrary HTTP headers you need for
-the event POST operation. Note that the subscription is readable via GET to an authorized
-iLO user.
-• Context may be any string.
-38 RESTful Events and the Event Service
-Consult the ListenerDestination schema for more details on each property. The subscription
-will automatically expire after the TTL information specified and must be renewed.
-Subscribing for Events 39
-9 Troubleshooting
-Resetting the HP RESTful API
-HP ProLiant Gen9 servers could possibly experience a RESTful API error during system boot that
-results in inability to configure the BIOS settings using the RESTful API and you can use this
-workaround to resolve it. In addition, the following persistent error message might display during
-system boot (POST) and is logged to the Integrated Management Log:
-335 HP RESTful API Error- RESTful API PUT request failed (HTTP: Status
-Code = 404)
-With iLO firmware v2.20 or later, you can reset the HP REST API. You do this through the HP
-RESTful API using any 3rd party REST web client, the HP RESTful interface tool, or from the HP
-Embedded UEFI shell restclient command.
-Procedure 1 Resolution 1: resetting the HP RESTful API using a 3rd party REST web client:
-1. Execute a POST operation to the resource at URI <ilo-ip>/rest/v1/managers/1 with
-the following JSON in the request body.
---------------- Copy Start ----------------
-{
-"Action":"ClearRestApiState",
-"Target":"/Oem/Hp"
-}
----------------- Copy End -----------------
-2. Restart the server.
-For more information on how to use a 3rd party REST web client, see Managing HP Servers Using
-the HP RESTful API at http://www.hp.com/go/restfulapi.
-Procedure 2 Resolution 2: Resetting the HP RESTful API using the HP RESTful Interface Tool
-1. Download and install the HP RESTful Interface Tool. For more information on using this tool,
-refer to http://www.hp.com/go/resttool.
-2. Copy and paste the following JSON into a text file and save it as
-hprest_tool_clear_api.json.
---------------- Copy Start ----------------
-{
-"path": "/rest/v1/managers/1",
-"body": {
-"Action":"ClearRestApiState",
-"Target":"/Oem/Hp"
-}
-}
----------------- Copy End -----------------
-3. Start the hprest tool.
-hprest
-4. Log in to iLO.
-hprest> login <ilo-ip>
-5. Run the following command, pointing to the hprest_tool_clear_api.json file.
-hprest> rawpost hprest_tool_clear_api.json
-6. Restart the server.
-Procedure 3 Resolution 3: resetting the HP RESTful API using the HP Embedded UEFI Shell
-restclient command
-1. Enter the Embedded UEFI Shell. For more information, refer to the HP UEFI Shell User Guide
-at http://www.hp.com/go/proliant/uefi.
-40 Troubleshooting
-2. Copy and paste the following JSON into an ASCII text file save it as clear_api.json on
-FAT formatted USB media.
---------------- Copy Start ----------------
-{
-"Action":"ClearRestApiState",
-"Target":"/Oem/Hp"
-}
---------------- Copy End ------------------
-3. Attach the USB media to the server.
-4. Turn on the server and boot to the HP Embedded UEFI Shell.
-5. At the UEFI shell prompt, use the partitions command to find the file system that corresponds
-to the USB media. For example, FS0, FS1, and so on.
-6. To switch to the file system, type the file system name (for example, shell>FS0: ).
-7. Execute the following command:
-Fs0:> restclient –m POST –uri “/rest/v1/managers/1” –i clear_api.json
-8. Restart the server.
-Procedure 4 Resolution 4: Resetting the HP RESTful API using the iLO SSH CLI
-1. Open an SSH connection with iLO, log in using an account with administrator privileges. For
-more information, see the HP iLO 4 Scripting and Command Line Guide at http://
-www.hp.com/go/iLO.
-2. At the CLI prompt, execute the command oemhp_clearRESTAPIstate. Note that this
-command might take a few seconds to complete.
-3. Restart the server.
-Resetting the HP RESTful API 41
-10 HP RESTful API functionality for Gen9 servers
-The following table lists the additional REST API functionality available for Gen9 servers running
-iLO 4 2.30 as compared to Gen8 servers running iLO 4 2.30.
-# UEFI enhanced memory detail
-/rest/v1/Systems/{item}/Memory/{item} HpMemory.1.0.0 #/Manufacturer
-# UEFI enhanced PCI Device detail
-/rest/v1/Systems/{item}/PCIDevices/{item} HpServerPciDevice.1.0.0 #/ClassCode
-/rest/v1/Systems/{item}/PCIDevices/{item} HpServerPciDevice.1.0.0 #/DeviceID
-/rest/v1/Systems/{item}/PCIDevices/{item} HpServerPciDevice.1.0.0 #/DeviceInstance
-/rest/v1/Systems/{item}/PCIDevices/{item} HpServerPciDevice.1.0.0 #/DeviceSubInstance
-/rest/v1/Systems/{item}/PCIDevices/{item} HpServerPciDevice.1.0.0 #/SegmentNumber
-/rest/v1/Systems/{item}/PCIDevices/{item} HpServerPciDevice.1.0.0 #/StructuredName
-/rest/v1/Systems/{item}/PCIDevices/{item} HpServerPciDevice.1.0.0 #/SubclassCode
-/rest/v1/Systems/{item}/PCIDevices/{item} HpServerPciDevice.1.0.0 #/SubsystemDeviceID
-/rest/v1/Systems/{item}/PCIDevices/{item} HpServerPciDevice.1.0.0 #/SubsystemVendorID
-/rest/v1/Systems/{item}/PCIDevices/{item} HpServerPciDevice.1.0.0 #/UEFIDevicePath
-/rest/v1/Systems/{item}/PCIDevices/{item} HpServerPciDevice.1.0.0 #/VendorID
-# UEFI PCI Slot Detail
-/rest/v1/Systems/{item}/PCISlots/{item} HpServerPCISlot.1.0.0 #/UEFIDevicePath
-# BIOS-related resources
-/rest/v1/Systems/{item}/SecureBoot HpSecureBoot.1.0.0
-/rest/v1/Systems/{item}/bios HpBios.1.2.0
-/rest/v1/Systems/{item}/bios/Settings HpBios.1.2.0
-/rest/v1/Systems/{item}/bios/iScsi/Settings HpiSCSISoftwareInitiator.1.1.0
-/rest/v1/Systems/{item}/bios/Mappings HpBiosMapping.1.2.0
-/rest/v1/Systems/{item}/bios/iScsi/BaseConfigs HpBaseConfigs.0.10.0
-/rest/v1/Systems/{item}/bios/iScsi HpiSCSISoftwareInitiator.1.1.0
-/rest/v1/Systems/{item}/bios/Boot/Settings HpServerBootSettings.1.2.0
-/rest/v1/Systems/{item}/bios/BaseConfigs HpBaseConfigs.0.10.0
-# PCI Device firmware versions
-FwSwVersionInventory.1.0.0
-#/Current/{PCIDeviceID}[]/ImageSizeBytes
-/rest/v1/Systems/{item}/FirmwareInventory
-FwSwVersionInventory.1.0.0
-#/Current/{PCIDeviceID}[]/Key
-/rest/v1/Systems/{item}/FirmwareInventory
-FwSwVersionInventory.1.0.0
-#/Current/{PCIDeviceID}[]/Location
-/rest/v1/Systems/{item}/FirmwareInventory
-FwSwVersionInventory.1.0.0
-#/Current/{PCIDeviceID}[]/Updateable
-/rest/v1/Systems/{item}/FirmwareInventory
-42 HP RESTful API functionality for Gen9 servers
-FwSwVersionInventory.1.0.0
-#/Current/{PCIDeviceID}[]/VersionString
-/rest/v1/Systems/{item}/FirmwareInventory
-# Gen9 new firmware components
-FwSwVersionInventory.1.0.0
-#/Current/SASProgrammableLogicDevice[]/Location
-/rest/v1/Systems/{item}/FirmwareInventory
-FwSwVersionInventory.1.0.0
-#/Current/SASProgrammableLogicDevice[]/VersionString
-/rest/v1/Systems/{item}/FirmwareInventory
-FwSwVersionInventory.1.0.0
-#/Current/StorageBattery[]/Location
-/rest/v1/Systems/{item}/FirmwareInventory
-FwSwVersionInventory.1.0.0
-#/Current/StorageBattery[]/VersionString
-/rest/v1/Systems/{item}/FirmwareInventory
-HpServerChassis.1.0.0
-#/Oem/Hp/Firmware/SASProgrammableLogicDevice/Current/VersionString
-/rest/v1/Chassis/{item}
-43
-11 Support and other resources
-Information to collect before you contact HP
-Be sure to have the following information available before you contact HP:
-• Software product name
-• Hardware product model number
-• Operating system type and version
-• Applicable error message
-• Third-party hardware or software
-• Technical support registration number (if applicable)
-How to contact HP
-Use the following methods to contact HP technical support:
-• See the Contact HP worldwide website:
-http://www.hp.com/go/assistance
-• Use the Get Help from HP link on the HP Support Center website:
-http://www.hp.com/go/hpsc
-• In the United States, call +1 800 334 5144 to contact HP by telephone. This service is available
-24 hours a day, 7 days a week. For continuous quality improvement, conversations might be
-recorded or monitored.
-Software Technical Support and Update Service
-All HP iLO licenses include one or three years of 24x7 HP Software Technical Support and Update
-Service. This service provides access to HP technical resources for help in resolving software
-implementation or operational problems. The service also provides access to software updates
-and reference manuals either in electronic form or on physical media as they are made available
-from HP.
-For more information, see the iLO QuickSpecs document at the following website: http://
-www.hp.com/go/qs.
-How to use Software Technical Support and Update Service
-After you are registered, you will receive a service contract in the mail. The contract contains the
-Customer Service phone number and your SAID. You will need your SAID when you call for
-technical support. By using your SAID, you can also go to the HP Support Center website to view
-your contract online.
-HP Support Center
-Join the discussion. The HP Support Center at http://www.hp.com/go/hpsc is a community-based,
-user-supported tool for HP customers to participate in discussions among the customer community
-about HP products. For discussions related to iLO Advanced and iLO Advanced for BladeSystem
-software, see the Management Software and System Tools area.
-44 Support and other resources
-HP authorized resellers
-For the name of the nearest HP authorized reseller, see the following sources:
-• In the United States, see the HP U.S. service locator website:
-http://www.hp.com/service_locator
-• In other locations, see the Contact HP worldwide website:
-http://www.hp.com/go/assistance
-Related information
-Documents
-• HP RESTful API Data Model Reference
-• HP iLO 4 Scripting and Command Line Guide
-• HP iLO 4 Release Notes
-• HP UEFI System Utilities User Guide
-• HP ProLiant Gen9 Troubleshooting Guide, Volume I: Troubleshooting
-• HP iLO Federation User Guide
-• HP Service Pack for ProLiant Quick Start Guide
-Websites
-• HP ProLiant Gen9 Server Management: http://www.hp.com/go/proliantgen9/docs
-• HP UEFI: http://www.hp.com/go/ProLiantUEFI/docs
-• HP Insight Remote Support: www.hp.com/go/insightremotesupport/docs
-• HP Service Pack for ProLiant: http://www.hp.com/go/spp/documentation
-• HP iLO 4: http://www.hp.com/go/ilo/docs
-• HP iLO University videos: http://www.hp.com/go/ilo/videos
-• HP Systems Insight Manager: http://www.hp.com/go/hpsim
-• HP Onboard Administrator: http://www.hp.com/go/oa
-• HP VMware Vibs Depot:http://vibsdepot.hp.com
-HP authorized resellers 45
-12 Documentation feedback
-HP is committed to providing documentation that meets your needs. To help us improve the
-documentation, send any errors, suggestions, or comments to Documentation Feedback
-(docsfeedback@hp.com). Include the document title and part number, version number, or the URL
-when submitting your feedback.
-46 Documentation feedback
+The iSCSI target configurations are represented in an iSCSIBootSources property, that is an<br>array of objects, each containing the settings for a single target. The size of the array represents<br>the total number of iSCSI boot sources that can be configured at the same time. Many mutable<br>properties exist, including iSCSIBootAttemptInstance, which can be set to a unique integer<br>in the range [1, <i>N</i>], where <i>N </i>is the boot sources array size. By default, this <i>instance number </i>is 0<br>for all objects, indicating that the object should be ignored when configuring iSCSI.<br>
+
+Each object also contains two read-only properties--StructuredBootString and<br>UEFIDevicePath, which are only populated after the target has been successfully configured<br>as a boot source. More information about each property is available in the corresponding schema.<br>
+
+The iSCSI initiator name is represented by the iSCSIInitiatorName property.<br>
+An additional read-only property, iSCSINicSources, is only shown in the iSCSI current<br>configuration resource. This property is an array of strings representing the possible NIC instances<br>that can be used as targets for iSCSI boot configuration. To confirm which NIC device each string<br>corresponds to, it is recommended to cross-reference two other resources:<br><br>
+* A resource of type HpBiosMapping can be found through a Mappings link in the BIOS<br>current configurations resource. Within its BiosPciSettingsMappings property is an<br>array of mappings between BIOS-specific device strings (such as the NIC source string) and<br>a CorrelatableID string that can be used to refer to the same device in non-BIOS contexts.<br>
+<br>
+* A collection of HpServerPciDevices may be found through a PCIDevices link in the<br>ComputerSystem resource. The specific PCI device corresponding to the NIC instance can<br>be found by searching for the CorrelatableID that will usually match a UEFIDevicePath.<br>Once the HpServerPciDevice resource is found, you have access to all the human-readable<br>properties useful for describing a NIC source.<br>
+
+Changing the iSCSIBootSources and iSCSIInitiatorName settings can be done through<br>PATCH operations, very similar to how HpBios settings are changed. However, whereas all BIOS<br>settings are located in a single flat object, iSCSI settings are nested into arrays and sub-objects.<br>When doing a PATCH operation, use empty objects ({}) in place of those boot source objects that<br>you do not want to alter.<br>
+28<br>
+Examples using the HP RESTful API for iLO<br>
+<hr>
+<A name=29></a>**Example 1 Configuring the iSCSI Software Initiator example**<br>
+This example covers a situation where you have configured two iSCSI boot sources, and you would<br>like to edit some existing settings, and add a third source.
+
+1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child<br>resource of type HpiSCSISoftwareInitiator that allows PATCH operations.<br>
+{ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings<br>
+2.<br
+Inspect the existing iSCSIBootSources array. You need to inspect the<br>iSCSIBootAttemptInstance property of each object to find the boot sources you are<br>prefer to change.<br>
+Existing example resource:<br>
+{<br> &quot;iSCSIBootSources&quot;: [<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 1,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 2,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 0,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 0,<br> ...<br> }<br> ],<br> ...<br> }<br>
+3.<br>
+Create a new JSON object with the iSCSIBootSources property.<br>
+{<br> &quot;iSCSIBootSources&quot;: [<br> {},<br> {<br> &quot;iSCSIConnectRetry&quot;: 2<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 3,<br> &quot;iSCSIBootAttemptName&quot;: &quot;Name&quot;,<br> &quot;iSCSINicSource&quot;: &quot;NicBootX&quot;,<br> ...<br> },<br> {}<br> ]<br> }<br>
+Use an empty object in the position of instance 1 to indicate that it should not be modified.<br>Use an object in the position of instance 2 containing the properties that should be modified--all<br>omitted properties will remain unmodified.<br>
+To add a new boot source, find any position of instance 0 and replace it with an object<br>containing all the new settings, and most importantly, a new unique value of<br>iSCSIBootAttemptInstance.<br>
+4.<br>
+Change the iSCSI software initiator settings.<br>
+PATCH {ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings<br>
+Boot settings<br>
+29<br>
+<hr>
+<A name=30></a>Boot settings<br>
+UEFI boot structured name string<br>
+This UEFI boot structured name string is unique and represents each UEFI boot option in the system.<br>Software can identify and manipulate devices using the string's fixed format as defined in this<br>specification. Software can assume that the string unique for each boot device in the UEFI BootOrder.<br>
+The UEFI boot structured name string is divided into sections separated by `.' characters, using the<br>following format:<br>
+<i>&lt;DeviceType&gt;</i>.<i>&lt;Location&gt;</i>.<i>&lt;Instance&gt;</i>.<i>&lt;Sub-instance&gt;</i>.<i>&lt;Qualifier&gt;</i><br>
+·<br>
+DeviceType: The first section describes the device type (For example, HD, CD, NIC, and PCI.).<br>
+·<br>
+Location: The second and the third section together describes the location of the device (For<br>example, Slot.7 or Emb.4).<br>
+·<br>
+Instance: The third section is used with the <i>Location </i>section to describe the device location<br>(for example, the slot number or embedded instance number).<br>
+·<br>
+Sub-instance: The fourth section is optional, and is used as a sub-instance number in case of<br>multiple boot options using the same instance. For example, this can be the port number for<br>a multi-port NIC.<br>
+·<br>
+Qualifier: The fifth section is optional, and describes the logical protocol (for example, IPv4,<br>IPv6, and iSCSI).<br>
+The Structured Boot String information is part of the BootSources[]property in the<br>HpServerBootSettings object and the StructuredName property in the<br>HpServerPciDevice object.<br>
+Table 1 Examples<br>
+HD.Emb.4.2<br>
+The second instance of a hard drive in embedded SA<br>controller bay 4<br>
+NIC.Slot.7.2.IPv4<br>
+Port 2 of a NIC in PCIe slot 7, which is enabled for PXE<br>IPv4<br>
+NIC.FlexLOM.1.1.IPv6<br>
+Port 1 of an embedded NIC FlexLOM, which is enabled<br>for PXE IPv6<br>
+PCI.Slot.6.1<br>
+PCIe card in slot 6<br>
+HD.FrontUSB.2.2<br>
+Second partition of a flash drive in front USB port 2<br>
+Table 2 Examples of currently supported Structured Boot Strings<br>
+Structure Boot String<br>
+Device Type<br>
+Location<br>
+Instance<br>
+Sub instance<br>
+Qualifier<br>
+Examples<br>
+Smart Array Hard Embedded<br>
+Bay number<br>
+Incremental by<br>
+HD.Emb.1.1<br>
+Drive<br>
+LUN<br>
+Slot<br>
+Slot number<br>
+Incremental by<br>
+HD.Slot.1.1<br>
+LUN<br>
+Smart Array<br>
+Embedded<br>
+Controller Instance 1<br>
+RAID.Emb.1.1<br>
+Controller<br>
+Slot<br>
+Slot number<br>
+1<br>
+RAID.Slot.1.1<br>
+Dynamic Smart<br>
+Embedded<br>
+1<br>
+1<br>
+Storage.Emb.1.1<br>
+Array Controller<br>(Software RAID)<br>
+Dynamic Smart<br>
+Slot<br>
+Controller Instance 1<br>
+Storage.Slot.1.1<br>
+Array Controller<br>(Software RAID)<br>
+30<br>
+Examples using the HP RESTful API for iLO<br>
+<hr>
+<A name=31></a>Table 2 Examples of currently supported Structured Boot Strings <i>(continued)</i><br>
+Structure Boot String<br>
+Device Type<br>
+Location<br>
+Instance<br>
+Sub instance<br>
+Qualifier<br>
+Examples<br>
+SATA Hard Drive Embedded<br>
+SATA port # 1<br>
+HD.Emb.1.1<br>
+SATA Controller<br>
+Embedded<br>
+Controller Instance 1<br>
+SATA.Emb.1.1<br>
+All other storage<br>
+Embedded<br>
+1<br>
+1<br>
+Storage.Emb.1.1<br>
+controllers (FC,<br>SAS, etc...)<br>
+Slot<br>
+Slot #<br>
+1<br>
+Storage.Slot.1.1<br>
+Network Adapter LOM<br>
+NIC number<br>
+Port number<br>
+IPv4 or IPv6 or<br>
+NIC.LOM.1.2.IPv4<br>
+1 for 1st NIC<br>
+iSCSI or<br>
+NIC.LOM.1.2.IPv6<br>
+2 for 2nd NIC<br>
+FCoE<br>
+FlexibleLOM<br>
+FlexibleLOM<br>
+Port number<br>
+IPv4 or IPv6 or<br>
+NIC.FlexLOM.2.1.IPv4<br>
+number<br>
+iSCSI or<br>
+NIC.FlexLOM.2.1.IPv6<br>
+1 for 1st FlexLOM<br>
+FCoE<br>
+2 for 2nd FlexLOM<br>
+Slot<br>
+Slot number<br>
+Port number<br>
+IPv4 or IPv6 or<br>
+NIC.Slot.3.2.Ipv4<br>
+iSCSI or<br>
+FCoE<br>
+Fiber Channel<br>
+Slot<br>
+Slot number<br>
+Port number<br>
+IPv4 or IPv6 or<br>
+PCI.Slot.3.1<br>
+Adapter<br>
+iSCSI or<br>
+FCoE<br>
+OS Boot entry<br>
+Slot<br>
+Incremental<br>
+HD.Emb.1.2<br>
+(such as<br>
+Embedded<br>
+HD.Slot.1.2<br>
+"Windows Boot<br>Manager")<br>
+USB Key<br>
+Front USB<br>
+USB Port #<br>
+Incremental by<br>
+HD.FrontUSB.1.1<br>
+LUN<br>
+Rear USB<br>
+USB Port #<br>
+Incremental by<br>
+HD.RearUSB.1.1<br>
+LUN<br>
+Internal USB<br>
+USB Port #<br>
+HD.InternalUSB.1.1<br>
+iLO virtual media<br>
+HD.Virtual.1.1<br>
+ISO image<br>
+iLO virtual media<br>
+CD.Virtual.2.1<br>
+Virtual Install Disk Embedded store<br>
+USB Port #<br>
+HD.VirtualUSB.1.1<br>
+(VID)<br>
+Embedded User<br>
+Embedded store<br>
+USB Port #<br>
+HD.VirtualUSB.2.1<br>
+Partition<br>
+USB CD/DVD<br>
+Front USB<br>
+USB Port #<br>
+CD.FrontUSB.1.1<br>
+Rear USB<br>
+USB Port #<br>
+CD.RearUSB.1.1<br>
+Internal USB<br>
+USB Port #<br>
+CD.InternalUSB.1.1<br>
+SD card<br>
+SD slot<br>
+USB Port #<br>
+HD.SD.1.1<br>
+Floppy<br>
+Front USB<br>
+USB Port #<br>
+FD.FrontUSB.1.1<br>
+Rear USB<br>
+FD.RearUSB.1.1<br>
+Embedded UEFI<br>
+Embedded<br>
+1<br>
+1<br>
+Shell.Emb.1.1<br>
+Shell<br>
+Boot settings<br>
+31<br>
+<hr>
+<A name=32></a>Table 2 Examples of currently supported Structured Boot Strings <i>(continued)</i><br>
+Structure Boot String<br>
+Device Type<br>
+Location<br>
+Instance<br>
+Sub instance<br>
+Qualifier<br>
+Examples<br>
+UEFI applications Embedded<br>
+1<br>
+Incremental<br>
+App.Emb.1.1<br>
+(embedded in the<br>
+App.Emb.1.2<br>
+ROM firmware)<br>
+App.Emb.1.3<br>
+(Diag, System<br>Utility, etc..)<br>
+File<br>
+URL<br>
+Different URL<br>
+1<br>
+File.URL.1.1<br>
+Increased by 1<br>
+HP RAM Disk<br>
+RAM Memory<br>
+1<br>
+Port number<br>
+RAMDisk.Emb.1.1<br>
+Device<br>
+Special USB<br>
+Any USB device in 1<br>
+Generic.USB.1.1<br>
+device class with<br>
+the system<br>
+Device Path:<br>
+UsbClass(0xFFFF,<br>
+0xFFFF, 0xFF,<br>
+0xFF, 0xFF)<br>
+Empty slot, no<br>
+Slot<br>
+Slot number<br>
+1<br>
+PCI.Slot.2.1<br>
+device<br>
+Unknown device<br>
+Embedded<br>
+Slot number or 1<br>
+Incremental<br>
+Unknown.Slot.1.1<br>
+Slot<br>
+Unknown.Unknown.1.1<br>
+Unknown location<br>
+NVMe<br>
+Slot<br>
+Slot number<br>
+NVMe drive<br>
+NVMe.Slot.1.1<br>
+number (The<br>number is based<br>on bus<br>enumeration<br>sequence).<br>
+NVMe<br>
+Embedded<br>
+Bay number<br>
+1 (Each drive bay<br>
+NVMe.Emb.1.1<br>
+has 1 NVMe<br>drive.)<br>
+Change UEFI boot order example<br>
+The BIOS current configuration object contains a link to a separate read-only resource of type<br>HpServerBootSettings that lists the UEFI Boot Order current configuration. This is the system<br>boot order when the system is configured in the UEFI Boot Mode. The UEFI Boot Order current<br>configuration resource contains a BootSources property, which is an array of UEFI boot sources.<br>Each object in that array has a unique StructuredBootString, among other properties that<br>identify that boot source.<br>
+The UEFI boot order list itself is represented in a separate PersistentBootConfigOrder<br>property that is an ordered array of boot sources, each referenced by its<br>StructuredBootString. In addition, a DesiredBootDevices property lists a separate<br>ordered list of desired boot sources that might not be listed in the BootSources property. This is<br>useful for configuring boot from a specific SCSI or FC LUN or iSCSI target that might have not<br>been configured (and discovered by BIOS) yet.<br>
+As with the BIOS current configuration resource, the UEFI Boot Order current configuration resource<br>is read only (as evident by the allow header, which do not list PATCH as an allowed operation).<br>To change the UEFI Boot Order, you need to follow the link to a separate Settings resource that<br>you can perform a PATCH operation on that contains the pending UEFI Boot Order settings, and<br>
+32<br>
+Examples using the HP RESTful API for iLO<br>
+<hr>
+<A name=33></a>update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in<br>that Settings resource. The settings remain pending until next reboot, and the results are reflected<br>back in the SettingsResults property in the UEFI Boot Order current configuration resource.<br>
+Prerequisites<br>
+·<br>
+Minimum required session ID privileges: Configure<br>
+Changing UEFI boot order example<br>
+1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type<br>
+HpServerBootSettings that allows PATCH operations (there might be more than one but for this exercise, just<br>choose the first one).<br>
+<i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings<br>
+2. Obtain the UEFI boot order.<br>
+GET <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings<br>
+3. Create a new JSON object with the PersistentBootConfigOrder property and change the boot order.<br>4. Change the UEFI boot order. You only need to send the updated PersistentBootConfigOrder property in<br>
+the request body.<br>
+PATCH <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings<br>
+When the sever is reset, the new boot order is validated and used.<br>
+BIOS administrator password considerations<br>
+If you have enabled a BIOS administrator password, you must supply extra information upon a<br>BIOS Settings PATCH or PUT operation. The PATCH or PUT operation must include an extra HTTP<br>header:<br>
+HTTP Header Name<br>
+Value<br>
+X-HPRESTFULAPI-AuthToken<br>
+A string consisting of the uppercase SHA256 hex digest of the administrator password.<br>In Python this is<br>hashlib.sha256(bios_password.encode()).hexdigest().upper().<br>
+Reset all BIOS and boot order settings to factory defaults<br>
+Reseting all BIOS and boot order settings to factory defaults<br>
+1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type<br>
+HpBios that allows PATCH operations (there might be more than one but for this exercise, just choose the first one).<br>
+<i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Settings<br>
+2. Obtain the BIOS and boot order settings.<br>
+GET <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS<br>
+3. Create a new JSON object with the RestoreManufacturingDefaults property and change the value to yes.<br>4. Reset the BIOS and boot order settings. You only need to send the updated RestoreManufacturingDefaults<br>
+property in the request body.<br>
+PATCH <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS<br>
+Power<br>
+Reset a server example<br>
+Python: See ex2_reset_server() in the Python example code.<br>
+Power<br>
+33<br>
+<hr>
+<A name=34></a>Server power control is a system-node-level entity, not a chassis-level control. For example, you<br>can turn on one node in a multi-node chassis. You control power by performing an HTTP operation<br>on a computer system node object. For more information about computer system node objects,<br>see <A href="displays.html#18">"Computer system" (page 18).</a><br>
+Some operations in the interface are not truly RESTful GET, PUT, POST, DELETE, or PATCH. They<br>are called custom actions and are performed with an HTTP POST containing a specific request<br>payload. Typically, actions are defined when the action you want to perform is not adequately<br>represented by the properties available in the type. For example, a power button is not readable,<br>so you cannot GET the status of the power button. In this case, pressing the power button is an<br>action.<br>
+Actions are POST operations with an Action property that names the action to perform and zero<br>or more parameter properties.<br>
+Prerequisites<br>
+·<br>
+Minimum required session ID privileges: Configure<br>
+Resetting a server example<br>
+1. Iterate through /rest/v1/Systems and choose a member ComputerSystem that allows POST operations.<br>
+<i>{ilo-ip-address}</i>/rest/v1/Systems/1<br>
+2. Construct an Action object to submit to iLO.<br>
+{&quot;Action&quot;:&quot;Reset&quot;,&quot;ResetType&quot;:&quot;ForceRestart&quot;}<br>
+3. Change the Action and ResetType properties to {&quot;Action&quot;:&quot;Reset&quot;,&quot;ResetType&quot;:&quot;ForceRestart&quot;}.<br>4. Reset the server.<br>
+POST <i>{ilo-ip-address}</i>/rest/v1/Systems/1<br>
+The server resets and reboots.<br>
+34<br>
+Examples using the HP RESTful API for iLO<br>
+<hr>
+<A name=35></a>6 Error messages and registries in the HP RESTful API for<br>
+iLO<br>
+Error messages appear in several places in the HP RESTful API for iLO.<br>·<br>
+An immediate response to an HTTP operation.<br>
+·<br>
+A SettingsResult in the data model where other providers, such as BIOS, processed the<br>settings at some point and want to communicate status in the model.<br>
+All error cases use a basic error JSON structure called ExtendedError (ExtendedInfo in<br>Redfish), which has a Type of ExtendedError.0.9.5. The most important property in<br>ExtendedError is MessageID, a string containing a lookup key into a message registry.<br>
+MessageID helps to keep the iLO service small by keeping much of the explanatory text for an<br>error out of the code. Instead, iLO supplies an ExtendedError response, where the MessageID<br>provides enough information so that you can look up more details from another file.<br>
+For example, if you POST to the iLO license service to install an iLO license, but you supply an<br>incorrect key string, iLO responds with an error similar to the following:<br>
+HTTP response 400<br>{<br> &quot;Type&quot;: &quot;ExtendedError.0.9.5&quot;,<br> &quot;MessageID&quot;: &quot;iLO.1.0.InvalidLicenseKey&quot;<br>}<br>
+HTTP response 400 is the standard RESTful API response to an error. In the example above, the<br>error is easy to understand, but some errors are not easy to understand. To display a more<br>meaningful error message, parse the string iLO.0.9.InvalidLicenseKey into the following<br>components:<br>·<br>
+iLO.0.9--This is the base name of the message registry to consult. Look for a matching<br>registry file.<br>
+·<br>
+InvalidLicenseKey--This is the lookup key into the message registry.<br>
+The search returns a result similar to the following:<br>
+&quot;InvalidLicenseKey&quot;:{<br> &quot;Description&quot;: &quot;The supplied license key is not valid.&quot;,<br> &quot;Message&quot;: &quot;The supplied license key is not valid.&quot;,<br> &quot;Severity&quot;: &quot;Warning&quot;,<br> &quot;NumberofArgs&quot;: 0,<br> &quot;ParamTypes&quot;: [],<br> &quot;Resolution&quot;: &quot;Provide a valid license key.&quot;<br>}<br>
+Many error messages can also return parameters. These parameters might be plugged into the<br>strings in the registry to form detailed messages tailored to the instance of the error message.<br>
+Redfish: Redfish has an alternate error response. Consult the Redfish 1.0 specification and consult the ExtendedInfo<br>schema.<br>
+35<br>
+<hr>
+<A name=36></a>7 Creating clients and avoiding incorrect assumptions<br>
+When developing a client for the HP RESTful API, be sure to not code based upon assumptions<br>that are not guaranteed. The reason avoiding these assumptions is so important is that<br>implementations may vary across systems and firmware versions, and we want your code to work<br>consistently.<br>
+API Architecture<br>The HP RESTful API is a hypermedia API by design. This is to avoid building in restrictive assumptions<br>to the data model that will make it difficult to adapt to future hardware implementations. A<br>hypermedia API avoids these assumptions by making the data model discoverable via links between<br>resources.<br>
+The client should not interact with a URI as if it will remain static. Only specific top-level URIs (any<br>URI in this sample code) can be assumed as static.<br>
+All URIs, with the exception of known top-level URIs, must be discovered dynamically by following<br>the href links in the data model. Clients should not make assumptions about the URIs for the resource<br>members of a collection. For instance, the URI of a collection member will NOT always be<br>/rest/v1/.../collection/1, or 2. On Moonshot a System collection member might be<br>/rest/v1/Systems/C1N1.<br>
+Traversing the data model to find URIs<br>Although the resources in the data model are linked together, because of cross link references<br>between resources, a client may not assume the resource model is a tree. It is a graph instead, so<br>any crawl of the data model should keep track of visited resources to avoid an infinite traversal<br>loop.<br>
+A reference to another resource is any property called href (@odata.id in Redfish) no matter<br>whereit occurs in a resource.<br>
+An external reference to a resource outside the data model is referred to by a property called<br>&quot;extref&quot;. Any resource referred to by extref should not be assumed to follow the conventions of the<br>API.<br>
+Type Names and Versions<br>Each resource has a Type property with a value of the format Typename.x.y.z where:<br>·<br>
+x = major version - incrementing this is a breaking change to the schema.<br>
+·<br>
+y = minor version - incrementing this is a non-breaking additive change to the schema.<br>
+·<br>
+z = errata - non-breaking change. . For example alternate description text, spelling fixes, and<br>so forth.<br>
+On HTTP POST to Create new Resources<br>When POSTing to create a resource (e.g. create an account or session), a successful response<br>includes a Location HTTP header indicating the resource URI of the newly created resource. The<br>POST may also include a representation of the newly created object in a JSON response body<br>but may not. Do not assume the response body, but test it. It may also be an ExtendedError<br>object.<br>
+HTTP Redirect<br>All clients must correctly handle HTTP redirect (e.g. 308, 301, and so on.) iLO 4 will use redirection<br>as a way to alias portions of the data model and to migrate the data model to the Redfish specified<br>URIs (for example, /redfish/...).<br>
+36<br>
+Creating clients and avoiding incorrect assumptions<br>
+<hr>
+<A name=37></a>FUTURE: Asynchronous tasks<br>In the future some operations may start asynchronous tasks. In this case, the client should recognized<br>and handle HTTP 202 if needed and the Location header will point to a resource with task<br>information and status.<br>
+Schema vs. Implementation<br>The json-schema available at /rest/v1/Schemas governs the content of the resources, but keep<br>in mind:<br>·<br>
+not every property in the schema is implemented in every implementation.<br>
+·<br>
+some properties are schemed to allow both null and another type like string or integer.<br>
+Robust client code should check both the existence and type of interesting properties and fail<br>gracefully if expectations are not met.<br>
+Additional client information<br>Clients should always be prepared for:<br>·<br>
+Unimplemented properties (for example, a property doesn't apply in a particular case)<br>
+·<br>
+Null values in some cases if the value of a property is not currently known due to system<br>conditions<br>
+·<br>
+HTTP status codes other than 200 OK. Can your code handle an HTTP 500 Internal Server<br>Error with no other info?<br>
+·<br>
+URIs are case insensitive<br>
+·<br>
+HTTP header names are case insensitive<br>
+·<br>
+JSON Properties and Enum values are case sensitive<br>
+·<br>
+A client should be tolerant of any set of HTTP headers the service returns<br>
+37<br>
+<hr>
+<A name=38></a>8 RESTful Events and the Event Service<br>
+Starting with iLO 4 2.30, iLO now features a new event subscription service that enables you to<br>subscribe to receive notifications when the REST data changes or when certain alerts occur. These<br>notifications are in the form of HTTPS POST operations to a URI of your choice.<br>
+The event service is located in the data model at /rest/v1/EventService. This resource includes a<br>link to a collection of subscriptions (called EventSubscriptions located at<br>/rest/v1/EventService/EventSubscriptions).<br>
+Subscribing for Events<br>
+In order to receive events, you must provide an HTTPS server accessible to iLO's network with a<br>URI you designate as the target for iLO-initiated HTTPS POST operations.<br>
+Construct a JSON object conforming to the type ListenerDestination (see example) and<br>POST this to the collection indicated by the EventSubscriptions link at<br>/rest/v1/EventService/EventSubscriptions. If you receive an HTTP 201 Created<br>response, a new subscription has been added. Note that iLO does not test the destination URI<br>during this phase, so if the indicated URI is not valid, this will not be flagged until events are emitted<br>and the connection to the destination fails.<br>
+Example 2 Example POST payload to EventSubscriptions collection (ListenerDestination)<br>
+{<br> &quot;Destination&quot;: &quot;https://myeventreciever/eventreceiver&quot;,<br> &quot;EventTypes&quot;: [<br> &quot;ResourceAdded&quot;,<br> &quot;ResourceRemoved&quot;,<br> &quot;ResourceUpdated&quot;,<br> &quot;StatusChange&quot;,<br> &quot;Alert&quot;<br> ],<br> &quot;HttpHeaders&quot;: {<br> &quot;Header":"HeaderValue"<br> },<br> &quot;TTLCount&quot;: 1440,<br> &quot;TTLUnits&quot;: &quot;minutes&quot;,<br> &quot;Context&quot;: &quot;context string&quot;,<br> &quot;Oem&quot;: {<br> &quot;Hp&quot;: {<br> &quot;DeliveryRetryIntervalInSeconds&quot;: 30,<br> &quot;RequestedMaxEventsToQueue&quot;: 20,<br> &quot;DeliveryRetryAttempts&quot;: 5,<br> &quot;RetireOldEventInMinutes&quot;: 10<br> }<br> }<br>}<br>
+Much of the above content depends entirely upon your needs and setup:<br>·<br>
+<b>Destination </b>must be an HTTPS URI accessible to iLO's network.<br>
+·<br>
+<b>EventTypes </b>in the example is everything but you could remove types from the array.<br>
+·<br>
+<b>HttpHeaders </b>gives you an opportunity to specify any arbitrary HTTP headers you need for<br>the event POST operation. Note that the subscription is readable via GET to an authorized<br>iLO user.<br>
+·<br>
+<b>Context </b>may be any string.<br>
+38<br>
+RESTful Events and the Event Service<br>
+<hr>
+<A name=39></a>Consult the <b>ListenerDestination </b>schema for more details on each property. The subscription<br>will automatically expire after the TTL information specified and must be renewed.<br>
+Subscribing for Events<br>
+39<br>
+<hr>
+<A name=40></a>9 Troubleshooting<br>
+Resetting the HP RESTful API<br>
+HP ProLiant Gen9 servers could possibly experience a RESTful API error during system boot that<br>results in inability to configure the BIOS settings using the RESTful API and you can use this<br>workaround to resolve it. In addition, the following persistent error message might display during<br>system boot (POST) and is logged to the Integrated Management Log:<br>
+335 HP RESTful API Error- RESTful API PUT request failed (HTTP: Status<br>
+Code = 404)<br>
+With iLO firmware v2.20 or later, you can reset the HP REST API. You do this through the HP<br>RESTful API using any 3rd party REST web client, the HP RESTful interface tool, or from the HP<br>Embedded UEFI shell restclient command.<br>
+Procedure 1 Resolution 1: resetting the HP RESTful API using a 3rd party REST web client:<br>
+1.<br>
+Execute a POST operation to the resource at URI &lt;ilo-ip&gt;/rest/v1/managers/1 with<br>the following JSON in the request body.<br>
+--------------- Copy Start ----------------<br>{<br> &quot;Action&quot;:&quot;ClearRestApiState&quot;,<br> &quot;Target&quot;:&quot;/Oem/Hp&quot;<br>}<br>---------------- Copy End -----------------<br>
+2.<br>
+Restart the server.<br>
+For more information on how to use a 3rd party REST web client, see <i>Managing HP Servers Using<br>the HP RESTful API </i>at <A href="http://www.hp.com/go/restfulapi">http://www.hp.com/go/restfulapi</a>.<br>
+Procedure 2 Resolution 2: Resetting the HP RESTful API using the HP RESTful Interface Tool<br>
+1.<br>
+Download and install the HP RESTful Interface Tool. For more information on using this tool,<br>refer to <A href="http://www.hp.com/go/resttool">http://www.hp.com/go/resttool.</a><br>
+2.<br>
+Copy and paste the following JSON into a text file and save it as<br>hprest_tool_clear_api.json.<br>
+--------------- Copy Start ----------------<br>{<br> &quot;path&quot;: &quot;/rest/v1/managers/1&quot;,<br> &quot;body&quot;: {<br> &quot;Action&quot;:&quot;ClearRestApiState&quot;,<br> &quot;Target&quot;:&quot;/Oem/Hp&quot;<br> }<br>}<br>---------------- Copy End -----------------<br>
+3.<br>
+Start the hprest tool.<br>
+hprest<br>
+4.<br>
+Log in to iLO.<br>
+hprest&gt; login &lt;ilo-ip&gt;<br>
+5.<br>
+Run the following command, pointing to the hprest_tool_clear_api.json file.<br>
+hprest&gt; rawpost hprest_tool_clear_api.json<br>
+6.<br>
+Restart the server.<br>
+Procedure 3 Resolution 3: resetting the HP RESTful API using the HP Embedded UEFI Shell<br>restclient command<br>
+1.<br>
+Enter the Embedded UEFI Shell. For more information, refer to the <i>HP UEFI Shell User Guide<br></i>at <A href="http://www.hp.com/go/proliant/uefi">http://www.hp.com/go/proliant/uefi.</a><br>
+40<br>
+Troubleshooting<br>
+<hr>
+<A name=41></a>2.<br>
+Copy and paste the following JSON into an ASCII text file save it as clear_api.json on<br>FAT formatted USB media.<br>
+--------------- Copy Start ----------------<br>{<br> &quot;Action&quot;:&quot;ClearRestApiState&quot;,<br> &quot;Target&quot;:&quot;/Oem/Hp&quot;<br>}<br>--------------- Copy End ------------------<br>
+3.<br>
+Attach the USB media to the server.<br>
+4.<br>
+Turn on the server and boot to the HP Embedded UEFI Shell.<br>
+5.<br>
+At the UEFI shell prompt, use the partitions command to find the file system that corresponds<br>to the USB media. For example, FS0, FS1, and so on.<br>
+6.<br>
+To switch to the file system, type the file system name (for example, shell&gt;FS0: ).<br>
+7.<br>
+Execute the following command:<br>
+Fs0:&gt; restclient ­m POST ­uri "/rest/v1/managers/1" ­i clear_api.json<br>
+8.<br>
+Restart the server.<br>
+Procedure 4 Resolution 4: Resetting the HP RESTful API using the iLO SSH CLI<br>
+1.<br>
+Open an SSH connection with iLO, log in using an account with administrator privileges. For<br>more information, see the <i>HP iLO 4 Scripting and Command Line Guide </i>at <A href="http://www.hp.com/go/iLO">http://<br>www.hp.com/go/iLO</a>.<br>
+2.<br>
+At the CLI prompt, execute the command oemhp_clearRESTAPIstate. Note that this<br>command might take a few seconds to complete.<br>
+3.<br>
+Restart the server.<br>
+Resetting the HP RESTful API<br>
+41<br>
+<hr>
+<A name=42></a>10 HP RESTful API functionality for Gen9 servers<br>
+The following table lists the additional REST API functionality available for Gen9 servers running<br>iLO 4 2.30 as compared to Gen8 servers running iLO 4 2.30.<br></p>
+<h1 id="uefi-enhanced-memory-detailwzxhzdk1019">UEFI enhanced memory detail<br></h1>
+<p>/rest/v1/Systems/{item}/Memory/{item}<br>
+HpMemory.1.0.0 #/Manufacturer<br></p>
+<h1 id="uefi-enhanced-pci-device-detailwzxhzdk1022">UEFI enhanced PCI Device detail<br></h1>
+<p>/rest/v1/Systems/{item}/PCIDevices/{item}<br>
+HpServerPciDevice.1.0.0 #/ClassCode<br>
+/rest/v1/Systems/{item}/PCIDevices/{item}<br>
+HpServerPciDevice.1.0.0 #/DeviceID<br>
+/rest/v1/Systems/{item}/PCIDevices/{item}<br>
+HpServerPciDevice.1.0.0 #/DeviceInstance<br>
+/rest/v1/Systems/{item}/PCIDevices/{item}<br>
+HpServerPciDevice.1.0.0 #/DeviceSubInstance<br>
+/rest/v1/Systems/{item}/PCIDevices/{item}<br>
+HpServerPciDevice.1.0.0 #/SegmentNumber<br>
+/rest/v1/Systems/{item}/PCIDevices/{item}<br>
+HpServerPciDevice.1.0.0 #/StructuredName<br>
+/rest/v1/Systems/{item}/PCIDevices/{item}<br>
+HpServerPciDevice.1.0.0 #/SubclassCode<br>
+/rest/v1/Systems/{item}/PCIDevices/{item}<br>
+HpServerPciDevice.1.0.0 #/SubsystemDeviceID<br>
+/rest/v1/Systems/{item}/PCIDevices/{item}<br>
+HpServerPciDevice.1.0.0 #/SubsystemVendorID<br>
+/rest/v1/Systems/{item}/PCIDevices/{item}<br>
+HpServerPciDevice.1.0.0 #/UEFIDevicePath<br>
+/rest/v1/Systems/{item}/PCIDevices/{item}<br>
+HpServerPciDevice.1.0.0 #/VendorID<br></p>
+<h1 id="uefi-pci-slot-detailwzxhzdk1045">UEFI PCI Slot Detail<br></h1>
+<p>/rest/v1/Systems/{item}/PCISlots/{item}<br>
+HpServerPCISlot.1.0.0 #/UEFIDevicePath<br></p>
+<h1 id="bios-related-resourceswzxhzdk1048">BIOS-related resources<br></h1>
+<p>/rest/v1/Systems/{item}/SecureBoot<br>
+HpSecureBoot.1.0.0<br>
+/rest/v1/Systems/{item}/bios<br>
+HpBios.1.2.0<br>
+/rest/v1/Systems/{item}/bios/Settings<br>
+HpBios.1.2.0<br>
+/rest/v1/Systems/{item}/bios/iScsi/Settings<br>
+HpiSCSISoftwareInitiator.1.1.0<br>
+/rest/v1/Systems/{item}/bios/Mappings<br>
+HpBiosMapping.1.2.0<br>
+/rest/v1/Systems/{item}/bios/iScsi/BaseConfigs<br>
+HpBaseConfigs.0.10.0<br>
+/rest/v1/Systems/{item}/bios/iScsi<br>
+HpiSCSISoftwareInitiator.1.1.0<br>
+/rest/v1/Systems/{item}/bios/Boot/Settings<br>
+HpServerBootSettings.1.2.0<br>
+/rest/v1/Systems/{item}/bios/BaseConfigs<br>
+HpBaseConfigs.0.10.0<br></p>
+<h1 id="pci-device-firmware-versionswzxhzdk1067">PCI Device firmware versions<br></h1>
+<p>/rest/v1/Systems/{item}/FirmwareInventory<br>
+FwSwVersionInventory.1.0.0<br>#/Current/{PCIDeviceID}[]/ImageSizeBytes<br>
+/rest/v1/Systems/{item}/FirmwareInventory<br>
+FwSwVersionInventory.1.0.0<br>#/Current/{PCIDeviceID}[]/Key<br>
+/rest/v1/Systems/{item}/FirmwareInventory<br>
+FwSwVersionInventory.1.0.0<br>#/Current/{PCIDeviceID}[]/Location<br>
+/rest/v1/Systems/{item}/FirmwareInventory<br>
+FwSwVersionInventory.1.0.0<br>#/Current/{PCIDeviceID}[]/Updateable<br>
+42<br>
+HP RESTful API functionality for Gen9 servers<br>
+<hr>
+<A name=43></a>/rest/v1/Systems/{item}/FirmwareInventory<br>
+FwSwVersionInventory.1.0.0<br>#/Current/{PCIDeviceID}[]/VersionString<br></p>
+<h1 id="gen9-new-firmware-componentswzxhzdk1088">Gen9 new firmware components<br></h1>
+<p>/rest/v1/Systems/{item}/FirmwareInventory<br>
+FwSwVersionInventory.1.0.0<br>#/Current/SASProgrammableLogicDevice[]/Location<br>
+/rest/v1/Systems/{item}/FirmwareInventory<br>
+FwSwVersionInventory.1.0.0<br>#/Current/SASProgrammableLogicDevice[]/VersionString<br>
+/rest/v1/Systems/{item}/FirmwareInventory<br>
+FwSwVersionInventory.1.0.0<br>#/Current/StorageBattery[]/Location<br>
+/rest/v1/Systems/{item}/FirmwareInventory<br>
+FwSwVersionInventory.1.0.0<br>#/Current/StorageBattery[]/VersionString<br>
+/rest/v1/Chassis/{item}<br>
+HpServerChassis.1.0.0<br>#/Oem/Hp/Firmware/SASProgrammableLogicDevice/Curent/VersionString<br>
+43<br>
+<hr>
+<A name=44></a>11 Support and other resources<br>
+Information to collect before you contact HP<br>
+Be sure to have the following information available before you contact HP:<br>·<br>
+Software product name<br>
+·<br>
+Hardware product model number<br>
+·<br>
+Operating system type and version<br>
+·<br>
+Applicable error message<br>
+·<br>
+Third-party hardware or software<br>
+·<br>
+Technical support registration number (if applicable)<br>
+How to contact HP<br>
+Use the following methods to contact HP technical support:<br>·<br>
+See the Contact HP worldwide website:<br>
+<A href="http://www.hp.com/go/assistance">http://www.hp.com/go/assistance</a><br>
+·<br>
+Use the Get Help from HP link on the HP Support Center website:<br>
+<A href="http://www.hp.com/go/hpsc">http://www.hp.com/go/hpsc</a><br>
+·<br>
+In the United States, call +1 800 334 5144 to contact HP by telephone. This service is available<br>24 hours a day, 7 days a week. For continuous quality improvement, conversations might be<br>recorded or monitored.<br>
+Software Technical Support and Update Service<br>
+All HP iLO licenses include one or three years of 24x7 HP Software Technical Support and Update<br>Service. This service provides access to HP technical resources for help in resolving software<br>implementation or operational problems. The service also provides access to software updates<br>and reference manuals either in electronic form or on physical media as they are made available<br>from HP.<br>
+For more information, see the iLO QuickSpecs document at the following website: <A href="http://www.hp.com/go/qs">http://<br>www.hp.com/go/qs.</a><br>
+How to use Software Technical Support and Update Service<br>
+After you are registered, you will receive a service contract in the mail. The contract contains the<br>Customer Service phone number and your SAID. You will need your SAID when you call for<br>technical support. By using your SAID, you can also go to the HP Support Center website to view<br>your contract online.<br>
+HP Support Center<br>
+Join the discussion. The HP Support Center at <A href="http://www.hp.com/go/hpsc">http://www.hp.com/go/hpsc </a>is a community-based,<br>user-supported tool for HP customers to participate in discussions among the customer community<br>about HP products. For discussions related to iLO Advanced and iLO Advanced for BladeSystem<br>software, see the Management Software and System Tools area.<br>
+44<br>
+Support and other resources<br>
+<hr>
+<A name=45></a>HP authorized resellers<br>
+For the name of the nearest HP authorized reseller, see the following sources:<br>·<br>
+In the United States, see the HP U.S. service locator website:<br>
+<A href="http://www.hp.com/service_locator">http://www.hp.com/service_locator</a><br>
+·<br>
+In other locations, see the Contact HP worldwide website:<br>
+<A href="http://www.hp.com/go/assistance">http://www.hp.com/go/assistance</a><br>
+Related information<br>
+Documents<br>·<br>
+HP RESTful API Data Model Reference<br>
+·<br>
+<i>HP iLO 4 Scripting and Command Line Guide</i><br>
+·<br>
+<i>HP iLO 4 Release Notes</i><br>
+·<br>
+<i>HP UEFI System Utilities User Guide</i><br>
+·<br>
+<i>HP ProLiant Gen9 Troubleshooting Guide, Volume I: Troubleshooting</i><br>
+·<br>
+<i>HP iLO Federation User Guide</i><br>
+·<br>
+<i>HP Service Pack for ProLiant Quick Start Guide</i><br>
+Websites<br>·<br>
+HP ProLiant Gen9 Server Management: <A href="http://www.hp.com/go/proliantgen8/docs">http://www.hp.com/go/proliantgen9/docs</a><br>
+·<br>
+HP UEFI: <A href="http://www.hp.com/go/ProLiantUEFI/docs">http://www.hp.com/go/ProLiantUEFI/docs</a><br>
+·<br>
+HP Insight Remote Support: <A href="www.hp.com/go/insightremotesupport/docs">www.hp.com/go/insightremotesupport/docs</a><br>
+·<br>
+HP Service Pack for ProLiant: <A href="http://www.hp.com/go/spp/documentation">http://www.hp.com/go/spp/documentation</a><br>
+·<br>
+HP iLO 4: <A href="http://www.hp.com/go/ilo/docs">http://www.hp.com/go/ilo/docs</a><br>
+·<br>
+HP iLO University videos: <A href="http://www.hp.com/go/ilo/videos">http://www.hp.com/go/ilo/videos</a><br>
+·<br>
+HP Systems Insight Manager: <A href="http://www.hp.com/go/hpsim">http://www.hp.com/go/hpsim</a><br>
+·<br>
+HP Onboard Administrator: <A href="http://www.hp.com/go/oa">http://www.hp.com/go/oa</a><br>
+·<br>
+HP VMware Vibs Depo<A href="http://vibsdepot.hp.com">t:http://vibsdepot.hp.com</a><br>
+HP authorized resellers<br>
+45<br>
+<hr>
+<A name=46></a>12 Documentation feedback<br>
+HP is committed to providing documentation that meets your needs. To help us improve the<br>documentation, send any errors, suggestions, or comments to Documentation Feedback<br>(<A href="mailto:docsfeedback@hp.com">docsfeedback@hp.com)</a>. Include the document title and part number, version number, or the URL<br>when submitting your feedback.<br>
+46<br>
+Documentation feedback<br>
+<hr>
+<A name="outline"></a><h1>Document Outline</h1>
+<ul><li><A href="displays.html#1">Managing HP Servers Using the HP RESTful API</A>
+<li><A href="displays.html#3">Contents</A>
+<li><A href="displays.html#5">1 Introduction</A>
+<li><A href="displays.html#6">2 Redfish 1.0 conformance</A>
+<li><A href="displays.html#7">3 Learning about REST APIs architected using HATEOAS</A>
+<ul><li><A href="displays.html#7">Key benefits of the HP RESTful API</A>
+<li><A href="displays.html#7">Resource operations</A>
+<li><A href="displays.html#8">Return codes</A>
+</ul><li><A href="displays.html#9">4 Get started using the HP RESTful API</A>
+<ul><li><A href="displays.html#9">HP RESTful Interface Tool and Python Examples</A>
+<li><A href="displays.html#9">Perform your first REST API operation</A>
+<ul><li><A href="displays.html#10">Using CURL</A>
+<li><A href="displays.html#10">HTTP response headers</A>
+<li><A href="displays.html#11">Root JSON object</A>
+<ul><li><A href="displays.html#12">Type and resource version</A>
+<li><A href="displays.html#12">HP OneView Information</A>
+<li><A href="displays.html#12">Links</A>
+<li><A href="displays.html#12">Navigating the data model</A>
+</ul></ul><li><A href="displays.html#14">Basic Authentication</A>
+<li><A href="displays.html#15">Session management</A>
+<li><A href="displays.html#16">Navigating the data model</A>
+<ul><li><A href="displays.html#16">Collections</A>
+<li><A href="displays.html#18">Computer system</A>
+<li><A href="displays.html#18">Chassis</A>
+<li><A href="displays.html#19">Manager</A>
+</ul><li><A href="displays.html#19">Schemas</A>
+<ul><li><A href="displays.html#19">Finding message registries and schema</A>
+<ul><li><A href="displays.html#19">Offline .zip file in HP Service Pack for ProLiant</A>
+</ul><li><A href="displays.html#20">Handling Schema Version: Forward and backward compatibility</A>
+</ul></ul><li><A href="displays.html#21">5 Examples using the HP RESTful API for iLO</A>
+<ul><li><A href="displays.html#21">Accessing the HP RESTful API for iLO using Python</A>
+<li><A href="displays.html#21">BIOS</A>
+<ul><li><A href="displays.html#21">About BIOS</A>
+<ul><li><A href="displays.html#22">Changing settings and understanding SettingsResults</A>
+<li><A href="displays.html#22">Reading BIOS Defaults</A>
+<li><A href="displays.html#23">Attribute registry</A>
+</ul><li><A href="displays.html#26">Update the BIOS passwords example</A>
+<li><A href="displays.html#26">Update the BIOS settings example</A>
+<li><A href="displays.html#27">Enable BIOS UEFI Secure Boot example</A>
+<li><A href="displays.html#27">Revert BIOS UEFI settings to default example</A>
+<li><A href="displays.html#28">Configure the iSCSI Software Initiator example</A>
+</ul><li><A href="displays.html#29">Boot settings</A>
+<ul><li><A href="displays.html#30">UEFI boot structured name string</A>
+<li><A href="displays.html#32">Change UEFI boot order example</A>
+<li><A href="displays.html#33">BIOS administrator password considerations</A>
+<li><A href="displays.html#33">Reset all BIOS and boot order settings to factory defaults</A>
+</ul><li><A href="displays.html#33">Power</A>
+<ul><li><A href="displays.html#33">Reset a server example</A>
+</ul></ul><li><A href="displays.html#35">6 Error messages and registries in the HP RESTful API for iLO</A>
+<li><A href="displays.html#36">7 Creating clients and avoiding incorrect assumptions</A>
+<li><A href="displays.html#38">8 RESTful Events and the Event Service</A>
+<ul><li><A href="displays.html#38">Subscribing for Events</A>
+</ul><li><A href="displays.html#40">9 Troubleshooting</A>
+<ul><li><A href="displays.html#40">Resetting the HP RESTful API</A>
+</ul><li><A href="displays.html#42">10 HP RESTful API functionality for Gen9 servers</A>
+<li><A href="displays.html#44">11 Support and other resources</A>
+<ul><li><A href="displays.html#44">Information to collect before you contact HP</A>
+<li><A href="displays.html#44">How to contact HP</A>
+<li><A href="displays.html#44">Software Technical Support and Update Service</A>
+<ul><li><A href="displays.html#44">How to use Software Technical Support and Update Service</A>
+</ul><li><A href="displays.html#44">HP Support Center</A>
+<li><A href="displays.html#45">HP authorized resellers</A>
+<li><A href="displays.html#45">Related information</A>
+</ul><li><A href="displays.html#46">12 Documentation feedback</A>
+</ul><hr></p>
