@@ -17504,4 +17504,6 @@ This property may be PATCHed if the resource instance of this type supports PATC
 <h4>Description</h4>
 <p>
 This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
-<div class="PropertyDescription">When enabled, this option enables obtaining the pre-boot network IPv4 configuration from a DHCP server. Individual settings are not available. When dis
+<div class="PropertyDescription">When enabled, this option enables obtaining the pre-boot network IPv4 configuration from a DHCP server. Individual settings are not available. When disabled, you must configure static IP address settings individually.</div>
+</div>
+
