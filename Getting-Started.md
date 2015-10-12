@@ -895,16 +895,14 @@ This example covers a situation where you have configured two iSCSI boot sources
 
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child<br>resource of type HpiSCSISoftwareInitiator that allows PATCH operations.<br>
 {ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings<br>
-2.<br
-Inspect the existing iSCSIBootSources array. You need to inspect the<br>iSCSIBootAttemptInstance property of each object to find the boot sources you are<br>prefer to change.<br>
+2. Inspect the existing iSCSIBootSources array. You need to inspect the<br>iSCSIBootAttemptInstance property of each object to find the boot sources you are<br>prefer to change.<br>
 Existing example resource:<br>
 {<br> &quot;iSCSIBootSources&quot;: [<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 1,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 2,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 0,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 0,<br> ...<br> }<br> ],<br> ...<br> }<br>
-3.<br>
-Create a new JSON object with the iSCSIBootSources property.<br>
+3. Create a new JSON object with the iSCSIBootSources property.<br>
 {<br> &quot;iSCSIBootSources&quot;: [<br> {},<br> {<br> &quot;iSCSIConnectRetry&quot;: 2<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 3,<br> &quot;iSCSIBootAttemptName&quot;: &quot;Name&quot;,<br> &quot;iSCSINicSource&quot;: &quot;NicBootX&quot;,<br> ...<br> },<br> {}<br> ]<br> }<br>
 Use an empty object in the position of instance 1 to indicate that it should not be modified.<br>Use an object in the position of instance 2 containing the properties that should be modified--all<br>omitted properties will remain unmodified.<br>
 To add a new boot source, find any position of instance 0 and replace it with an object<br>containing all the new settings, and most importantly, a new unique value of<br>iSCSIBootAttemptInstance.<br>
-4.<br>
+4. 
 Change the iSCSI software initiator settings.<br>
 PATCH {ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings<br>
 Boot settings<br>
