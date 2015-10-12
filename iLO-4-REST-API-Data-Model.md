@@ -17507,3 +17507,6 @@ This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a><
 <div class="PropertyDescription">When enabled, this option enables obtaining the pre-boot network IPv4 configuration from a DHCP server. Individual settings are not available. When disabled, you must configure static IP address settings individually.</div>
 </div>
 
+<div id="HpBios Attributes:Dhcpv4" class="ExternalDoc">
+<!-- tag3 -->
+</div>
