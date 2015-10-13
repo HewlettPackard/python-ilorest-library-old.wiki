@@ -78,11 +78,11 @@ the start.
 
 ## Resource Operations
 
-**IMAGE Resource Operation Table**
+[[images/Resource Operations.PNG]]
 
 ## Return codes
 
-**IMAGE - RETURN CODES TABLE**
+[[images/Return Codes.PNG]]
 
 **NOTE:** If an error occurs, indicated by a return code 4xx or 5xx, an ExtendedError JSON
 response is returned. The expected resource is not returned.
@@ -105,7 +105,7 @@ HP RESTful API client. This code can be downloaded at https://github.com/Hewlett
 python-proliant-sdk. In some cases the examples in this document may refer to examples in the
 Python code with this notation:
 
-**Python IMAGE**
+[[images/Python Examples.PNG]]
 
 If you prefer not to implement a client in Python, this serves as a good pseudocode implementing
 the logic required to perform an operation.
@@ -129,7 +129,7 @@ To best follow this code, we highly recommend you perform the operations in the 
 client or CURL so you can easily see how the data structures match the pseudocode. The same
 principles illustrated here also apply to Moonshot iLO Chassis Management Module.
 
-**REDFISH IMAGE** 
+[[images/Redfish.PNG]]
 
 ## Using CURL
 CURL is a command line utility available for many Operating Systems that enables easy access to
@@ -140,7 +140,7 @@ Notice also that we use the –L option to force CURL to follow HTTP redirect re
 changes URI locations for various items, it can indicate to the client where the new location is and
 automatically follow the new link.
 
-**image USING CURL**
+[[images/Using Curl.PNG]]
 
 ## HTTP response headers
 When you perform a GET operation, you receive a response JSON object. Take a look at this
@@ -149,7 +149,7 @@ The first lines are the response HTTP headers identifying the content. Following
 response in compressed form. Even though it looks messy, JSON is highly structured and can be
 “pretty-printed” into easy to read documents.
 
-[[images/test.png]]
+[[images/HTTP Response Headers.PNG]]
 
 The first detail to notice is a couple of the response headers. The ETag header is a digest of the
 JSON content. ETag handing is an advanced topic, so we will ignore it for now, except to say
@@ -165,8 +165,8 @@ not worry that you are removing any properties you omitted.
 
 ## Root JSON object
 Here is the full version of the above JSON response (edited for length):
-<p><br>
-<a href="https://cloud.githubusercontent.com/assets/14893045/10441352/c2524bbe-7115-11e5-820f-11bc5e0619bd.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441352/c2524bbe-7115-11e5-820f-11bc5e0619bd.PNG" alt="root json object" style="max-width:100%;"></a><br></p>
+<br>
+[[images/Root JSON object.PNG]]
 
 In JSON, there is no strong ordering of property names, so iLO may return JSON properties in
 any order. Likewise, iLO cannot assume the order of properties in any submitted JSON. This is
@@ -197,7 +197,7 @@ have maintained backward compatibility with previous versions of iLO 4, so this 
 from 0 to 1 do not indicate breaking changes in this case but a maturing of the HP RESTful API
 data model.
 
-**REDFISH 2 IMAGE**
+[[images/Redfish 2.PNG]]
 
 #### HP OneView Information
 If the server is managed by HP OneView, information about the HP OneView instance is included
@@ -291,21 +291,24 @@ is attempted:
 
 ### A Look at ExtendedError/ExtendedInfo Responses
 
-**IMAGE**
+[[images/Look at ExtendedError.PNG]]
 
-To add Basic Authentication in Postman:
+[[images/Redfish 4.PNG]]
+
+To add Basic Authentication in Postman:<br>
 1. Click the **Basic Auth** tab.
 2. Enter the **Username** and **Password**.
 3. Click **Refresh** headers.
 **Result:** This generates the Basic Authentication Base64 hash.
 4. Click **Send**.
 <br>
-<a href="https://cloud.githubusercontent.com/assets/14893045/10441360/c25f7956-7115-11e5-9268-02335335b388.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441360/c25f7956-7115-11e5-9268-02335335b388.PNG" alt="basic authentication" style="max-width:100%;"></a><br>
+[[images/HTTP Response Headers.PNG]]
+<br>
 To add Basic Authentication to a CURL command line, add the following parameter:
 -u username:password
 For example:
 
-**image**
+[[images/Basic AuthenticationExample.PNG]]
 
 ## Session Management
 If you perform a GET on any other resource other than the root /rest/v1 resource, you receive
@@ -331,7 +334,7 @@ all RESTful API operations that include a request body in JSON format.
 If the session is created successfully, you receive an HTTP 201 (Created) response from iLO. There
 will also be two additional HTTP headers.
 
-**TABLE IMAGE**
+[[images/Navigating data model table.PNG]]
 
 ## Navigating the Data Model
 
@@ -353,9 +356,9 @@ As you crawl the data model, you will notice a large number of objects are of ty
 
 ### Example collection
 
-**Example Collection Image**
+[[images/Example Collection.png]]
 
-**Redfish 5 IMAGE:** .
+[[images/Redfish 5.PNG]]
 
 Collections are a frequently used type of object in the HP RESTful API. Collections always have a
 generic type of Collection (which means they all conform to the same schema and share the same
@@ -370,7 +373,7 @@ The two basic data structures in a collection: the links to the members of the c
 you might see either the Members or Items array omitted from a collection:
 
 
-**Collection Flexible IMAGE**
+[[images/Collections Flexible.PNG]]
 
 A description of each form follows:
 * Form 1 is a fully modifiable collection that requires you to iterate by using the GET command
@@ -403,10 +406,9 @@ ComputerSystems represent compute nodes in the data model. A ProLiant DL rack se
 a single compute node while a fully loaded Moonshot chassis may contain 180 compute nodes.
 For an example of how to iterate all the ComputerSystem resources in the data mode:
 
-**PYTHON EXAMPLE 2 IMAGE**
+[[images/Python Examples2.PNG]]
 
-<p><br>
-<a href="https://cloud.githubusercontent.com/assets/14893045/10441347/c24812b6-7115-11e5-8744-5b4094546d1a.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441347/c24812b6-7115-11e5-8744-5b4094546d1a.PNG" alt="computer system" style="max-width:100%;"></a><br></p>
+[[images/Computer System.PNG]]
 
 ## Chassis
 Chassis represent physical or virtual containers for compute resources. For instance, a ProLiant DL
@@ -484,7 +486,7 @@ included in the title property of the schema object. Additionally, because of so
 renames in Redfish, sometimes an old name of the schema is available in an oldtitle
 property. 
 
-**For Example Under Num 1 IMAGE**
+[[images/For exampl under num 1.PNG]]
 
 2. The major version of a schema, along with the name, defines a compatible family of schema.
 For example, EthernetInterface.2.x.y is not necessarily compatible with
@@ -509,8 +511,7 @@ This section contains examples to complete a specific task using the HP REST API
 Python is a popular language for REST API development and includes powerful tools for rest queries.
 The following is a simple example of a python query to the ServiceRoot resource:
 
-<p><br>
-<a href="https://cloud.githubusercontent.com/assets/14893045/10441354/c258fa68-7115-11e5-9dc4-12654aa90f60.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441354/c258fa68-7115-11e5-9dc4-12654aa90f60.PNG" alt="accessing the hp restful api for ilo using python - copy" style="max-width:100%;"></a><br></p>
+[[images/Accessing the HP RESTful API for iLO using Python.PNG]]
 
 This is a simple request example that shows the basic libraries involved and how to properly form
 the request. There are many additional parameters that can be used to tighten or loosen the security
@@ -525,7 +526,7 @@ at https://github.com/HewlettPackard/python-proliant-sdk .
 ## BIOS
 The examples in this section are not applicable to Moonshot servers running iLO Chassis Manager.
 
-PYTHON EXAMPLE 3 IMAGE
+[[images/Python Examples3.PNG]]
 
 **NOTE:** The HP RESTful API for iLO can be used to change BIOS settings on HP ProLiant Gen9
 servers or later.
@@ -536,12 +537,11 @@ The HP RESTful API for iLO enables a UEFI BIOS configuration. BIOS is a system-l
 current architectures. The link to the BIOS configuration is from the computer system node object.
 SystemCollection = GET /rest/v1/Systems
 For each item in SystemCollection.links.Member # this is a collection
-System = GET item.href
-BIOS = GET System.Oem.Hp.links.BIOS.href
-Accessing the HP RESTful API for iLO using Python 21
+  System = GET item.href
+  BIOS = GET System.Oem.Hp.links.BIOS.href
 
-<p><br>
-<a href="https://cloud.githubusercontent.com/assets/14893045/10441353/c258f7de-7115-11e5-9508-c271e023b1e6.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441353/c258f7de-7115-11e5-9508-c271e023b1e6.PNG" alt="about bios" style="max-width:100%;"></a><br></p>
+[[images/About BIOS.PNG]]
+
 The result of the GET BIOS operation is in a flat object. You cannot use PATCH to update a property
 value. You can only perform GET operations on this resource.
 
@@ -571,15 +571,14 @@ _System = GET item.href_
 _BIOS = GET System.Oem.Hp.links.BIOS.href_
 _BaseConfig = GET BIOS.links.BaseConfigs.href_
 
-<p><br>
-<a href="https://cloud.githubusercontent.com/assets/14893045/10441357/c25e9d60-7115-11e5-9d8b-7ca2e4cc4f86.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441357/c25e9d60-7115-11e5-9d8b-7ca2e4cc4f86.PNG" alt="attribute registry" style="max-width:100%;"></a><br></p>
+[[images/Reading BIOS Defaults.PNG]]
 
 Notice that BaseConfigs contains an array of default sets (or base configuration sets). Each
 base config set contains a list of BIOS properties and their default values. The default base config
 set contains the BIOS manufacturing defaults. It is possible for BaseConfigs to contain other sets,
 like default.user for user custom defaults.
 
-#### Attribute registry
+#### Attribute Registry
 The BIOS resources are formatted differently than most other resources. BIOS resources do conform
 to a schema type as all objects do. However, BIOS settings vary widely across server types and
 BIOS revisions, so it is extremely difficult to publish a standard schema defining all the possible
@@ -610,7 +609,7 @@ Due to their size, BIOS Attribute Registries are compressed JSON resources (gzip
 HTTP headers indicate a content-encoding of gzip. The REST client will need to decompress the
 resource. This is done automatically when using a web client (like the Postman plugin).
   
-**IMAGE**
+[[images/Attribute registry.PNG]]
 
 
 * **Attributes**: List of BIOS attributes (settings) and their meta-data, including:
@@ -659,7 +658,8 @@ When the server is reset, the BIOS settings are validated and adopted.
 #### Prerequisites
 * Minimum required session ID privileges: Configure
 
-**Updating the BIOS Settings Example**<brk>
+**Updating the BIOS Settings Example**
+
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem.
 Result = {ilo-ip-address}/rest/v1/Systems/1/BIOS
 2. Find a link in the Oem/Hp/links called Bios and note the BiosURI.
@@ -674,7 +674,7 @@ PATCH {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
 GET {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
 When the server is reset, the BIOS settings are validated and adopted.
 
-**Python EXAMPLE 4 IMAGE**
+[[images/Python Examples4.PNG]]
 
 ### Enable BIOS UEFI Secure Boot Example
 #### Prerequisites
@@ -738,8 +738,8 @@ An additional read-only property, iSCSINicSources, is only shown in the iSCSI cu
 Changing the iSCSIBootSources and iSCSIInitiatorName settings can be done through<br>PATCH operations, very similar to how HpBios settings are changed. However, whereas all BIOS<br>settings are located in a single flat object, iSCSI settings are nested into arrays and sub-objects.<br>When doing a PATCH operation, use empty objects ({}) in place of those boot source objects that<br>you do not want to alter.<br>
 28<br>
 Examples using the HP RESTful API for iLO<br>
-<hr>
-<A name=29></a>**Example 1 Configuring the iSCSI Software Initiator example**<br>
+
+Example 1 Configuring the iSCSI Software Initiator example**<br>
 This example covers a situation where you have configured two iSCSI boot sources, and you would<br>like to edit some existing settings, and add a third source.
 
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child<br>resource of type HpiSCSISoftwareInitiator that allows PATCH operations.<br>
@@ -754,10 +754,7 @@ To add a new boot source, find any position of instance 0 and replace it with an
 4. Change the iSCSI software initiator settings.<br>
 PATCH {ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings<br>
 
-## Boot settings<br>
-29<br>
-<hr>
-<A name=30></a>Boot settings<br>
+## Boot Settings<br>
 ### UEFI boot structured name string<br>
 This UEFI boot structured name string is unique and represents each UEFI boot option in the system.<br>Software can identify and manipulate devices using the string's fixed format as defined in this<br>specification. Software can assume that the string unique for each boot device in the UEFI BootOrder.<br>
 The UEFI boot structured name string is divided into sections separated by `.' characters, using the<br>following format:<br>
@@ -770,206 +767,10 @@ The UEFI boot structured name string is divided into sections separated by `.' c
 The Structured Boot String information is part of the BootSources[]property in the<br>HpServerBootSettings object and the StructuredName property in the<br>HpServerPciDevice object.<br>
 
 
-**Table 1 Examples**
+[[images/Sample 1_Table_Boot Settings.PNG]]
 
-Table 1 Examples | 
-------------- | -------------
-HD.Emb.4.2  | Successful operation
-NIC.Slot.7.2.IPv4  | Client-side error with error message returned
-5xx  | iLO error with error message returned
+[[images/Table 2_Boot Settings.PNG]]
 
-
-<A name=31></a>Table 2 Examples of currently supported Structured Boot Strings <i>(continued)</i><br>
-Structure Boot String<br>
-Device Type<br>
-Location<br>
-Instance<br>
-Sub instance<br>
-Qualifier<br>
-Examples<br>
-SATA Hard Drive Embedded<br>
-SATA port # 1<br>
-HD.Emb.1.1<br>
-SATA Controller<br>
-Embedded<br>
-Controller Instance 1<br>
-SATA.Emb.1.1<br>
-All other storage<br>
-Embedded<br>
-1<br>
-1<br>
-Storage.Emb.1.1<br>
-controllers (FC,<br>SAS, etc...)<br>
-Slot<br>
-Slot #<br>
-1<br>
-Storage.Slot.1.1<br>
-Network Adapter LOM<br>
-NIC number<br>
-Port number<br>
-IPv4 or IPv6 or<br>
-NIC.LOM.1.2.IPv4<br>
-1 for 1st NIC<br>
-iSCSI or<br>
-NIC.LOM.1.2.IPv6<br>
-2 for 2nd NIC<br>
-FCoE<br>
-FlexibleLOM<br>
-FlexibleLOM<br>
-Port number<br>
-IPv4 or IPv6 or<br>
-NIC.FlexLOM.2.1.IPv4<br>
-number<br>
-iSCSI or<br>
-NIC.FlexLOM.2.1.IPv6<br>
-1 for 1st FlexLOM<br>
-FCoE<br>
-2 for 2nd FlexLOM<br>
-Slot<br>
-Slot number<br>
-Port number<br>
-IPv4 or IPv6 or<br>
-NIC.Slot.3.2.Ipv4<br>
-iSCSI or<br>
-FCoE<br>
-Fiber Channel<br>
-Slot<br>
-Slot number<br>
-Port number<br>
-IPv4 or IPv6 or<br>
-PCI.Slot.3.1<br>
-Adapter<br>
-iSCSI or<br>
-FCoE<br>
-OS Boot entry<br>
-Slot<br>
-Incremental<br>
-HD.Emb.1.2<br>
-(such as<br>
-Embedded<br>
-HD.Slot.1.2<br>
-"Windows Boot<br>Manager")<br>
-USB Key<br>
-Front USB<br>
-USB Port #<br>
-Incremental by<br>
-HD.FrontUSB.1.1<br>
-LUN<br>
-Rear USB<br>
-USB Port #<br>
-Incremental by<br>
-HD.RearUSB.1.1<br>
-LUN<br>
-Internal USB<br>
-USB Port #<br>
-HD.InternalUSB.1.1<br>
-iLO virtual media<br>
-HD.Virtual.1.1<br>
-ISO image<br>
-iLO virtual media<br>
-CD.Virtual.2.1<br>
-Virtual Install Disk Embedded store<br>
-USB Port #<br>
-HD.VirtualUSB.1.1<br>
-(VID)<br>
-Embedded User<br>
-Embedded store<br>
-USB Port #<br>
-HD.VirtualUSB.2.1<br>
-Partition<br>
-USB CD/DVD<br>
-Front USB<br>
-USB Port #<br>
-CD.FrontUSB.1.1<br>
-Rear USB<br>
-USB Port #<br>
-CD.RearUSB.1.1<br>
-Internal USB<br>
-USB Port #<br>
-CD.InternalUSB.1.1<br>
-SD card<br>
-SD slot<br>
-USB Port #<br>
-HD.SD.1.1<br>
-Floppy<br>
-Front USB<br>
-USB Port #<br>
-FD.FrontUSB.1.1<br>
-Rear USB<br>
-FD.RearUSB.1.1<br>
-Embedded UEFI<br>
-Embedded<br>
-1<br>
-1<br>
-Shell.Emb.1.1<br>
-Shell<br>
-Boot settings<br>
-31<br>
-<hr>
-<A name=32></a>Table 2 Examples of currently supported Structured Boot Strings <i>(continued)</i><br>
-Structure Boot String<br>
-Device Type<br>
-Location<br>
-Instance<br>
-Sub instance<br>
-Qualifier<br>
-Examples<br>
-UEFI applications Embedded<br>
-1<br>
-Incremental<br>
-App.Emb.1.1<br>
-(embedded in the<br>
-App.Emb.1.2<br>
-ROM firmware)<br>
-App.Emb.1.3<br>
-(Diag, System<br>Utility, etc..)<br>
-File<br>
-URL<br>
-Different URL<br>
-1<br>
-File.URL.1.1<br>
-Increased by 1<br>
-HP RAM Disk<br>
-RAM Memory<br>
-1<br>
-Port number<br>
-RAMDisk.Emb.1.1<br>
-Device<br>
-Special USB<br>
-Any USB device in 1<br>
-Generic.USB.1.1<br>
-device class with<br>
-the system<br>
-Device Path:<br>
-UsbClass(0xFFFF,<br>
-0xFFFF, 0xFF,<br>
-0xFF, 0xFF)<br>
-Empty slot, no<br>
-Slot<br>
-Slot number<br>
-1<br>
-PCI.Slot.2.1<br>
-device<br>
-Unknown device<br>
-Embedded<br>
-Slot number or 1<br>
-Incremental<br>
-Unknown.Slot.1.1<br>
-Slot<br>
-Unknown.Unknown.1.1<br>
-Unknown location<br>
-NVMe<br>
-Slot<br>
-Slot number<br>
-NVMe drive<br>
-NVMe.Slot.1.1<br>
-number (The<br>number is based<br>on bus<br>enumeration<br>sequence).<br>
-NVMe<br>
-Embedded<br>
-Bay number<br>
-1 (Each drive bay<br>
-NVMe.Emb.1.1<br>
-has 1 NVMe<br>drive.)<br>
 Change UEFI boot order example<br>
 The BIOS current configuration object contains a link to a separate read-only resource of type<br>HpServerBootSettings that lists the UEFI Boot Order current configuration. This is the system<br>boot order when the system is configured in the UEFI Boot Mode. The UEFI Boot Order current<br>configuration resource contains a BootSources property, which is an array of UEFI boot sources.<br>Each object in that array has a unique StructuredBootString, among other properties that<br>identify that boot source.<br>
 The UEFI boot order list itself is represented in a separate PersistentBootConfigOrder<br>property that is an ordered array of boot sources, each referenced by its<br>StructuredBootString. In addition, a DesiredBootDevices property lists a separate<br>ordered list of desired boot sources that might not be listed in the BootSources property. This is<br>useful for configuring boot from a specific SCSI or FC LUN or iSCSI target that might have not<br>been configured (and discovered by BIOS) yet.<br>
