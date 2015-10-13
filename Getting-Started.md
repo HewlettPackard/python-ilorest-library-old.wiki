@@ -1,40 +1,6 @@
 # Managing HP Servers Using the HP RESTful API for ILO
 
-# Contents
-
-<A href="displays.html#5">Introduction<br></a><A href="displays.html#6">Redfish 1.0 conformance<br></a><A href="displays.html#7">Learning about REST APIs architected using HATEOAS</a><br>
-<A href="displays.html#7">Key benefits of the HP RESTful API<br>Resource operations<br></a><A href="displays.html#8">Return codes</a><br>
-<A href="displays.html#9">Get started using the HP RESTful API</a><br>
-<A href="displays.html#9">HP RESTful Interface Tool and Python Examples<br>Perform your first REST API operation</a><br>
-<A href="displays.html#10">Using CURL<br>HTTP response headers<br></a><A href="displays.html#11">Root JSON object</a><br>
-<A href="displays.html#12">Type and resource version<br>HP OneView Information<br>Links<br>Navigating the data model</a><br>
-<A href="displays.html#14">Basic Authentication<br></a><A href="displays.html#15">Session management<br></a><A href="displays.html#16">Navigating the data model</a><br>
-<A href="displays.html#16">Collections<br></a><A href="displays.html#18">Computer system<br>Chassis<br></a><A href="displays.html#19">Manager</a><br>
-<A href="displays.html#19">Schemas</a><br>
-<A href="displays.html#19">Finding message registries and schema</a><br>
-<A href="displays.html#19">Offline .zip file in HP Service Pack for ProLiant</a><br>
-<A href="displays.html#20">Handling Schema Version: Forward and backward compatibility</a><br>
-<A href="displays.html#21">Examples using the HP RESTful API for iLO</a><br>
-<A href="displays.html#21">Accessing the HP RESTful API for iLO using Python<br>BIOS</a><br>
-<A href="displays.html#21">About BIOS</a><br>
-<A href="displays.html#22">Changing settings and understanding SettingsResults<br>Reading BIOS Defaults<br></a><A href="displays.html#23">Attribute registry</a><br>
-<A href="displays.html#26">Update the BIOS passwords example<br>Update the BIOS settings example<br></a><A href="displays.html#27">Enable BIOS UEFI Secure Boot example<br>Revert BIOS UEFI settings to default example<br></a><A href="displays.html#28">Configure the iSCSI Software Initiator example</a><br>
-<A href="displays.html#29">Boot settings</a><br>
-<A href="displays.html#30">UEFI boot structured name string<br></a><A href="displays.html#32">Change UEFI boot order example<br></a><A href="displays.html#33">BIOS administrator password considerations<br>Reset all BIOS and boot order settings to factory defaults</a><br>
-<A href="displays.html#33">Power</a><br>
-<A href="displays.html#33">Reset a server example</a><br>
-<A name=4></a><A href="displays.html#35">Error messages and registries in the HP RESTful API for iLO<br></a><A href="displays.html#36">Creating clients and avoiding incorrect assumptions<br></a><A href="displays.html#38">8 RESTful Events and the Event Service</a><br>
-<A href="displays.html#38">Subscribing for Events</a><br>
-<A href="displays.html#40">Troubleshooting</a><br>
-<A href="displays.html#40">Resetting the HP RESTful API</a><br>
-<A href="displays.html#42">HP RESTful API functionality for Gen9 servers<br></a><A href="displays.html#44"> Support and other resources</a><br>
-<A href="displays.html#44">Information to collect before you contact HP<br>How to contact HP<br>Software Technical Support and Update Service</a><br>
-<A href="displays.html#44">How to use Software Technical Support and Update Service</a><br>
-<A href="displays.html#44">HP Support Center<br></a><A href="displays.html#45">HP authorized resellers<br>Related information</a><br>
-<A href="displays.html#46">Documentation feedback</a><br>
-<hr></p>
-
-# 1 Introduction
+# Introduction
 The HP RESTful API for iLO 4 and iLO Chassis Management Module is a programming
 interface enabling state-of-the-art server management. This document contains helpful information
 about how to interact with the HP RESTful API. The HP RESTful API uses the basic HTTP operations
