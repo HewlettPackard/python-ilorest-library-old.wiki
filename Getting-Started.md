@@ -196,7 +196,8 @@ The first lines are the response HTTP headers identifying the content. Following
 response in compressed form. Even though it looks messy, JSON is highly structured and can be
 “pretty-printed” into easy to read documents.
 
-**Z:\Wiki Graphics**
+<p><br>
+<a href="https://cloud.githubusercontent.com/assets/14893045/10441360/c25f7956-7115-11e5-9268-02335335b388.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441360/c25f7956-7115-11e5-9268-02335335b388.PNG" alt="basic authentication" style="max-width:100%;"></a><br></p>
 
 The first detail to notice is a couple of the response headers. The ETag header is a digest of the
 JSON content. ETag handing is an advanced topic, so we will ignore it for now, except to say
@@ -210,55 +211,11 @@ you cannot use PATCH, PUT, or DELETE (the modification operations.) On many reso
 will discover that the interface supports PATCH. PATCH is specifically intended to update an existing
 object instead of replacing it (like PUT would.) This enables you to PATCH a partial object and
 not worry that you are removing any properties you omitted.
-Root JSON object
+
+## Root JSON object
 Here is the full version of the above JSON response (edited for length):
-{
-"@odata.context": "/redfish/v1/$metadata#ServiceRoot",
-"@odata.id": "/redfish/v1/",
-"@odata.type": "#ServiceRoot.1.0.0.ServiceRoot",
-"Id": "v1",
-"Name": "HP RESTful Root Service",
-"Oem": {},
-"ServiceVersion": "0.9.5",
-"Time": "2014-08-05T13:12:02Z",
-"Type": "ServiceRoot.1.0.0",
-"UUID": "627490fe-bded-5d10-8176-0af0927c690e",
-"links": {
-"AccountService": {
-"href": "/rest/v1/AccountService"
-},
-"Chassis": {
-"href": "/rest/v1/Chassis"
-},
-"EventService": {
-"href": "/rest/v1/EventService"
-},
-"JSONSchema": {
-"href": "/rest/v1/Schemas"
-},
-"Managers": {
-"href": "/rest/v1/Managers"
-},
-"Registries": {
-"href": "/rest/v1/Registries"
-},
-"Schemas": {
-"href": "/rest/v1/Schemas"
-},
-"SessionService": {
-"href": "/rest/v1/SessionService"
-},
-"Sessions": {
-"href": "/rest/v1/SessionService/Sessions"
-},
-"Systems": {
-"href": "/rest/v1/Systems"
-},
-"self": {
-"href": "/rest/v1"
-}
-}
-}
+<p><br>
+<a href="https://cloud.githubusercontent.com/assets/14893045/10441352/c2524bbe-7115-11e5-820f-11bc5e0619bd.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441352/c2524bbe-7115-11e5-820f-11bc5e0619bd.PNG" alt="root json object" style="max-width:100%;"></a><br></p>
 
 In JSON, there is no strong ordering of property names, so iLO may return JSON properties in
 any order. Likewise, iLO cannot assume the order of properties in any submitted JSON. This is
@@ -406,9 +363,8 @@ To add Basic Authentication in Postman:
 3. Click **Refresh** headers.
 **Result:** This generates the Basic Authentication Base64 hash.
 4. Click **Send**.
-
-**ADD IMAGE**
-
+<br>
+<a href="https://cloud.githubusercontent.com/assets/14893045/10441360/c25f7956-7115-11e5-9268-02335335b388.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441360/c25f7956-7115-11e5-9268-02335335b388.PNG" alt="basic authentication" style="max-width:100%;"></a><br>
 To add Basic Authentication to a CURL command line, add the following parameter:
 -u username:password
 For example:
@@ -562,7 +518,8 @@ For an example of how to iterate all the ComputerSystem resources in the data mo
 Python: See ex1_change_bios_setting() in the Python example code. This uses the top-level loop using the
 collection iteration function with /rest/v1/Systems.
 
-**IMAGE!!!!!!!**
+<p><br>
+<a href="https://cloud.githubusercontent.com/assets/14893045/10441347/c24812b6-7115-11e5-8744-5b4094546d1a.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441347/c24812b6-7115-11e5-8744-5b4094546d1a.PNG" alt="computer system" style="max-width:100%;"></a><br></p>
 
 ## Chassis
 Chassis represent physical or virtual containers for compute resources. For instance, a ProLiant DL
@@ -664,7 +621,8 @@ This section contains examples to complete a specific task using the HP REST API
 Python is a popular language for REST API development and includes powerful tools for rest queries.
 The following is a simple example of a python query to the ServiceRoot resource:
 
-**IMAGE**
+<p><br>
+<a href="https://cloud.githubusercontent.com/assets/14893045/10441354/c258fa68-7115-11e5-9dc4-12654aa90f60.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441354/c258fa68-7115-11e5-9dc4-12654aa90f60.PNG" alt="accessing the hp restful api for ilo using python - copy" style="max-width:100%;"></a><br></p>
 
 This is a simple request example that shows the basic libraries involved and how to properly form
 the request. There are many additional parameters that can be used to tighten or loosen the security
@@ -695,8 +653,8 @@ System = GET item.href
 BIOS = GET System.Oem.Hp.links.BIOS.href
 Accessing the HP RESTful API for iLO using Python 21
 
-**IMAGE**
-
+<p><br>
+<a href="https://cloud.githubusercontent.com/assets/14893045/10441353/c258f7de-7115-11e5-9508-c271e023b1e6.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441353/c258f7de-7115-11e5-9508-c271e023b1e6.PNG" alt="about bios" style="max-width:100%;"></a><br></p>
 The result of the GET BIOS operation is in a flat object. You cannot use PATCH to update a property
 value. You can only perform GET operations on this resource.
 
@@ -724,8 +682,8 @@ System = GET item.href
 BIOS = GET System.Oem.Hp.links.BIOS.href
 BaseConfig = GET BIOS.links.BaseConfigs.href
 
-**IMAGE**
-
+<p><br>
+<a href="https://cloud.githubusercontent.com/assets/14893045/10441357/c25e9d60-7115-11e5-9d8b-7ca2e4cc4f86.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441357/c25e9d60-7115-11e5-9d8b-7ca2e4cc4f86.PNG" alt="attribute registry" style="max-width:100%;"></a><br></p>
 
 Notice that BaseConfigs contains an array of default sets (or base configuration sets). Each
 base config set contains a list of BIOS properties and their default values. The default base config
@@ -913,11 +871,11 @@ PATCH {ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings<br>
 This UEFI boot structured name string is unique and represents each UEFI boot option in the system.<br>Software can identify and manipulate devices using the string's fixed format as defined in this<br>specification. Software can assume that the string unique for each boot device in the UEFI BootOrder.<br>
 The UEFI boot structured name string is divided into sections separated by `.' characters, using the<br>following format:<br>
 <i>&lt;DeviceType&gt;</i>.<i>&lt;Location&gt;</i>.<i>&lt;Instance&gt;</i>.<i>&lt;Sub-instance&gt;</i>.<i>&lt;Qualifier&gt;</i><br>
-* DeviceType: The first section describes the device type (For example, HD, CD, NIC, and PCI.).<br>
-* Location: The second and the third section together describes the location of the device (For<br>example, Slot.7 or Emb.4).<br>
-* Instance: The third section is used with the <i>Location </i>section to describe the device location<br>(for example, the slot number or embedded instance number).<br>
-* Sub-instance: The fourth section is optional, and is used as a sub-instance number in case of<br>multiple boot options using the same instance. For example, this can be the port number for<br>a multi-port NIC.<br>
-* Qualifier: The fifth section is optional, and describes the logical protocol (for example, IPv4,<br>IPv6, and iSCSI).<br>
+*** DeviceType**: The first section describes the device type (For example, HD, CD, NIC, and PCI.).<br>
+* **Location**: The second and the third section together describes the location of the device (For<br>example, Slot.7 or Emb.4).<br>
+* **Instance**: The third section is used with the <i>Location </i>section to describe the device location<br>(for example, the slot number or embedded instance number).<br>
+* **Sub-instance**: The fourth section is optional, and is used as a sub-instance number in case of<br>multiple boot options using the same instance. For example, this can be the port number for<br>a multi-port NIC.<br>
+* **Qualifier**: The fifth section is optional, and describes the logical protocol (for example, IPv4,<br>IPv6, and iSCSI).<br>
 The Structured Boot String information is part of the BootSources[]property in the<br>HpServerBootSettings object and the StructuredName property in the<br>HpServerPciDevice object.<br>
 
 
@@ -1241,8 +1199,8 @@ JSON Properties and Enum values are case sensitive<br>
 ·<br>
 A client should be tolerant of any set of HTTP headers the service returns<br>
 37<br>
-<hr>
-<A name=38></a>8 RESTful Events and the Event Service<br>
+
+# RESTful Events and the Event Service<br>
 Starting with iLO 4 2.30, iLO now features a new event subscription service that enables you to<br>subscribe to receive notifications when the REST data changes or when certain alerts occur. These<br>notifications are in the form of HTTPS POST operations to a URI of your choice.<br>
 The event service is located in the data model at /rest/v1/EventService. This resource includes a<br>link to a collection of subscriptions (called EventSubscriptions located at<br>/rest/v1/EventService/EventSubscriptions).<br>
 Subscribing for Events<br>
