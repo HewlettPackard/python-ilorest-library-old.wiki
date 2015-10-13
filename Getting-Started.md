@@ -620,11 +620,11 @@ resource. This is done automatically when using a web client (like the Postman p
  * Display strings (localized to the registry language) for the attributes and their possible
 values.
  * Help text and warning text (localized).
-◦ Location and display order information, including menu hierarchy for an attribute.
-◦ Value limits, including maximum, minimum, and step values for numeric attributes, and
+ *Location and display order information, including menu hierarchy for an attribute.
+ *Value limits, including maximum, minimum, and step values for numeric attributes, and
 minimum and maximum character lengths, as well as regular expressions for string
 attributes.
-◦ And other meta-data.
+ *And other meta-data.
 
 The BIOS Attribute Registries contains three top-level arrays:
 * **Menus**: Array containing the BIOS attributes menus and their hierarchy. This can be used (for
@@ -633,18 +633,18 @@ that are related such as ProcessorOptions and UsbOptions.
 * **Dependencies**: Array containing a list of dependencies of BIOS attributes on this server. This
 includes inter-setting dependencies that might cause one BIOS setting to change its value or
 its ReadOnly property based on the value of another BIOS setting.
-• **BaseConfigs**: Array containing a list of default manufacturing settings of BIOS attributes. This
+* **BaseConfigs**: Array containing a list of default manufacturing settings of BIOS attributes. This
 is equivalent to reading the BaseConfigs resource and parsing the object named default.
 Update the BIOS passwords example
 To change the Administrator and Power On passwords, you must change two properties for each
 password:
-• **Administrator password**: Set AdminPassword to the new password and OldAdminPassword
+* **Administrator password**: Set AdminPassword to the new password and OldAdminPassword
 to the old password.
-• **Power On password**: Set PowerOnPassword to the new password and
+* **Power On password**: Set PowerOnPassword to the new password and
 OldPowerOnPassword with the old password.
 If you the old password is not set, you must use a blank string ("") for the old password property.
 
-## Updating the Administrator BIOS password example
+### Updating the Administrator BIOS Password Example
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem.
 Result = {ilo-ip-address}/rest/v1/Systems/1/BIOS
 2. Find a link in the Oem/Hp/links called Bios and note the BiosURI.
@@ -656,9 +656,10 @@ to{"AdminPassword":"@Pa$$w0rd", "OldAdminPassword":""}.
 PATCH {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
 When the server is reset, the BIOS settings are validated and adopted.
 
-## Update the BIOS settings example
-### Prerequisites
-• Minimum required session ID privileges: Configure
+### Update the BIOS settings example
+#### Prerequisites
+* Minimum required session ID privileges: Configure
+
 **Updating the BIOS settings example**
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem.
 Result = {ilo-ip-address}/rest/v1/Systems/1/BIOS
