@@ -110,7 +110,7 @@ Python code with this notation:
 If you prefer not to implement a client in Python, this serves as a good pseudocode implementing
 the logic required to perform an operation.
 
-## Perform your first REST API operation
+## Perform your First REST API Operation
 Let’s perform our first GET operation using the HP RESTful API. We will do an HTTP GET on the
 iLO HTTPS port, typically port 443 (although it could be different if you have previously configured
 iLO to use another port). Your client should be prepared to handle the HTTPS certificate challenge.
@@ -129,12 +129,7 @@ To best follow this code, we highly recommend you perform the operations in the 
 client or CURL so you can easily see how the data structures match the pseudocode. The same
 principles illustrated here also apply to Moonshot iLO Chassis Management Module.
 
-**Redfish:** Redfish changes the entry point URI to /redfish/v1/.
-The trailing slash must be included and iLO returns an HTTP redirect status (308) to the client if the clients accesses the following URIs:
-* /redfish
-* /redfish/
-* /redfish/v1
-In the future, iLO 4 will respond to all /rest/v1/ style URIs with 308 redirect to /redfish/v1/ equivalent URIs.
+**REDFISH IMAGE** 
 
 ## Using CURL
 CURL is a command line utility available for many Operating Systems that enables easy access to
@@ -161,11 +156,10 @@ The first detail to notice is a couple of the response headers. The ETag header 
 JSON content. ETag handing is an advanced topic, so we will ignore it for now, except to say
 that the string value of an ETag is not intended to be parsed by the client. It is an opaque string
 and iLO might change its ETag generation algorithm in a future version.
+
 The second interesting header is the Allow header. Allow is supplied on all GET operations by
 the HP RESTful API and indicates which HTTP operations are allowed on this resource. You will
-10 Get started using the HP RESTful API
-notice that only GET is allowed against /rest/v1. This means it is a read-only object because
-you cannot use PATCH, PUT, or DELETE (the modification operations.) On many resources, you
+10 Get started using the HP RESTful API notice that only GET is allowed against /rest/v1. This means it is a read-only object because you cannot use PATCH, PUT, or DELETE (the modification operations.) On many resources, you
 will discover that the interface supports PATCH. PATCH is specifically intended to update an existing
 object instead of replacing it (like PUT would.) This enables you to PATCH a partial object and
 not worry that you are removing any properties you omitted.
@@ -184,11 +178,12 @@ aesthetically pleasing to view, and helps avoid property name conflicts or ridic
 names. It also allows us to use identical blocks of JSON in many places in the data model, like
 status.
 
-### Type and resource version
+#### Type and Resource Version
 Notice that the JSON response has a property named Type with a value of
 “ServiceRoot.1.0.0”. Type is very important in the HP RESTful API. It is the key to understanding
 what all of the other properties in the object mean. Resources that have the same type follow the
 same _schema definition _(meaning that like-named properties mean the same thing.)
+
 Type includes a name (“ServiceRoot”) as well as version information (“1.0.0”). Version
 information is formatted as major.minor.errata. Future iLO firmware releases will certainly
 expand the data included in its various resources, so as a client, you should be prepared to see
@@ -196,17 +191,16 @@ different versions of a Type. Anything but a major version is backward compatibl
 property added to an object might result in minor Type increments (for example, Chassis.1.0.0
 becomes Chassis.1.1.0). Moving to a major version change (for example, Chassis.2.0.0)
 is a breaking change without any guarantee of backward compatibility.
+
 The initial releases of the HP RESTful API contained many resources of type version 0.9.5 where
 major version is 0. However, as of iLO 4 2.30 many types are transitioning to version 1.0.0. We
 have maintained backward compatibility with previous versions of iLO 4, so this type changes
 from 0 to 1 do not indicate breaking changes in this case but a maturing of the HP RESTful API
 data model.
 
-_Redfish: In Redfish, Type has been replaced with @odata.type. In a few cases, the type name string changed as_
-_well (e.g. PowerMetrics is now simply Power). Note that if you include the OData-Version header specified in the_
-_Redfish specification, you will not see a Type property in the response but only the @odata.type. Without this header you will see both. In the future when iLO removes non-Redfish content, Type will be removed leaving @odata.type as the type indicator._
+**REDFISH 2 IMAGE**
 
-## HP OneView Information
+#### HP OneView Information
 If the server is managed by HP OneView, information about the HP OneView instance is included
 in this root resource. See the property at JSON pointer path
 /rest/v1#/Oem/Hp/Manager/0/IPManager. The content of this sub-object includes a reference
@@ -217,7 +211,7 @@ for HP OneView use. Use care in modifying any properties in the HP RESTful API d
 the server is managed by HP OneView as it might result in the server being out of sync with HP
 OneView’s view of the system for some time.
 
-## Links
+#### Links
 Finally, let’s take a look at the links property. In the HP RESTful API, the navigation of the data is
 included in the data itself, not in the spec, and can therefore adapt as needed to different servers
 over time without the specification changes. This is called a hypermedia API where the navigation
@@ -227,7 +221,7 @@ Chassis, or Sessions. Each of these contain a property called href that is the U
 resource. A relationship type (for example, Systems) distinguishes the various links by what they
 navigate to. For instance, Systems navigates to a collection of ComputerSystem resources.
 
-## Navigating the data model
+#### Navigating the Data Model
 The HP RESTful API does not define all of the URIs to various items, like temperatures or power
 supplies on a server. You cannot assume the BIOS version information is always at a particular
 URI. This is more complex for the client, but is necessary to make sure the data model can change
@@ -239,13 +233,14 @@ specification makes the HP RESTful API too rigid. For this reason, only a select
 and guaranteed to be stable starting points. Client code must not assume anything about the URIs
 that you see in the data model. You must treat them as opaque strings or your client will not
 interoperate with other implementations of the HP RESTful API.
+
 Do not hardcode URI parsing templates in your client. Instead, you should start at /rest/v1 or one
 of the fixed entry point URIs below and crawl the data model using the defined relationship types
 and find instances of types that interest you.
 
 _**Redfish:** Redfish uses the @odata.id property to indicate a link to another resource. These links may be in a “Links” section (for related resources) or in the root object itself (for child resources.) Note that Redfish uses a “Links” (capital L) vs. “links” for the compatibility HP RESTful API. iLO will render either Links or links based upon the presence or absence of the OData-Version HTTP header in the request._
 
-## Fixed Entry Point URIs in the Data Model
+#### Fixed Entry Point URIs in the Data Model
 The following URIs are fixed in the data model and client software may start with any of these as
 it accesses the HP RESTful API.
 * /rest/v1
@@ -272,7 +267,7 @@ up to 180 items in the collection.
 You should think of the System link as your portal into the logical view of the server or servers. The
 collection of Systems is documented to be /rest/v1/Systems.
 
-### Chassis
+#### Chassis
 This is the physical view. A Chassis should be thought of as a physical container. The Chassis
 relationship type is a link to the collection of Chassis. On a ProLiant DL/ML/BL server, this will
 be a collection of one chassis. A Moonshot Chassis collection might include the cartridges, as
@@ -285,7 +280,7 @@ nodes). Also, there is no 1:1 relationship between chassis and systems to accomm
 systems and systems that spread across more than one chassis.
 The collection of Chassis is documented to be /rest/v1/Chassis.
 
-### Managers
+#### Managers
 This is a link into the iLO 4 or Moonshot iLO Chassis Management Module itself for iLO management
 tasks traditionally done with RIBCL. For example, network settings, license administration, and iLO
 firmware management.
@@ -294,26 +289,10 @@ The collection of Chassis is documented to be /rest/v1/Managers.
 ## Basic Authentication
 The following shows the error displayed on GET /rest/v1/Systems when no authentication
 is attempted:
+
 ### A Look at ExtendedError/ExtendedInfo Responses
-{
-"@odata.type": "#ExtendedInfo.ExtendedInfo",
-"Messages": [
-{
-"MessageID": "Base.0.10.NoValidSession",
-}
-],
-"Type": "ExtendedError.1.0.0",
-"error": {
-"@Message.ExtendedInfo": [
-{
-"MessageId": "Base.0.10.NoValidSession"
-}
-],
-"code": "iLO.0.10.GeneralError",
-"message": "A general error has occurred. See ExtendedInfo for more information."
-}
-}
-**Redfish:** The above response is the combination of compatibility and Redfish response. The Redfish properties are highlighted. If the request includes the OData-Version header, the non-Redfish properties will be hidden. Also, the response is compatibility type “ExtendedError”, but is Redfish type “ExtendedInfo”.
+
+**IMAGE**
 
 To add Basic Authentication in Postman:
 1. Click the **Basic Auth** tab.
@@ -326,25 +305,10 @@ To add Basic Authentication in Postman:
 To add Basic Authentication to a CURL command line, add the following parameter:
 -u username:password
 For example:
-> curl https://myilo/rest/v1/Systems -i --insecure -u username:password -L
-HTTP/1.1 200 OK
-Allow: GET, HEAD
-Cache-Control: no-cache
-Content-length: 437
-Content-type: application/json
-Date: Tue, 05 Aug 2014 14:39:56 GMT
-ETag: W/"9349EA93"
-Link: </rest/v1/SchemaStore/en/ComputerSystemCollection.json>; rel=describedby
-Server: HP-iLO-Server/1.30
-X-Frame-Options: sameorigin
-X_HP-CHRP-Service-Version: 1.0.3
-{"@odata.context":"/redfish/v1/$metadata#Systems","@odata.id":"/redfish/v1/Systems/"
-,"@odata.type":"#ComputerSystemCollection.ComputerSystemCollection","Description":"Computer Systems view",
-"MemberType":"ComputerSystem.1","Members":[{"@odata.id":"/redfish/v1/Systems/1/"}],"Members@odata.count":1,
-"Name":"Computer Systems","Total":1,"Type":"Collection.1.0.0","links":{"Member":[{"href":"/rest/v1/Syst
-ems/1"}],"self":"/rest/v1/Systems"}}
 
-## Session management
+**image**
+
+## Session Management
 If you perform a GET on any other resource other than the root /rest/v1 resource, you receive
 an HTTP 401 (Forbidden) error indicating that you don’t have the authentication needed to access
 the resource.
@@ -368,10 +332,7 @@ all RESTful API operations that include a request body in JSON format.
 If the session is created successfully, you receive an HTTP 201 (Created) response from iLO. There
 will also be two additional HTTP headers.
 
-| Header  | Value  | Description |
-| :------------ |:---------------:| -----:|
-|  X-Auth-Token      | Your session token (string). | This is a unique string for your login session. It must be included as a header in all subsequent HTTP operations in the session. |
-| Location      | The URI of the newly created session resource.        |   iLO allocates a new session resource describing your session. This is the URI that you must DELETE against in order to log out. If you lose this location URI, you can find it by crawling the HREF links in the Sessions collection. Store this URI to facilitate logging out. |
+**TABLE IMAGE**
 
 ## Navigating the Data Model
 
@@ -392,31 +353,9 @@ As you crawl the data model, you will notice a large number of objects are of ty
 ## Collections
 
 ### Example collection
-> curl https://myilo/rest/v1/Systems -i --insecure -u username:password -L
-{
-"@odata.context": "/redfish/v1/$metadata#Systems",
-"@odata.id": "/redfish/v1/Systems/",
-"@odata.type": "#ComputerSystemCollection.ComputerSystemCollection",
-"Description": "Computer Systems view",
-"MemberType": "ComputerSystem.1",
-"Members": [
-{
-"@odata.id": "/redfish/v1/Systems/1/"
-}
-],
-"Members@odata.count": 1,
-"Name": "Computer Systems",
-"Total": 1,
-"Type": "Collection.1.0.0",
-"links": {
-"Member": [
-{
-16 Get started using the HP RESTful API
-"href": "/rest/v1/Systems/1"
-}
-]
-}
-}
+
+**Example Collection Image**
+
 **Redfish:** Redfish no longer has a generic “Collection” type. Collections still all look alike but there is no common
 type. Instead there is a ComputerSystemCollection and a ChassisCollection, etc, eliminating the need for
 the MemberType property. The Members array is now in the root of the object and the Total is now replaced by
