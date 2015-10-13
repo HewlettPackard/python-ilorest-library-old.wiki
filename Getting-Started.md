@@ -356,11 +356,7 @@ As you crawl the data model, you will notice a large number of objects are of ty
 
 **Example Collection Image**
 
-**Redfish:** Redfish no longer has a generic “Collection” type. Collections still all look alike but there is no common
-type. Instead there is a ComputerSystemCollection and a ChassisCollection, etc, eliminating the need for
-the MemberType property. The Members array is now in the root of the object and the Total is now replaced by
-Members@odata.count. The Redfish specific properties are **highlighted** and non-Redfish properties are hidden if
-the client supplies the OData-Version header. The Redfish properties communicate the same information as the compatible properties but in a different form.
+**Redfish 5 IMAGE:** .
 
 Collections are a frequently used type of object in the HP RESTful API. Collections always have a
 generic type of Collection (which means they all conform to the same schema and share the same
@@ -375,11 +371,7 @@ The two basic data structures in a collection: the links to the members of the c
 you might see either the Members or Items array omitted from a collection:
 
 
-|  | Contains /links/Member array? | /links/Member array has hrefs to child resources? | Contains Items array? | /links/Member array has frags to Items elements? | Collection operations (if supported)? | Child resource operations (if supported)? |
-| ------------- | ------------- | -----------  | -----------  | -----------  | -----------  | -----------  |
-| Form 1 Links to Child Resources  | Yes  | Yes | No | n/a | GET POST to create | GET PATCH DELETE |
-| Form 2 Links to Child Resources & Embedded Items | Yes  | Yes | Yes Each is full MemberType representative (item peek)| Yes | GET POST to create | GET PATCH DELETE |
-| Form 3 Embedded Items only (read only) | Might be omitted  | n/a | Yes Each is full MemberType representative | Might be omitted | GET | n/a |
+**Collection Flexible IMAGE**
 
 A description of each form follows:
 * Form 1 is a fully modifiable collection that requires you to iterate by using the GET command
@@ -399,7 +391,7 @@ to better determine which children to GET. The Items array representation does n
 be fully compliant with the MemberType schema because it might omit items to save space.
 The Items array does not replace the child resource, but provides a peek at the key
 differentiating data.
-• Form 3 is for read-only collections (for example, PCI Devices or Slots) where item creation,
+* Form 3 is for read-only collections (for example, PCI Devices or Slots) where item creation,
 deletion, or modification is not needed. There are no child resources and there might not be
 a links section. The Items array carries entire schema-compliant members. The advantages
 are size efficiency, no links section, and no need to iterate using separate GET operations.
@@ -407,13 +399,12 @@ This is ideal for things that are best represented as read-only arrays.
 To iterate collection in the HP RESTful API see collection() in the Python example code—this
 is a Python generator function that returns each collection member using the yield keyword.
 
-## Computer system
+## Computer System
 ComputerSystems represent compute nodes in the data model. A ProLiant DL rack server may have
 a single compute node while a fully loaded Moonshot chassis may contain 180 compute nodes.
 For an example of how to iterate all the ComputerSystem resources in the data mode:
 
-Python: See ex1_change_bios_setting() in the Python example code. This uses the top-level loop using the
-collection iteration function with /rest/v1/Systems.
+**PYTHON EXAMPLE 2 IMAGE**
 
 <p><br>
 <a href="https://cloud.githubusercontent.com/assets/14893045/10441347/c24812b6-7115-11e5-8744-5b4094546d1a.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441347/c24812b6-7115-11e5-8744-5b4094546d1a.PNG" alt="computer system" style="max-width:100%;"></a><br></p>
@@ -432,7 +423,7 @@ Chassis. For example, a blade chassis is within a blade enclosure chassis, which
 rack—also considered a chassis. The contains and contained by relationships are in the
 links section of the chassis object.
 
-# Manager
+#### Manager
 The Manager resource represents iLO 4 itself. For an example of how to iterate all the Manager
 resources in the data mode:
 Python: See ex7_find_iLO_MAC_address() in the Python example code.
@@ -442,7 +433,7 @@ After you GET the iLO object, including Manager, you can see the attributes, inc
 and Firmware information and links to various iLO services. Services include the license service,
 network service, and iLO NIC information and configuration resources.
 
-# Schemas
+#### Schemas
 Each resource type has a schema file that defines the form of the object, allowed properties,
 required properties, types, and other information. The data model uses the draft 4 JSON Schema
 standard to do this. For more information, see: http://json-schema.org. To download a package
@@ -460,12 +451,12 @@ header that allows PATCH. Two resources might share the same Type but have diffe
 headers, that allow or disallow a PATCH operation, even for properties that are readonly =
 false.
 
-### Finding message registries and schema
+#### Finding message registries and schema
 There are two methods, online and offline, for finding the schema defines the data in the HP RESTful
 API. Online, means the schema information is available by performing a GET operation to iLO.
 Offline means the schema files are available on the HP ProLiant Support Pack DVD.
 
-### Offline .zip file in HP Service Pack for ProLiant
+#### Offline .zip file in HP Service Pack for ProLiant
 The HP Service Pack for ProLiant (SPP) contains a folder called hp_restful_api which contains
 several ZIP files consisting of the schema and registries of the HP RESTful API.
 Within this .zip file is a structure identical to the structure found in the RESTful interface on iLO
@@ -478,7 +469,7 @@ hp-rest-classes-bios-P89-1.00_07_11_2014.zip, where the P89 is the ROM family
 name (for each ProLiant system), and the 1.00-07_011_2014 is the ROM version and date.
 To download the offline schema and registry .zip files, see: www.hp.com.
 
-### Handling Schema Version: Forward and backward compatibility
+#### Handling Schema Version: Forward and backward compatibility
 Resources in the HP RESTful API are typed by name and version (e.g. “ServiceRoot.1.0.0”).
 This provides enough information to identify not only the correct schema but also the precise version.
 There are cases where the precise schema version may not be available either online or offline
@@ -493,7 +484,8 @@ but this is not the official name of the schema. The official name base name of 
 included in the title property of the schema object. Additionally, because of some type
 renames in Redfish, sometimes an old name of the schema is available in an oldtitle
 property. 
-For example: "title": "EthernetInterface.1.0.0", "oldtitle": "EthernetNetworkInterface.0.92.0",
+
+**For Example Under Num 1 IMAGE**
 
 2. The major version of a schema, along with the name, defines a compatible family of schema.
 For example, EthernetInterface.2.x.y is not necessarily compatible with
@@ -534,8 +526,7 @@ at https://github.com/HewlettPackard/python-proliant-sdk .
 ## BIOS
 The examples in this section are not applicable to Moonshot servers running iLO Chassis Manager.
 
-Python: See ex1_change_bios_setting() in the Python example code this demonstrates finding the BIOS settings
-and PATCHing new values.
+PYTHON EXAMPLE 3 IMAGE
 
 **NOTE:** The HP RESTful API for iLO can be used to change BIOS settings on HP ProLiant Gen9
 servers or later.
@@ -555,7 +546,7 @@ Accessing the HP RESTful API for iLO using Python 21
 The result of the GET BIOS operation is in a flat object. You cannot use PATCH to update a property
 value. You can only perform GET operations on this resource.
 
-### Changing settings and understanding SettingsResults
+#### Changing Settings and Understanding SettingsResults
 The current configuration object for BIOS is read only. This object contains a link to a Settings
 resource that you can perform a PATCH operation on, which is the pending settings. If you GET
 the Settings resource, you will see that it allows PATCH commands. You can change properties
@@ -572,12 +563,14 @@ processes the pending settings.
 
 ## Reading BIOS Defaults
 The BIOS current configuration object contains a link to a separate read-only object, the
-BaseConfigs, which list the BIOS default settings. You can GET the BIOS BaseConfigs resource:
-SystemCollection = GET /rest/v1/Systems
-For each item in SystemCollection.links.Member # this is a collection
-System = GET item.href
-BIOS = GET System.Oem.Hp.links.BIOS.href
-BaseConfig = GET BIOS.links.BaseConfigs.href
+BaseConfigs, which list the BIOS default settings. 
+
+You can GET the BIOS BaseConfigs resource:
+_SystemCollection = GET /rest/v1/Systems_
+_For each item in SystemCollection.links.Member # this is a collection_
+_System = GET item.href_
+_BIOS = GET System.Oem.Hp.links.BIOS.href_
+_BaseConfig = GET BIOS.links.BaseConfigs.href_
 
 <p><br>
 <a href="https://cloud.githubusercontent.com/assets/14893045/10441357/c25e9d60-7115-11e5-9d8b-7ca2e4cc4f86.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441357/c25e9d60-7115-11e5-9d8b-7ca2e4cc4f86.PNG" alt="attribute registry" style="max-width:100%;"></a><br></p>
@@ -587,13 +580,14 @@ base config set contains a list of BIOS properties and their default values. The
 set contains the BIOS manufacturing defaults. It is possible for BaseConfigs to contain other sets,
 like default.user for user custom defaults.
 
-## Attribute registry
+#### Attribute registry
 The BIOS resources are formatted differently than most other resources. BIOS resources do conform
 to a schema type as all objects do. However, BIOS settings vary widely across server types and
 BIOS revisions, so it is extremely difficult to publish a standard schema defining all the possible
 BIOS setting properties. Furthermore, it is not possible to communicate some of the advanced
 settings such as inter-setting dependencies, and menu structure in json-schema. Therefore, BIOS
 uses an Attribute Registry.
+
 When you GET the BIOS configuration object, observe that it still has the basic structure including
 a Type. However, it also has a property called AttributeRegistry. This property points to a
 registry file. This file contains a set of data for each BIOS setting (for example, PowerProfile)
@@ -612,6 +606,7 @@ If Registry.Schema beginswith AttributeRegistryName
 For each language in Registry.Location
 If language.Language == "en" # or choose another
 AttributeRegistry = GET language.Uri.extref
+
 Due to their size, BIOS Attribute Registries are compressed JSON resources (gzip), so the returned
 HTTP headers indicate a content-encoding of gzip. The REST client will need to decompress the
 resource. This is done automatically when using a web client (like the Postman plugin).
@@ -620,7 +615,7 @@ resource. This is done automatically when using a web client (like the Postman p
 
 
 * **Attributes**: List of BIOS attributes (settings) and their meta-data, including:
-◦ Type of each BIOS attribute (enum, string, numeric, or Boolean).
+**Type of each BIOS attribute (enum, string, numeric, or Boolean).
 ◦ Possible values for enum type attributes.
 ◦ Display strings (localized to the registry language) for the attributes and their possible
 values.
