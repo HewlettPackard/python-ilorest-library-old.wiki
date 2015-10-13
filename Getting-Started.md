@@ -149,8 +149,7 @@ The first lines are the response HTTP headers identifying the content. Following
 response in compressed form. Even though it looks messy, JSON is highly structured and can be
 “pretty-printed” into easy to read documents.
 
-<p><br>
-<a href="https://cloud.githubusercontent.com/assets/14893045/10441360/c25f7956-7115-11e5-9268-02335335b388.PNG" target="_blank"><img src="https://cloud.githubusercontent.com/assets/14893045/10441360/c25f7956-7115-11e5-9268-02335335b388.PNG" alt="basic authentication" style="max-width:100%;"></a><br></p>
+<p><br>[[c25f7956-7115-11e5-9268-02335335b388.PNG]]<br></p>
 
 The first detail to notice is a couple of the response headers. The ETag header is a digest of the
 JSON content. ETag handing is an advanced topic, so we will ignore it for now, except to say
