@@ -660,7 +660,7 @@ When the server is reset, the BIOS settings are validated and adopted.
 #### Prerequisites
 * Minimum required session ID privileges: Configure
 
-**Updating the BIOS settings example**
+**Updating the BIOS Settings Example**<brk>
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem.
 Result = {ilo-ip-address}/rest/v1/Systems/1/BIOS
 2. Find a link in the Oem/Hp/links called Bios and note the BiosURI.
@@ -675,12 +675,11 @@ PATCH {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
 GET {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
 When the server is reset, the BIOS settings are validated and adopted.
 
-Python: See ex1_change_bios_setting() in the Python example code—this demonstrates finding the BIOS
-settings and PATCHing new values.
+**Python EXAMPLE 4 IMAGE**
 
-## Enable BIOS UEFI Secure Boot example
-### Prerequisites
-• Minimum required session ID privileges: Configure
+### Enable BIOS UEFI Secure Boot Example
+#### Prerequisites
+* Minimum required session ID privileges: Configure
 **Enabling BIOS UEFI Secure Boot example**
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type
 HpSecureBoot that allows PATCH operations (there might be more than one but for this exercise, just choose the
