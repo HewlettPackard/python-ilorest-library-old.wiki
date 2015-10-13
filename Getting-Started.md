@@ -592,20 +592,20 @@ When you GET the BIOS configuration object, observe that it still has the basic 
 a Type. However, it also has a property called AttributeRegistry. This property points to a
 registry file. This file contains a set of data for each BIOS setting (for example, PowerProfile)
 including menu structure information, any dependencies with other settings, and other information.
+
 To find the BIOS Attribute registry resource:
-SystemCollection = GET /rest/v1/Systems
-For each item in SystemCollection.links.Member # this is a collection
-System = GET item.href
-BIOS = GET System.Oem.Hp.links.BIOS.href
-AttributeRegistryName = the value of the "AttributeRegistry" property in BIOS object
-RegistryCollection = GET /rest/v1/Registries
-For each item in RegistryCollection.links.Member # this is a collection
-BIOS 23
-Registry = GET item.href
-If Registry.Schema beginswith AttributeRegistryName
-For each language in Registry.Location
-If language.Language == "en" # or choose another
-AttributeRegistry = GET language.Uri.extref
+_SystemCollection = GET /rest/v1/Systems_
+_For each item in SystemCollection.links.Member # this is a collection_
+_System = GET item.href_
+_BIOS = GET System.Oem.Hp.links.BIOS.href_
+_AttributeRegistryName = the value of the "AttributeRegistry" property in BIOS object_
+_RegistryCollection = GET /rest/v1/Registries_
+_For each item in RegistryCollection.links.Member # this is a collection_
+_Registry = GET item.href_
+_If Registry.Schema beginswith AttributeRegistryName_
+_For each language in Registry.Location_
+_If language.Language == "en" # or choose another_
+_AttributeRegistry = GET language.Uri.extref_
 
 Due to their size, BIOS Attribute Registries are compressed JSON resources (gzip), so the returned
 HTTP headers indicate a content-encoding of gzip. The REST client will need to decompress the
@@ -616,10 +616,10 @@ resource. This is done automatically when using a web client (like the Postman p
 
 * **Attributes**: List of BIOS attributes (settings) and their meta-data, including:
 **Type of each BIOS attribute (enum, string, numeric, or Boolean).
-◦ Possible values for enum type attributes.
-◦ Display strings (localized to the registry language) for the attributes and their possible
+ * Possible values for enum type attributes.
+ * Display strings (localized to the registry language) for the attributes and their possible
 values.
-◦ Help text and warning text (localized).
+ * Help text and warning text (localized).
 ◦ Location and display order information, including menu hierarchy for an attribute.
 ◦ Value limits, including maximum, minimum, and step values for numeric attributes, and
 minimum and maximum character lengths, as well as regular expressions for string
