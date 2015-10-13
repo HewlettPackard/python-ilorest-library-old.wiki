@@ -295,15 +295,18 @@ is attempted:
 
 [[images/Redfish 4.PNG]]
 
-To add Basic Authentication in Postman:<br>
+To add Basic Authentication in Postman:
+
 1. Click the **Basic Auth** tab.
 2. Enter the **Username** and **Password**.
 3. Click **Refresh** headers.
 **Result:** This generates the Basic Authentication Base64 hash.
 4. Click **Send**.
-<br>
+
+
 [[images/HTTP Response Headers.PNG]]
-<br>
+
+
 To add Basic Authentication to a CURL command line, add the following parameter:
 -u username:password
 For example:
