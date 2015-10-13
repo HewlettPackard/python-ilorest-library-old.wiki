@@ -40,7 +40,7 @@ iLO 4 2.30 achieves Redfish 1.0 conformance and backward compatibility by:
 3. Returning only Redfish conformant properties (with HP extensions) if the Redfish-required OData
 header is included in the request (OData-Version: 4.0).
 
-# 3 Learning about REST APIs architected using HATEOAS
+# 3 Learning about REST APIs Architected using HATEOAS
 Representational State Transfer (REST) is a web service that uses basic CRUD (Create, Read, Update,
 Delete, and Patch) operations performed on resources using HTTP commands such as POST, GET,
 PUT, PATCH, and DELETE. The HP RESTful API is designed using a REST architecture called
@@ -50,48 +50,44 @@ in the iLO Data Model. The rest of the data model is discoverable by following c
 “links” in the data. This has the advantage that the client does not need to know a set of fixed
 URLs. When you create a script to automate tasks using the HP RESTful API, you only need to
 hardcode this simple URL and design the script to discover the REST API URLs that are needed to
-complete a task. To learn more about REST and HATEOAS concepts, see:
+complete a task. 
+
+To learn more about REST and HATEOAS concepts, see:
 * http://en.wikipedia.org/wiki/Representational_state_transfer 
 * http://en.wikipedia.org/wiki/HATEOAS
 
-## Key benefits of the HP RESTful API
+## Key Benefits of the HP RESTful API
 The HP RESTful API is becoming the main management interface for iLO 4 and Moonshot iLO
 Chassis Management Module-based HP servers. Its feature set will become larger than the existing
 iLO XML API (RIBCL) and IPMI interfaces. Using the HP RESTful API, you can take full inventory of
 the server, control power and reset, configure BIOS and iLO settings, fetch event logs, as well as
 many other functions.
+
 The HP RESTful API follows the trend of the Internet in moving to a common pattern for new software
 interfaces. Many web services in a variety of industries use REST APIs because they are easy to
 implement, easy to consume, and offer scalability advantages over previous technologies. HP
 OneView, OpenStack, and many other server management APIs are now REST APIs. Most HP
 Management software offerings, as well as the entire Software Defined Infrastructure, are built
 upon REST APIs.
+
 The HP RESTful API has the additional advantage of consistency across all present and projected
 server architectures. The same data model works for traditional rack-mount servers, blades, as well
 as newer types of systems like Moonshot. This advantage comes because the data model is designed
 to self-describe the service’s capabilities to the client and has room for flexibility designed in from
 the start.
-## Resource operations
 
-| Operation  | HTTP Verb  | Description |
-| :------------ |:---------------:| -----:|
-| create      | POST resource URI (payload = resource data) | Creates a new resource or invokes a custom action. A synchronous POST returns the newly created resource. |
-| read      | GET Resource URI        |   Returns the requested resource representation. |
-| update | PATCH or PUT resource URI (payload = update data)        |    Updates an existing resource. You can only PATCH properties that are marked readonly = false in the schema. |
-| Delete | DELETE resource URI        |    Deletes the specified resource. |
+## Resource Operations
+
+**IMAGE Resource Operation Table**
 
 ## Return codes
 
-Return code  | Description
-------------- | -------------
-2xx  | Successful operation
-4xx  | Client-side error with error message returned
-5xx  | iLO error with error message returned
+**IMAGE - RETURN CODES TABLE**
 
 **NOTE:** If an error occurs, indicated by a return code 4xx or 5xx, an ExtendedError JSON
 response is returned. The expected resource is not returned.
 
-# 4 Get started using the HP RESTful API
+# 4 Get Started using the HP RESTful API
 The HP RESTful API for iLO is available on HP ProLiant Gen9 servers running iLO 4 2.00 or later
 with the iLO Standard license, although some features in the data might not be available without
 an Advanced license. The HP RESTful API for Moonshot iLO Chassis Management Module is
@@ -109,8 +105,7 @@ HP RESTful API client. This code can be downloaded at https://github.com/Hewlett
 python-proliant-sdk. In some cases the examples in this document may refer to examples in the
 Python code with this notation:
 
-_Python: See ex1_functionname() in the Python example code. This means look for the specified function name in_
-_the python example code._
+**Python IMAGE**
 
 If you prefer not to implement a client in Python, this serves as a good pseudocode implementing
 the logic required to perform an operation.
@@ -150,10 +145,7 @@ Notice also that we use the –L option to force CURL to follow HTTP redirect re
 changes URI locations for various items, it can indicate to the client where the new location is and
 automatically follow the new link.
 
-_> curl https://myilo/rest/v1 -i --insecure -L_
-_-i returns HTTP response headers, --insecure bypasses TLS/SSL certification verification, -L follows redirects_
-_{"@odata.context":"/redfish/v1/metadata#ServiceRoot","@odata.id":"/redfish/v1/","@odata.type":"#ServiceRoot.1.0.0.ServiceRoot","Id":"v1","Name":"HP RESTful Root Service","Oem":{},"ServiceVersion":"0.9.5","Time":"2014-08-05T13:12:02Z","Type":"ServiceRoot.1.0.0", "UUID":"627490fe-bded-5d10-8176-0af0927c690e","links":{"AccountService":{"href":"/rest/v1/AccountService"},"Chassis":{"href":"/rest/v1/Chassis"},"EventService":{"href":"/rest/v1/EventService"},"JSONSchema":{"href":"/rest/v1/Schemas"},"Managers":{"href":"/rest/v1/Managers"},_
-_"Registries":{"href":"/rest/v1/Registries"},"Schemas":{"href":"/rest/v1/Schemas"},"SessionService":{"href":"/rest/v1/SessionService"}, "Sessions":{"href":"/rest/v1/SessionService/Sessions"},"Systems":{"href":"/rest/v1/Systems"},"self":{"href":"/rest/v1"}}}_
+**image USING CURL**
 
 ## HTTP response headers
 When you perform a GET operation, you receive a response JSON object. Take a look at this
