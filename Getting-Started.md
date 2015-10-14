@@ -772,27 +772,34 @@ The Structured Boot String information is part of the BootSources[]property in t
 
 [[images/Sample 1_Table_Boot Settings.PNG]]
 
-[[images/Table 2_Boot.PNG]]
+[[images/Table 2_Boot Settings 1.PNG]]
 
-Change UEFI boot order example<br>
-The BIOS current configuration object contains a link to a separate read-only resource of type<br>HpServerBootSettings that lists the UEFI Boot Order current configuration. This is the system<br>boot order when the system is configured in the UEFI Boot Mode. The UEFI Boot Order current<br>configuration resource contains a BootSources property, which is an array of UEFI boot sources.<br>Each object in that array has a unique StructuredBootString, among other properties that<br>identify that boot source.<br>
-The UEFI boot order list itself is represented in a separate PersistentBootConfigOrder<br>property that is an ordered array of boot sources, each referenced by its<br>StructuredBootString. In addition, a DesiredBootDevices property lists a separate<br>ordered list of desired boot sources that might not be listed in the BootSources property. This is<br>useful for configuring boot from a specific SCSI or FC LUN or iSCSI target that might have not<br>been configured (and discovered by BIOS) yet.<br>
-As with the BIOS current configuration resource, the UEFI Boot Order current configuration resource<br>is read only (as evident by the allow header, which do not list PATCH as an allowed operation).<br>To change the UEFI Boot Order, you need to follow the link to a separate Settings resource that<br>you can perform a PATCH operation on that contains the pending UEFI Boot Order settings, and<br>
-32<br>
-Examples using the HP RESTful API for iLO<br>
+### Change UEFI Boot Order Example
+The BIOS current configuration object contains a link to a separate read-only resource of type<br>HpServerBootSettings that lists the UEFI Boot Order current configuration. This is the system<br>boot order when the system is configured in the UEFI Boot Mode. The UEFI Boot Order current<br>configuration resource contains a BootSources property, which is an array of UEFI boot sources.
+Each object in that array has a unique StructuredBootString, among other properties that<br>identify that boot source.
+
+The UEFI boot order list itself is represented in a separate PersistentBootConfigOrder<br>property that is an ordered array of boot sources, each referenced by its<br>StructuredBootString. In addition, a DesiredBootDevices property lists a separate<br>ordered list of desired boot sources that might not be listed in the BootSources property. This is<br>useful for configuring boot from a specific SCSI or FC LUN or iSCSI target that might have not<br>been configured (and discovered by BIOS) yet.
+
+As with the BIOS current configuration resource, the UEFI Boot Order current configuration resource
+is read only (as evident by the allow header, which do not list PATCH as an allowed operation).
+To change the UEFI Boot Order, you need to follow the link to a separate Settings resource that
+you can perform a PATCH operation on that contains the pending UEFI Boot Order settings, and
+Examples using the HP RESTful API for iLO update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in that Settings resource. The settings remain pending until next reboot, and the results are reflected
+back in the SettingsResults property in the UEFI Boot Order current configuration resource.
 <hr>
-<A name=33></a>update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in<br>that Settings resource. The settings remain pending until next reboot, and the results are reflected<br>back in the SettingsResults property in the UEFI Boot Order current configuration resource.<br>
-Prerequisites<br>
-·<br>
-Minimum required session ID privileges: Configure<br>
-Changing UEFI boot order example<br>
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type<br>
-HpServerBootSettings that allows PATCH operations (there might be more than one but for this exercise, just<br>choose the first one).<br>
+<A name=33></a>update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in<br>that Settings resource. The settings remain pending until next reboot, and the results are reflected<br>back in the SettingsResults property in the UEFI Boot Order current configuration resource.
+
+#### Prerequisites
+* Minimum required session ID privileges: Configure
+**Changing UEFI boot order example**
+
+* Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type<br>
+HpServerBootSettings that allows PATCH operations (there might be more than one but for this exercise, just<br>choose the first one).
 <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings<br>
 2. Obtain the UEFI boot order.<br>
 GET <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings<br>
 3. Create a new JSON object with the PersistentBootConfigOrder property and change the boot order.<br>4. Change the UEFI boot order. You only need to send the updated PersistentBootConfigOrder property in<br>
-the request body.<br>
+the request body
 PATCH <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings<br>
 When the sever is reset, the new boot order is validated and used.<br>
 BIOS administrator password considerations<br>
