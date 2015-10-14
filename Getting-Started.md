@@ -793,23 +793,25 @@ back in the SettingsResults property in the UEFI Boot Order current configuratio
 * Minimum required session ID privileges: Configure
 **Changing UEFI boot order example**
 
-* Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type<br>
+1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type<br>
 HpServerBootSettings that allows PATCH operations (there might be more than one but for this exercise, just<br>choose the first one).
-<i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings<br>
-2. Obtain the UEFI boot order.<br>
-GET <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings<br>
-3. Create a new JSON object with the PersistentBootConfigOrder property and change the boot order.<br>4. Change the UEFI boot order. You only need to send the updated PersistentBootConfigOrder property in<br>
-the request body
-PATCH <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings<br>
+<i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings
+2. Obtain the UEFI boot order.
+GET <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings
+3. Create a new JSON object with the PersistentBootConfigOrder property and change the boot order.
+4. Change the UEFI boot order. You only need to send the updated PersistentBootConfigOrder property in the request body.
+
+PATCH <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings
+
 When the sever is reset, the new boot order is validated and used.<br>
-BIOS administrator password considerations<br>
+
+### BIOS Administrator Password Considerations
 If you have enabled a BIOS administrator password, you must supply extra information upon a<br>BIOS Settings PATCH or PUT operation. The PATCH or PUT operation must include an extra HTTP<br>header:<br>
-HTTP Header Name<br>
-Value<br>
-X-HPRESTFULAPI-AuthToken<br>
-A string consisting of the uppercase SHA256 hex digest of the administrator password.<br>In Python this is<br>hashlib.sha256(bios_password.encode()).hexdigest().upper().<br>
-Reset all BIOS and boot order settings to factory defaults<br>
-Reseting all BIOS and boot order settings to factory defaults<br>
+
+**Table BIOS Adm -Image**
+
+### Reset all BIOS and boot order settings to factory defaults
+**Reseting all BIOS and boot order settings to factory defaults**<br>
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type<br>
 HpBios that allows PATCH operations (there might be more than one but for this exercise, just choose the first one).<br>
 <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Settings<br>
