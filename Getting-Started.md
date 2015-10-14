@@ -379,14 +379,14 @@ you might see either the Members or Items array omitted from a collection:
 [[images/Collections Flexible.PNG]]
 
 A description of each form follows:
-* Form 1 is a fully modifiable collection that requires you to iterate by using the GET command
+* **Form 1**: is a fully modifiable collection that requires you to iterate by using the GET command
 for each href in the Member array. This is the most flexible and generic form, but is less efficient
 because it requires more HTTP operations to fully iterate. Collections of this form might allow
 POST to create items, and the child resources might allow DELETE to remove items. The
 children might allow PATCH to modify items. This form of a collection is used with Sessions
 and Accounts for which creation and deletion of members are supported and iteration of the
 collection is less important.
-* Form 2 is a variant of Form 1 and includes an Items array that contains either a subset or
+* **Form 2**: is a variant of Form 1 and includes an Items array that contains either a subset or
 the full item representation in the collection object itself, as well as a link to the child resource.
 If the subset of the member is well chosen by the implementer, you might peek at collection
 members by looking at the top-level information in the Items array, and decide to do a
@@ -396,7 +396,7 @@ to better determine which children to GET. The Items array representation does n
 be fully compliant with the MemberType schema because it might omit items to save space.
 The Items array does not replace the child resource, but provides a peek at the key
 differentiating data.
-* Form 3 is for read-only collections (for example, PCI Devices or Slots) where item creation,
+* **Form 3**: is for read-only collections (for example, PCI Devices or Slots) where item creation,
 deletion, or modification is not needed. There are no child resources and there might not be
 a links section. The Items array carries entire schema-compliant members. The advantages
 are size efficiency, no links section, and no need to iterate using separate GET operations.
@@ -455,12 +455,12 @@ header that allows PATCH. Two resources might share the same Type but have diffe
 headers, that allow or disallow a PATCH operation, even for properties that are readonly =
 false.
 
-#### Finding message registries and schema
+#### Finding Message Registries and Schema
 There are two methods, online and offline, for finding the schema defines the data in the HP RESTful
 API. Online, means the schema information is available by performing a GET operation to iLO.
 Offline means the schema files are available on the HP ProLiant Support Pack DVD.
 
-#### Offline .zip file in HP Service Pack for ProLiant
+#### Offline .zip File in HP Service Pack for ProLiant
 The HP Service Pack for ProLiant (SPP) contains a folder called hp_restful_api which contains
 several ZIP files consisting of the schema and registries of the HP RESTful API.
 Within this .zip file is a structure identical to the structure found in the RESTful interface on iLO
@@ -473,7 +473,7 @@ hp-rest-classes-bios-P89-1.00_07_11_2014.zip, where the P89 is the ROM family
 name (for each ProLiant system), and the 1.00-07_011_2014 is the ROM version and date.
 To download the offline schema and registry .zip files, see: www.hp.com.
 
-#### Handling Schema Version: Forward and backward compatibility
+#### Handling Schema Version: Forward and Backward Compatibility
 Resources in the HP RESTful API are typed by name and version (e.g. “ServiceRoot.1.0.0”).
 This provides enough information to identify not only the correct schema but also the precise version.
 There are cases where the precise schema version may not be available either online or offline
@@ -510,7 +510,7 @@ smallest difference.
 # Examples using the HP RESTful API for iLO
 This section contains examples to complete a specific task using the HP REST API for iLO.
 
-## Accessing the HP RESTful API for iLO using Python
+## Accessing the HP RESTful API for iLO Using Python
 Python is a popular language for REST API development and includes powerful tools for rest queries.
 The following is a simple example of a python query to the ServiceRoot resource:
 
@@ -695,7 +695,7 @@ body.
 PATCH {ilo-ip-address}/rest/v1/Systems/1/SecureBoot
 When the sever is reset, the boot settings are validated and adopted.
 
-## Revert BIOS UEFI settings to default example
+## Revert BIOS UEFI Settings to Default Example
 The BIOS Settings resource supports a special feature that allows you to revert BIOS settings to
 default for the selected resource. This is accomplished by performing the PATCH or PUT operation
 on a special property in the BIOS settings object: {"BaseConfig": "default"}. This can be
@@ -724,7 +724,7 @@ When the sever is reset, the BIOS UEFI settings are reverted to default.
 * BaseConfig can be combined with other property values to first reset everything to default and then apply some
 specific settings in one operation.
 
-## Configure the iSCSI Software Initiator example
+## Configure the iSCSI Software Initiator Example
 
 The iSCSI Software Initiator allows you to configure an iSCSI target device to be used as a boot<br>source. The BIOS current configuration object contains a link to a separate resource of type<br>HpiSCSISoftwareInitiator. The BIOS current configuration resource and the iSCSI Software<br>Initiator current configuration resources are read-only. To change iSCSI settings, you need to follow<br>another link to the Settings resource, which allows PUT and PATCH operations.<br>
 
@@ -772,7 +772,7 @@ The Structured Boot String information is part of the BootSources[]property in t
 
 [[images/Sample 1_Table_Boot Settings.PNG]]
 
-[[images/Table 2_Boot Settings.PNG]]
+[[images/Table 2_Boot.PNG]]
 
 Change UEFI boot order example<br>
 The BIOS current configuration object contains a link to a separate read-only resource of type<br>HpServerBootSettings that lists the UEFI Boot Order current configuration. This is the system<br>boot order when the system is configured in the UEFI Boot Mode. The UEFI Boot Order current<br>configuration resource contains a BootSources property, which is an array of UEFI boot sources.<br>Each object in that array has a unique StructuredBootString, among other properties that<br>identify that boot source.<br>
