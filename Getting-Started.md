@@ -922,30 +922,25 @@ The event service is located in the data model at /rest/v1/EventService. This re
 In order to receive events, you must provide an HTTPS server accessible to iLO's network with a<br>URI you designate as the target for iLO-initiated HTTPS POST operations.<br>
 Construct a JSON object conforming to the type ListenerDestination (see example) and<br>POST this to the collection indicated by the EventSubscriptions link at<br>/rest/v1/EventService/EventSubscriptions. If you receive an HTTP 201 Created<br>response, a new subscription has been added. Note that iLO does not test the destination URI<br>during this phase, so if the indicated URI is not valid, this will not be flagged until events are emitted<br>and the connection to the destination fails.<br>
 
-Example 2 Example POST payload to EventSubscriptions collection (ListenerDestination)<br>
-{<br> &quot;Destination&quot;: &quot;https://myeventreciever/eventreceiver&quot;,<br> &quot;EventTypes&quot;: [<br> &quot;ResourceAdded&quot;,<br> &quot;ResourceRemoved&quot;,<br> &quot;ResourceUpdated&quot;,<br> &quot;StatusChange&quot;,<br> &quot;Alert&quot;<br> ],<br> &quot;HttpHeaders&quot;: {<br> &quot;Header":"HeaderValue"<br> },<br> &quot;TTLCount&quot;: 1440,<br> &quot;TTLUnits&quot;: &quot;minutes&quot;,<br> &quot;Context&quot;: &quot;context string&quot;,<br> &quot;Oem&quot;: {<br> &quot;Hp&quot;: {<br> &quot;DeliveryRetryIntervalInSeconds&quot;: 30,<br> &quot;RequestedMaxEventsToQueue&quot;: 20,<br> &quot;DeliveryRetryAttempts&quot;: 5,<br> &quot;RetireOldEventInMinutes&quot;: 10<br> }<br> }<br>}<br>
-Much of the above content depends entirely upon your needs and setup:<br>·<br>
-<b>Destination </b>must be an HTTPS URI accessible to iLO's network.<br>
-·<br>
-<b>EventTypes </b>in the example is everything but you could remove types from the array.<br>
-·<br>
-<b>HttpHeaders </b>gives you an opportunity to specify any arbitrary HTTP headers you need for<br>the event POST operation. Note that the subscription is readable via GET to an authorized<br>iLO user.<br>
-·<br>
-<b>Context </b>may be any string.<br>
-38<br>
-RESTful Events and the Event Service<br>
-<hr>
-<A name=39></a>Consult the <b>ListenerDestination </b>schema for more details on each property. The subscription<br>will automatically expire after the TTL information specified and must be renewed.<br>
-Subscribing for Events<br>
-39<br>
-<hr>
-<A name=40></a>9 Troubleshooting<br>
-Resetting the HP RESTful API<br>
-HP ProLiant Gen9 servers could possibly experience a RESTful API error during system boot that<br>results in inability to configure the BIOS settings using the RESTful API and you can use this<br>workaround to resolve it. In addition, the following persistent error message might display during<br>system boot (POST) and is logged to the Integrated Management Log:<br>
-335 HP RESTful API Error- RESTful API PUT request failed (HTTP: Status<br>
-Code = 404)<br>
+**Example 2 Example POST IMAGE **
+
+Much of the above content depends entirely upon your needs and setup:
+* Destination </b>must be an HTTPS URI accessible to iLO's network.<br>
+* EventTypes </b>in the example is everything but you could remove types from the array.<br>
+* HttpHeaders </b>gives you an opportunity to specify any arbitrary HTTP headers you need for<br>the event POST operation. Note that the subscription is readable via GET to an authorized<br>iLO user.<br>
+* Context may be any string.<br>
+
+Consult the ListenerDestination schema for more details on each property. The subscription<br>will automatically expire after the TTL information specified and must be renewed.
+
+# Troubleshooting
+## Resetting the HP RESTful API
+HP ProLiant Gen9 servers could possibly experience a RESTful API error during system boot that<br>results in inability to configure the BIOS settings using the RESTful API and you can use this<br>workaround to resolve it. In addition, the following persistent error message might display during<br>system boot (POST) and is logged to the Integrated Management Log:
+335 HP RESTful API Error- RESTful API PUT request failed (HTTP: Status
+Code = 404)
+
 With iLO firmware v2.20 or later, you can reset the HP REST API. You do this through the HP<br>RESTful API using any 3rd party REST web client, the HP RESTful interface tool, or from the HP<br>Embedded UEFI shell restclient command.<br>
-Procedure 1 Resolution 1: resetting the HP RESTful API using a 3rd party REST web client:<br>
+
+**Procedure 1 Resolution 1: resetting the HP RESTful API using a 3rd party REST web client:**
 1.<br>
 Execute a POST operation to the resource at URI &lt;ilo-ip&gt;/rest/v1/managers/1 with<br>the following JSON in the request body.<br>
 --------------- Copy Start ----------------<br>{<br> &quot;Action&quot;:&quot;ClearRestApiState&quot;,<br> &quot;Target&quot;:&quot;/Oem/Hp&quot;<br>}<br>---------------- Copy End -----------------<br>
