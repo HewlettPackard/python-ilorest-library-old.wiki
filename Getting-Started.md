@@ -845,25 +845,29 @@ POST <i>{ilo-ip-address}</i>/rest/v1/Systems/1
 The server resets and reboots.<br>
 
 # Error messages and registries in the HP RESTful API for iLO
-Error messages appear in several places in the HP RESTful API for iLO.<br>·<br>
-An immediate response to an HTTP operation.<br>
-·<br>
-A SettingsResult in the data model where other providers, such as BIOS, processed the<br>settings at some point and want to communicate status in the model.<br>
-All error cases use a basic error JSON structure called ExtendedError (ExtendedInfo in<br>Redfish), which has a Type of ExtendedError.0.9.5. The most important property in<br>ExtendedError is MessageID, a string containing a lookup key into a message registry.<br>
-MessageID helps to keep the iLO service small by keeping much of the explanatory text for an<br>error out of the code. Instead, iLO supplies an ExtendedError response, where the MessageID<br>provides enough information so that you can look up more details from another file.<br>
-For example, if you POST to the iLO license service to install an iLO license, but you supply an<br>incorrect key string, iLO responds with an error similar to the following:<br>
-HTTP response 400<br>{<br> &quot;Type&quot;: &quot;ExtendedError.0.9.5&quot;,<br> &quot;MessageID&quot;: &quot;iLO.1.0.InvalidLicenseKey&quot;<br>}<br>
-HTTP response 400 is the standard RESTful API response to an error. In the example above, the<br>error is easy to understand, but some errors are not easy to understand. To display a more<br>meaningful error message, parse the string iLO.0.9.InvalidLicenseKey into the following<br>components:<br>·<br>
-iLO.0.9--This is the base name of the message registry to consult. Look for a matching<br>registry file.<br>
-·<br>
-InvalidLicenseKey--This is the lookup key into the message registry.<br>
-The search returns a result similar to the following:<br>
+
+Error messages appear in several places in the HP RESTful API for iLO.
+* An immediate response to an HTTP operation.
+* A SettingsResult in the data model where other providers, such as BIOS, processed the<br>settings at some point and want to communicate status in the model.
+
+All error cases use a basic error JSON structure called ExtendedError (ExtendedInfo in<br>Redfish), which has a Type of ExtendedError.0.9.5. The most important property in<br>ExtendedError is MessageID, a string containing a lookup key into a message registry.
+
+MessageID helps to keep the iLO service small by keeping much of the explanatory text for an<br>error out of the code. Instead, iLO supplies an ExtendedError response, where the MessageID<br>provides enough information so that you can look up more details from another file.
+For example, if you POST to the iLO license service to install an iLO license, but you supply an<br>incorrect key string, iLO responds with an error similar to the following:
+HTTP response 400<br>{<br> &quot;Type&quot;: &quot;ExtendedError.0.9.5&quot;,<br> &quot;MessageID&quot;: &quot;iLO.1.0.InvalidLicenseKey&quot;}
+
+HTTP response 400 is the standard RESTful API response to an error. In the example above, the error is easy to understand, but some errors are not easy to understand. To display a more<br>meaningful error message, parse the string iLO.0.9.InvalidLicenseKey into the following components:
+* iLO.0.9--This is the base name of the message registry to consult. Look for a matching registry file.
+* InvalidLicenseKey--This is the lookup key into the message registry.<br>
+
+The search returns a result similar to the following:
 &quot;InvalidLicenseKey&quot;:{<br> &quot;Description&quot;: &quot;The supplied license key is not valid.&quot;,<br> &quot;Message&quot;: &quot;The supplied license key is not valid.&quot;,<br> &quot;Severity&quot;: &quot;Warning&quot;,<br> &quot;NumberofArgs&quot;: 0,<br> &quot;ParamTypes&quot;: [],<br> &quot;Resolution&quot;: &quot;Provide a valid license key.&quot;<br>}<br>
-Many error messages can also return parameters. These parameters might be plugged into the<br>strings in the registry to form detailed messages tailored to the instance of the error message.<br>
-Redfish: Redfish has an alternate error response. Consult the Redfish 1.0 specification and consult the ExtendedInfo<br>schema.<br>
-35<br>
-<hr>
-<A name=36></a>7 Creating clients and avoiding incorrect assumptions<br>
+
+Many error messages can also return parameters. These parameters might be plugged into the<br>strings in the registry to form detailed messages tailored to the instance of the error message
+
+**IMAGE redfish 6**
+
+ Creating clients and avoiding incorrect assumptions<br>
 When developing a client for the HP RESTful API, be sure to not code based upon assumptions<br>that are not guaranteed. The reason avoiding these assumptions is so important is that<br>implementations may vary across systems and firmware versions, and we want your code to work<br>consistently.<br>
 API Architecture<br>The HP RESTful API is a hypermedia API by design. This is to avoid building in restrictive assumptions<br>to the data model that will make it difficult to adapt to future hardware implementations. A<br>hypermedia API avoids these assumptions by making the data model discoverable via links between<br>resources.<br>
 The client should not interact with a URI as if it will remain static. Only specific top-level URIs (any<br>URI in this sample code) can be assumed as static.<br>
