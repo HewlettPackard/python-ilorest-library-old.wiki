@@ -898,32 +898,30 @@ All clients must correctly handle HTTP redirect (e.g. 308, 301, and so on.) iLO 
 In the future some operations may start asynchronous tasks. In this case, the client should recognized<br>and handle HTTP 202 if needed and the Location header will point to a resource with task<br>information and status.
 
 ## Schema vs. Implementation
-<br>The json-schema available at /rest/v1/Schemas governs the content of the resources, but keep<br>in mind:
+The json-schema available at /rest/v1/Schemas governs the content of the resources, but keep<br>in mind:
 * not every property in the schema is implemented in every implementation.<br>
 * some properties are schemed to allow both null and another type like string or integer.<br>
-Robust client code should check both the existence and type of interesting properties and fail<br>gracefully if expectations are not met.<br>
-Additional client information<br>Clients should always be prepared for:<br>·<br>
-Unimplemented properties (for example, a property doesn't apply in a particular case)<br>
-·<br>
-Null values in some cases if the value of a property is not currently known due to system<br>conditions<br>
-·<br>
-HTTP status codes other than 200 OK. Can your code handle an HTTP 500 Internal Server<br>Error with no other info?<br>
-·<br>
-URIs are case insensitive<br>
-·<br>
-HTTP header names are case insensitive<br>
-·<br>
-JSON Properties and Enum values are case sensitive<br>
-·<br>
-A client should be tolerant of any set of HTTP headers the service returns<br>
-37<br>
+Robust client code should check both the existence and type of interesting properties and fail<br>gracefully if expectations are not met.
+
+## Additional client information
+Clients should always be prepared for:
+* Unimplemented properties (for example, a property doesn't apply in a particular case)<
+* Null values in some cases if the value of a property is not currently known due to system<br>conditions<br>
+* HTTP status codes other than 200 OK. Can your code handle an HTTP 500 Internal Server<br>Error with no other info
+* URIs are case insensitive<br>
+* HTTP header names are case insensitive<br>
+* JSON Properties and Enum values are case sensitive<br>
+* A client should be tolerant of any set of HTTP headers the service returns<br>
 
 # RESTful Events and the Event Service<br>
+
 Starting with iLO 4 2.30, iLO now features a new event subscription service that enables you to<br>subscribe to receive notifications when the REST data changes or when certain alerts occur. These<br>notifications are in the form of HTTPS POST operations to a URI of your choice.<br>
 The event service is located in the data model at /rest/v1/EventService. This resource includes a<br>link to a collection of subscriptions (called EventSubscriptions located at<br>/rest/v1/EventService/EventSubscriptions).<br>
-Subscribing for Events<br>
+
+## Subscribing for Events<br>
 In order to receive events, you must provide an HTTPS server accessible to iLO's network with a<br>URI you designate as the target for iLO-initiated HTTPS POST operations.<br>
 Construct a JSON object conforming to the type ListenerDestination (see example) and<br>POST this to the collection indicated by the EventSubscriptions link at<br>/rest/v1/EventService/EventSubscriptions. If you receive an HTTP 201 Created<br>response, a new subscription has been added. Note that iLO does not test the destination URI<br>during this phase, so if the indicated URI is not valid, this will not be flagged until events are emitted<br>and the connection to the destination fails.<br>
+
 Example 2 Example POST payload to EventSubscriptions collection (ListenerDestination)<br>
 {<br> &quot;Destination&quot;: &quot;https://myeventreciever/eventreceiver&quot;,<br> &quot;EventTypes&quot;: [<br> &quot;ResourceAdded&quot;,<br> &quot;ResourceRemoved&quot;,<br> &quot;ResourceUpdated&quot;,<br> &quot;StatusChange&quot;,<br> &quot;Alert&quot;<br> ],<br> &quot;HttpHeaders&quot;: {<br> &quot;Header":"HeaderValue"<br> },<br> &quot;TTLCount&quot;: 1440,<br> &quot;TTLUnits&quot;: &quot;minutes&quot;,<br> &quot;Context&quot;: &quot;context string&quot;,<br> &quot;Oem&quot;: {<br> &quot;Hp&quot;: {<br> &quot;DeliveryRetryIntervalInSeconds&quot;: 30,<br> &quot;RequestedMaxEventsToQueue&quot;: 20,<br> &quot;DeliveryRetryAttempts&quot;: 5,<br> &quot;RetireOldEventInMinutes&quot;: 10<br> }<br> }<br>}<br>
 Much of the above content depends entirely upon your needs and setup:<br>·<br>
