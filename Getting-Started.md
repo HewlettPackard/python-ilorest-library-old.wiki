@@ -726,35 +726,35 @@ specific settings in one operation.
 
 ## Configure the iSCSI Software Initiator Example
 
-The iSCSI Software Initiator allows you to configure an iSCSI target device to be used as a boot<br>source. The BIOS current configuration object contains a link to a separate resource of type<br>HpiSCSISoftwareInitiator. The BIOS current configuration resource and the iSCSI Software<br>Initiator current configuration resources are read-only. To change iSCSI settings, you need to follow<br>another link to the Settings resource, which allows PUT and PATCH operations.<br>
+The iSCSI Software Initiator allows you to configure an iSCSI target device to be used as a boot<br>source. The BIOS current configuration object contains a link to a separate resource of type<br>HpiSCSISoftwareInitiator. The BIOS current configuration resource and the iSCSI Software<br>Initiator current configuration resources are read-only. To change iSCSI settings, you need to follow<br>another link to the Settings resource, which allows PUT and PATCH operations.
 
 The iSCSI target configurations are represented in an iSCSIBootSources property, that is an<br>array of objects, each containing the settings for a single target. The size of the array represents<br>the total number of iSCSI boot sources that can be configured at the same time. Many mutable<br>properties exist, including iSCSIBootAttemptInstance, which can be set to a unique integer<br>in the range [1, <i>N</i>], where <i>N </i>is the boot sources array size. By default, this <i>instance number </i>is 0<br>for all objects, indicating that the object should be ignored when configuring iSCSI.<br>
 
 Each object also contains two read-only properties--StructuredBootString and<br>UEFIDevicePath, which are only populated after the target has been successfully configured<br>as a boot source. More information about each property is available in the corresponding schema.<br>
 
 The iSCSI initiator name is represented by the iSCSIInitiatorName property.<br>
-An additional read-only property, iSCSINicSources, is only shown in the iSCSI current<br>configuration resource. This property is an array of strings representing the possible NIC instances<br>that can be used as targets for iSCSI boot configuration. To confirm which NIC device each string<br>corresponds to, it is recommended to cross-reference two other resources:<br><br>
-* A resource of type HpBiosMapping can be found through a Mappings link in the BIOS<br>current configurations resource. Within its BiosPciSettingsMappings property is an<br>array of mappings between BIOS-specific device strings (such as the NIC source string) and<br>a CorrelatableID string that can be used to refer to the same device in non-BIOS contexts.<br>
+An additional read-only property, iSCSINicSources, is only shown in the iSCSI current<br>configuration resource. This property is an array of strings representing the possible NIC instances<br>that can be used as targets for iSCSI boot configuration. To confirm which NIC device each string<br>corresponds to, it is recommended to cross-reference two other resources:
+* A resource of type HpBiosMapping can be found through a Mappings link in the BIOS<br>current configurations resource. Within its BiosPciSettingsMappings property is an<br>array of mappings between BIOS-specific device strings (such as the NIC source string) and<br>a CorrelatableID string that can be used to refer to the same device in non-BIOS contexts.
 <br>
-* A collection of HpServerPciDevices may be found through a PCIDevices link in the<br>ComputerSystem resource. The specific PCI device corresponding to the NIC instance can<br>be found by searching for the CorrelatableID that will usually match a UEFIDevicePath.<br>Once the HpServerPciDevice resource is found, you have access to all the human-readable<br>properties useful for describing a NIC source.<br>
+* A collection of HpServerPciDevices may be found through a PCIDevices link in the<br>ComputerSystem resource. The specific PCI device corresponding to the NIC instance can<br>be found by searching for the CorrelatableID that will usually match a UEFIDevicePath.<br>Once the HpServerPciDevice resource is found, you have access to all the human-readable<br>properties useful for describing a NIC source.
 
-Changing the iSCSIBootSources and iSCSIInitiatorName settings can be done through<br>PATCH operations, very similar to how HpBios settings are changed. However, whereas all BIOS<br>settings are located in a single flat object, iSCSI settings are nested into arrays and sub-objects.<br>When doing a PATCH operation, use empty objects ({}) in place of those boot source objects that<br>you do not want to alter.<br>
-28<br>
-Examples using the HP RESTful API for iLO<br>
+Changing the iSCSIBootSources and iSCSIInitiatorName settings can be done through<br>PATCH operations, very similar to how HpBios settings are changed. However, whereas all BIOS<br>settings are located in a single flat object, iSCSI settings are nested into arrays and sub-objects.<br>When doing a PATCH operation, use empty objects ({}) in place of those boot source objects that<br>you do not want to alter.
 
-Example 1 Configuring the iSCSI Software Initiator example**<br>
+**Example 1 Configuring the iSCSI Software Initiator example**
 This example covers a situation where you have configured two iSCSI boot sources, and you would<br>like to edit some existing settings, and add a third source.
 
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child<br>resource of type HpiSCSISoftwareInitiator that allows PATCH operations.<br>
-{ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings<br>
-2. Inspect the existing iSCSIBootSources array. You need to inspect the<br>iSCSIBootAttemptInstance property of each object to find the boot sources you are<br>prefer to change.<br>
-Existing example resource:<br>
+1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child<br>resource of type HpiSCSISoftwareInitiator that allows PATCH operations.
+{ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings
+2. Inspect the existing iSCSIBootSources array. You need to inspect the<br>iSCSIBootAttemptInstance property of each object to find the boot sources you are<br>prefer to change.
+Existing example resource:
 {<br> &quot;iSCSIBootSources&quot;: [<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 1,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 2,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 0,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 0,<br> ...<br> }<br> ],<br> ...<br> }<br>
 3. Create a new JSON object with the iSCSIBootSources property.<br>
 {<br> &quot;iSCSIBootSources&quot;: [<br> {},<br> {<br> &quot;iSCSIConnectRetry&quot;: 2<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 3,<br> &quot;iSCSIBootAttemptName&quot;: &quot;Name&quot;,<br> &quot;iSCSINicSource&quot;: &quot;NicBootX&quot;,<br> ...<br> },<br> {}<br> ]<br> }<br>
-Use an empty object in the position of instance 1 to indicate that it should not be modified.<br>Use an object in the position of instance 2 containing the properties that should be modified--all<br>omitted properties will remain unmodified.<br>
-To add a new boot source, find any position of instance 0 and replace it with an object<br>containing all the new settings, and most importantly, a new unique value of<br>iSCSIBootAttemptInstance.<br>
-4. Change the iSCSI software initiator settings.<br>
+Use an empty object in the position of instance 1 to indicate that it should not be modified.<br>Use an object in the position of instance 2 containing the properties that should be modified--all<br>omitted properties will remain unmodified.
+
+To add a new boot source, find any position of instance 0 and replace it with an object<br>containing all the new settings, and most importantly, a new unique value of<br>iSCSIBootAttemptInstance.
+
+4. Change the iSCSI software initiator settings.
 PATCH {ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings<br>
 
 ## Boot Settings<br>
@@ -811,27 +811,29 @@ If you have enabled a BIOS administrator password, you must supply extra informa
 **Table BIOS Adm -Image**
 
 ### Reset all BIOS and boot order settings to factory defaults
-**Reseting all BIOS and boot order settings to factory defaults**<br>
+**Reseting all BIOS and boot order settings to factory defaults**
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type<br>
-HpBios that allows PATCH operations (there might be more than one but for this exercise, just choose the first one).<br>
-<i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Settings<br>
-2. Obtain the BIOS and boot order settings.<br>
+HpBios that allows PATCH operations (there might be more than one but for this exercise, just choose the first one).
+<i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Settings
+2. Obtain the BIOS and boot order settings.
 GET <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS<br>
-3. Create a new JSON object with the RestoreManufacturingDefaults property and change the value to yes.<br>4. Reset the BIOS and boot order settings. You only need to send the updated RestoreManufacturingDefaults<br>
-property in the request body.<br>
-PATCH <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS<br>
-Power<br>
-Reset a server example<br>
-Python: See ex2_reset_server() in the Python example code.<br>
-Power<br>
-33<br>
-<hr>
-<A name=34></a>Server power control is a system-node-level entity, not a chassis-level control. For example, you<br>can turn on one node in a multi-node chassis. You control power by performing an HTTP operation<br>on a computer system node object. For more information about computer system node objects,<br>see <A href="displays.html#18">"Computer system" (page 18).</a><br>
-Some operations in the interface are not truly RESTful GET, PUT, POST, DELETE, or PATCH. They<br>are called custom actions and are performed with an HTTP POST containing a specific request<br>payload. Typically, actions are defined when the action you want to perform is not adequately<br>represented by the properties available in the type. For example, a power button is not readable,<br>so you cannot GET the status of the power button. In this case, pressing the power button is an<br>action.<br>
-Actions are POST operations with an Action property that names the action to perform and zero<br>or more parameter properties.<br>
-Prerequisites<br>
-·<br>
-Minimum required session ID privileges: Configure<br>
+3. Create a new JSON object with the RestoreManufacturingDefaults property and change the value to yes.
+4. Reset the BIOS and boot order settings. You only need to send the updated RestoreManufacturingDefaults<br>
+property in the request body.
+PATCH <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS
+
+## Power
+### Reset a server example
+
+**Python Example 5 image**
+
+Server power control is a system-node-level entity, not a chassis-level control. For example, you<br>can turn on one node in a multi-node chassis. You control power by performing an HTTP operation<br>on a computer system node object. For more information about computer system node objectssee <A href="displays.html#18">"Computer system" (page 18).
+Some operations in the interface are not truly RESTful GET, PUT, POST, DELETE, or PATCH. They are called custom actions and are performed with an HTTP POST containing a specific request<br>payload. Typically, actions are defined when the action you want to perform is not adequately<br>represented by the properties available in the type. For example, a power button is not readable,so you cannot GET the status of the power button. In this case, pressing the power button is an action.
+Actions are POST operations with an Action property that names the action to perform and zero<br>or more parameter properties.
+
+### Prerequisites
+
+* Minimum required session ID privileges: Configure<br>
 Resetting a server example<br>
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem that allows POST operations.<br>
 <i>{ilo-ip-address}</i>/rest/v1/Systems/1<br>
