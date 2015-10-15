@@ -882,22 +882,25 @@ All URIs, with the exception of known top-level URIs, must be discovered dynamic
 Although the resources in the data model are linked together, because of cross link references<br>between resources, a client may not assume the resource model is a tree. It is a graph instead, so<br>any crawl of the data model should keep track of visited resources to avoid an infinite traversal<br>loop.<br>
 A reference to another resource is any property called href (@odata.id in Redfish) no matter<br>whereit occurs in a resource.
 An external reference to a resource outside the data model is referred to by a property called<br>&quot;extref&quot;. Any resource referred to by extref should not be assumed to follow the conventions of the<br>API.<br>
+
 Type Names and Versions<br>Each resource has a Type property with a value of the format Typename.x.y.z where:<br>·<br>
-x = major version - incrementing this is a breaking change to the schema.<br>
-·<br>
-y = minor version - incrementing this is a non-breaking additive change to the schema.<br>
-·<br>
-z = errata - non-breaking change. . For example alternate description text, spelling fixes, and<br>so forth.<br>
-On HTTP POST to Create new Resources<br>When POSTing to create a resource (e.g. create an account or session), a successful response<br>includes a Location HTTP header indicating the resource URI of the newly created resource. The<br>POST may also include a representation of the newly created object in a JSON response body<br>but may not. Do not assume the response body, but test it. It may also be an ExtendedError<br>object.<br>
-HTTP Redirect<br>All clients must correctly handle HTTP redirect (e.g. 308, 301, and so on.) iLO 4 will use redirection<br>as a way to alias portions of the data model and to migrate the data model to the Redfish specified<br>URIs (for example, /redfish/...).<br>
-36<br>
-Creating clients and avoiding incorrect assumptions<br>
-<hr>
-<A name=37></a>FUTURE: Asynchronous tasks<br>In the future some operations may start asynchronous tasks. In this case, the client should recognized<br>and handle HTTP 202 if needed and the Location header will point to a resource with task<br>information and status.<br>
-Schema vs. Implementation<br>The json-schema available at /rest/v1/Schemas governs the content of the resources, but keep<br>in mind:<br>·<br>
-not every property in the schema is implemented in every implementation.<br>
-·<br>
-some properties are schemed to allow both null and another type like string or integer.<br>
+* x = major version - incrementing this is a breaking change to the schema.<br>
+* y = minor version - incrementing this is a non-breaking additive change to the schema.<br>
+* z = errata - non-breaking change. . For example alternate description text, spelling fixes, and<br>so forth.<br>
+
+## On HTTP POST to Create new Resources
+When POSTing to create a resource (e.g. create an account or session), a successful response<br>includes a Location HTTP header indicating the resource URI of the newly created resource. The<br>POST may also include a representation of the newly created object in a JSON response body<br>but may not. Do not assume the response body, but test it. It may also be an ExtendedError<br>object.
+
+## HTTP Redirect
+All clients must correctly handle HTTP redirect (e.g. 308, 301, and so on.) iLO 4 will use redirection<br>as a way to alias portions of the data model and to migrate the data model to the Redfish specified<br>URIs (for example, /redfish/...).
+
+## FUTURE: Asynchronous tasks
+In the future some operations may start asynchronous tasks. In this case, the client should recognized<br>and handle HTTP 202 if needed and the Location header will point to a resource with task<br>information and status.
+
+## Schema vs. Implementation
+<br>The json-schema available at /rest/v1/Schemas governs the content of the resources, but keep<br>in mind:
+* not every property in the schema is implemented in every implementation.<br>
+* some properties are schemed to allow both null and another type like string or integer.<br>
 Robust client code should check both the existence and type of interesting properties and fail<br>gracefully if expectations are not met.<br>
 Additional client information<br>Clients should always be prepared for:<br>·<br>
 Unimplemented properties (for example, a property doesn't apply in a particular case)<br>
