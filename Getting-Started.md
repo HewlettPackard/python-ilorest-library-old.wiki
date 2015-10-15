@@ -867,13 +867,20 @@ Many error messages can also return parameters. These parameters might be plugge
 
 **IMAGE redfish 6**
 
- Creating clients and avoiding incorrect assumptions<br>
-When developing a client for the HP RESTful API, be sure to not code based upon assumptions<br>that are not guaranteed. The reason avoiding these assumptions is so important is that<br>implementations may vary across systems and firmware versions, and we want your code to work<br>consistently.<br>
-API Architecture<br>The HP RESTful API is a hypermedia API by design. This is to avoid building in restrictive assumptions<br>to the data model that will make it difficult to adapt to future hardware implementations. A<br>hypermedia API avoids these assumptions by making the data model discoverable via links between<br>resources.<br>
-The client should not interact with a URI as if it will remain static. Only specific top-level URIs (any<br>URI in this sample code) can be assumed as static.<br>
-All URIs, with the exception of known top-level URIs, must be discovered dynamically by following<br>the href links in the data model. Clients should not make assumptions about the URIs for the resource<br>members of a collection. For instance, the URI of a collection member will NOT always be<br>/rest/v1/.../collection/1, or 2. On Moonshot a System collection member might be<br>/rest/v1/Systems/C1N1.<br>
-Traversing the data model to find URIs<br>Although the resources in the data model are linked together, because of cross link references<br>between resources, a client may not assume the resource model is a tree. It is a graph instead, so<br>any crawl of the data model should keep track of visited resources to avoid an infinite traversal<br>loop.<br>
-A reference to another resource is any property called href (@odata.id in Redfish) no matter<br>whereit occurs in a resource.<br>
+# Creating clients and avoiding incorrect assumptions
+
+When developing a client for the HP RESTful API, be sure to not code based upon assumptions that are not guaranteed. The reason avoiding these assumptions is so important is that implementations may vary across systems and firmware versions, and we want your code to work consistently.
+
+## API Architecture
+The HP RESTful API is a hypermedia API by design. This is to avoid building in restrictive assumptions to the data model that will make it difficult to adapt to future hardware implementations. A hypermedia API avoids these assumptions by making the data model discoverable via links between resources.
+
+The client should not interact with a URI as if it will remain static. Only specific top-level URIs (any URI in this sample code) can be assumed as static.
+
+All URIs, with the exception of known top-level URIs, must be discovered dynamically by following<br>the href links in the data model. Clients should not make assumptions about the URIs for the resource<br>members of a collection. For instance, the URI of a collection member will NOT always be /rest/v1/.../collection/1, or 2. On Moonshot a System collection member might be<br>/rest/v1/Systems/C1N1. 
+
+## Traversing the data model to find URIs
+Although the resources in the data model are linked together, because of cross link references<br>between resources, a client may not assume the resource model is a tree. It is a graph instead, so<br>any crawl of the data model should keep track of visited resources to avoid an infinite traversal<br>loop.<br>
+A reference to another resource is any property called href (@odata.id in Redfish) no matter<br>whereit occurs in a resource.
 An external reference to a resource outside the data model is referred to by a property called<br>&quot;extref&quot;. Any resource referred to by extref should not be assumed to follow the conventions of the<br>API.<br>
 Type Names and Versions<br>Each resource has a Type property with a value of the format Typename.x.y.z where:<br>·<br>
 x = major version - incrementing this is a breaking change to the schema.<br>
