@@ -834,19 +834,17 @@ Actions are POST operations with an Action property that names the action to per
 ### Prerequisites
 
 * Minimum required session ID privileges: Configure<br>
-Resetting a server example<br>
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem that allows POST operations.<br>
-<i>{ilo-ip-address}</i>/rest/v1/Systems/1<br>
-2. Construct an Action object to submit to iLO.<br>
-{&quot;Action&quot;:&quot;Reset&quot;,&quot;ResetType&quot;:&quot;ForceRestart&quot;}<br>
-3. Change the Action and ResetType properties to {&quot;Action&quot;:&quot;Reset&quot;,&quot;ResetType&quot;:&quot;ForceRestart&quot;}.<br>4. Reset the server.<br>
-POST <i>{ilo-ip-address}</i>/rest/v1/Systems/1<br>
+Resetting a server example
+1. Iterate through /rest/v1/Systems and choose a member ComputerSystem that allows POST operations.
+<i>{ilo-ip-address}</i>/rest/v1/Systems/1
+2. Construct an Action object to submit to iLO.
+{&quot;Action&quot;:&quot;Reset&quot;,&quot;ResetType&quot;:&quot;ForceRestart&quot;}
+3. Change the Action and ResetType properties to {&quot;Action&quot;:&quot;Reset&quot;,&quot;ResetType&quot;:&quot;ForceRestart&quot;}.
+4. Reset the server.
+POST <i>{ilo-ip-address}</i>/rest/v1/Systems/1
 The server resets and reboots.<br>
-34<br>
-Examples using the HP RESTful API for iLO<br>
-<hr>
-<A name=35></a>6 Error messages and registries in the HP RESTful API for<br>
-iLO<br>
+
+# Error messages and registries in the HP RESTful API for iLO
 Error messages appear in several places in the HP RESTful API for iLO.<br>·<br>
 An immediate response to an HTTP operation.<br>
 ·<br>
