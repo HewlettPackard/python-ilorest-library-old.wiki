@@ -1020,43 +1020,28 @@ For the name of the nearest HP authorized reseller, see the following sources:<b
 * In other locations, see the Contact HP worldwide website:<br>
 <A href="http://www.hp.com/go/assistance">http://www.hp.com/go/assistance</a><br>
 
-Related information<br>
-Documents
-HP RESTful API Data Model Reference<br>
-·<br>
-<i>HP iLO 4 Scripting and Command Line Guide</i><br>
-·<br>
-<i>HP iLO 4 Release Notes</i><br>
-·<br>
-<i>HP UEFI System Utilities User Guide</i><br>
-·<br>
-<i>HP ProLiant Gen9 Troubleshooting Guide, Volume I: Troubleshooting</i><br>
-·<br>
-<i>HP iLO Federation User Guide</i><br>
-·<br>
-<i>HP Service Pack for ProLiant Quick Start Guide</i><br>
-Websites<br>·<br>
-HP ProLiant Gen9 Server Management: <A href="http://www.hp.com/go/proliantgen8/docs">http://www.hp.com/go/proliantgen9/docs</a><br>
-·<br>
-HP UEFI: <A href="http://www.hp.com/go/ProLiantUEFI/docs">http://www.hp.com/go/ProLiantUEFI/docs</a><br>
-·<br>
-HP Insight Remote Support: <A href="www.hp.com/go/insightremotesupport/docs">www.hp.com/go/insightremotesupport/docs</a><br>
-·<br>
-HP Service Pack for ProLiant: <A href="http://www.hp.com/go/spp/documentation">http://www.hp.com/go/spp/documentation</a><br>
-·<br>
-HP iLO 4: <A href="http://www.hp.com/go/ilo/docs">http://www.hp.com/go/ilo/docs</a><br>
-·<br>
-HP iLO University videos: <A href="http://www.hp.com/go/ilo/videos">http://www.hp.com/go/ilo/videos</a><br>
-·<br>
-HP Systems Insight Manager: <A href="http://www.hp.com/go/hpsim">http://www.hp.com/go/hpsim</a><br>
-·<br>
-HP Onboard Administrator: <A href="http://www.hp.com/go/oa">http://www.hp.com/go/oa</a><br>
-·<br>
-HP VMware Vibs Depo<A href="http://vibsdepot.hp.com">t:http://vibsdepot.hp.com</a><br>
-HP authorized resellers<br>
-45<br>
-<hr>
-<A name=46></a>12 Documentation feedback<br>
+## Related information<br>
+### Documents
+* HP RESTful API Data Model Reference<br>
+* HP iLO 4 Scripting and Command Line Guide</i><br>
+* HP iLO 4 Release Notes</i><br>
+* HP UEFI System Utilities User Guide</i><br>
+* HP ProLiant Gen9 Troubleshooting Guide, Volume I: Troubleshooting</i><br>
+* HP iLO Federation User Guide</i><br>
+* HP Service Pack for ProLiant Quick Start Guide</i><br>
+
+### Websites<br>
+* HP ProLiant Gen9 Server Management: <A href="http://www.hp.com/go/proliantgen8/docs">http://www.hp.com/go/proliantgen9/docs</a><br>
+* HP UEFI: <A href="http://www.hp.com/go/ProLiantUEFI/docs">http://www.hp.com/go/ProLiantUEFI/docs</a><br>
+* HP Insight Remote Support: <A href="www.hp.com/go/insightremotesupport/docs">www.hp.com/go/insightremotesupport/docs</a><br>
+* HP Service Pack for ProLiant: <A href="http://www.hp.com/go/spp/documentation">http://www.hp.com/go/spp/documentation</a><br>
+* HP iLO 4: <A href="http://www.hp.com/go/ilo/docs">http://www.hp.com/go/ilo/docs</a><br>
+* HP iLO University videos: <A href="http://www.hp.com/go/ilo/videos">http://www.hp.com/go/ilo/videos</a><br>
+* HP Systems Insight Manager: <A href="http://www.hp.com/go/hpsim">http://www.hp.com/go/hpsim</a><br>
+* HP Onboard Administrator: <A href="http://www.hp.com/go/oa">http://www.hp.com/go/oa</a><br>
+* HP VMware Vibs Depo<A href="http://vibsdepot.hp.com">t:http://vibsdepot.hp.com</a><br>
+
+# Documentation feedback<br>
 HP is committed to providing documentation that meets your needs. To help us improve the<br>documentation, send any errors, suggestions, or comments to Documentation Feedback<br>(<A href="mailto:docsfeedback@hp.com">docsfeedback@hp.com)</a>. Include the document title and part number, version number, or the URL<br>when submitting your feedback.<br>
 46<br>
 Documentation feedback<br>
