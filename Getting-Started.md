@@ -941,22 +941,21 @@ Code = 404)
 With iLO firmware v2.20 or later, you can reset the HP REST API. You do this through the HP<br>RESTful API using any 3rd party REST web client, the HP RESTful interface tool, or from the HP<br>Embedded UEFI shell restclient command.<br>
 
 **Procedure 1 Resolution 1: resetting the HP RESTful API using a 3rd party REST web client:**
-1.<br>
-Execute a POST operation to the resource at URI &lt;ilo-ip&gt;/rest/v1/managers/1 with<br>the following JSON in the request body.<br>
---------------- Copy Start ----------------<br>{<br> &quot;Action&quot;:&quot;ClearRestApiState&quot;,<br> &quot;Target&quot;:&quot;/Oem/Hp&quot;<br>}<br>---------------- Copy End -----------------<br>
-2.<br>
-Restart the server.<br>
+1.Execute a POST operation to the resource at URI &lt;ilo-ip&gt;/rest/v1/managers/1 with<br>the following JSON in the request body.<br>
+
+**CopyStart Image**
+
+2.Restart the server.
 For more information on how to use a 3rd party REST web client, see <i>Managing HP Servers Using<br>the HP RESTful API </i>at <A href="http://www.hp.com/go/restfulapi">http://www.hp.com/go/restfulapi</a>.<br>
-Procedure 2 Resolution 2: Resetting the HP RESTful API using the HP RESTful Interface Tool<br>
-1.<br>
-Download and install the HP RESTful Interface Tool. For more information on using this tool,<br>refer to <A href="http://www.hp.com/go/resttool">http://www.hp.com/go/resttool.</a><br>
-2.<br>
-Copy and paste the following JSON into a text file and save it as<br>hprest_tool_clear_api.json.<br>
---------------- Copy Start ----------------<br>{<br> &quot;path&quot;: &quot;/rest/v1/managers/1&quot;,<br> &quot;body&quot;: {<br> &quot;Action&quot;:&quot;ClearRestApiState&quot;,<br> &quot;Target&quot;:&quot;/Oem/Hp&quot;<br> }<br>}<br>---------------- Copy End -----------------<br>
-3.<br>
-Start the hprest tool.<br>
+
+1. Download and install the HP RESTful Interface Tool. For more information on using this tool,refer to <A href="http://www.hp.com/go/resttool">http://www.hp.com/go/resttool.
+2. Copy and paste the following JSON into a text file and save it as hprest_tool_clear_api.json.
+
+**CopyStart1 Image**
+
+3. Start the hprest tool.
 hprest<br>
-4.<br>
+4. 
 Log in to iLO.<br>
 hprest&gt; login &lt;ilo-ip&gt;<br>
 5.<br>
