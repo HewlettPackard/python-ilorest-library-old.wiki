@@ -786,8 +786,7 @@ To change the UEFI Boot Order, you need to follow the link to a separate Setting
 you can perform a PATCH operation on that contains the pending UEFI Boot Order settings, and
 Examples using the HP RESTful API for iLO update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in that Settings resource. The settings remain pending until next reboot, and the results are reflected
 back in the SettingsResults property in the UEFI Boot Order current configuration resource.
-<hr>
-<A name=33></a>update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in<br>that Settings resource. The settings remain pending until next reboot, and the results are reflected<br>back in the SettingsResults property in the UEFI Boot Order current configuration resource.
+Update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in<br>that Settings resource. The settings remain pending until next reboot, and the results are reflected<br>back in the SettingsResults property in the UEFI Boot Order current configuration resource.
 
 #### Prerequisites
 * Minimum required session ID privileges: Configure
@@ -956,32 +955,24 @@ For more information on how to use a 3rd party REST web client, see <i>Managing 
 3. Start the hprest tool.
 hprest<br>
 4. 
-Log in to iLO.<br>
+Log in to iLO.
 hprest&gt; login &lt;ilo-ip&gt;<br>
-5.<br>
-Run the following command, pointing to the hprest_tool_clear_api.json file.<br>
-hprest&gt; rawpost hprest_tool_clear_api.json<br>
-6.<br>
-Restart the server.<br>
-Procedure 3 Resolution 3: resetting the HP RESTful API using the HP Embedded UEFI Shell<br>restclient command<br>
-1.<br>
-Enter the Embedded UEFI Shell. For more information, refer to the <i>HP UEFI Shell User Guide<br></i>at <A href="http://www.hp.com/go/proliant/uefi">http://www.hp.com/go/proliant/uefi.</a><br>
-40<br>
-Troubleshooting<br>
-<hr>
-<A name=41></a>2.<br>
-Copy and paste the following JSON into an ASCII text file save it as clear_api.json on<br>FAT formatted USB media.<br>
---------------- Copy Start ----------------<br>{<br> &quot;Action&quot;:&quot;ClearRestApiState&quot;,<br> &quot;Target&quot;:&quot;/Oem/Hp&quot;<br>}<br>--------------- Copy End ------------------<br>
-3.<br>
-Attach the USB media to the server.<br>
-4.<br>
-Turn on the server and boot to the HP Embedded UEFI Shell.<br>
-5.<br>
-At the UEFI shell prompt, use the partitions command to find the file system that corresponds<br>to the USB media. For example, FS0, FS1, and so on.<br>
-6.<br>
-To switch to the file system, type the file system name (for example, shell&gt;FS0: ).<br>
-7.<br>
-Execute the following command:<br>
+5. Run the following command, pointing to the hprest_tool_clear_api.json file.
+hprest&gt; rawpost hprest_tool_clear_api.json
+6. Restart the server.
+
+**Procedure 3 Resolution 3: resetting the HP RESTful API using the HP Embedded UEFI Shell<br>restclient command**
+1. Enter the Embedded UEFI Shell. For more information, refer to the <i>HP UEFI Shell User Guide<br></i>at <A href="http://www.hp.com/go/proliant/uefi">http://www.hp.com/go/proliant/uefi.</a><br>
+
+2. Copy and paste the following JSON into an ASCII text file save it as clear_api.json on<br>FAT formatted USB media.<br>
+
+**CopyStart2 Image**
+
+3. Attach the USB media to the server.
+4. Turn on the server and boot to the HP Embedded UEFI Shell.<br>
+5. At the UEFI shell prompt, use the partitions command to find the file system that corresponds<br>to the USB media. For example, FS0, FS1, and so on.<br>
+6. To switch to the file system, type the file system name (for example, shell&gt;FS0: ).<br>
+7. Execute the following command:<br>
 Fs0:&gt; restclient ­m POST ­uri "/rest/v1/managers/1" ­i clear_api.json<br>
 8.<br>
 Restart the server.<br>
