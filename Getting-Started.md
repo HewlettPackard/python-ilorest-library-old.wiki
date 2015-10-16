@@ -988,45 +988,40 @@ The following table lists the additional REST API functionality available for Ge
 # Support and other resources<br>
 ## Information to collect before you contact HP<br>
       Be sure to have the following information available before you contact HP:<br>·<br>
-Software product name<br>
+* Software product name<br>
+* Hardware product model number<br>
+* Operating system type and version<br>
+* Applicable error message<br>
+* Third-party hardware or software<br>
+* Technical support registration number (if applicable)<br>
 
-Hardware product model number<br>
-·<br>
-Operating system type and version<br>
-·<br>
-Applicable error message<br>
-·<br>
-Third-party hardware or software<br>
-·<br>
-Technical support registration number (if applicable)<br>
-How to contact HP<br>
-Use the following methods to contact HP technical support:<br>·<br>
-See the Contact HP worldwide website:<br>
+## How to contact HP<br>
+      Use the following methods to contact HP technical support:<br>·<br>
+* See the Contact HP worldwide website:<br>
 <A href="http://www.hp.com/go/assistance">http://www.hp.com/go/assistance</a><br>
-·<br>
-Use the Get Help from HP link on the HP Support Center website:<br>
+* Use the Get Help from HP link on the HP Support Center website:<br>
 <A href="http://www.hp.com/go/hpsc">http://www.hp.com/go/hpsc</a><br>
-·<br>
-In the United States, call +1 800 334 5144 to contact HP by telephone. This service is available<br>24 hours a day, 7 days a week. For continuous quality improvement, conversations might be<br>recorded or monitored.<br>
-Software Technical Support and Update Service<br>
+* In the United States, call +1 800 334 5144 to contact HP by telephone. This service is available<br>24 hours a day, 7 days a week. For continuous quality improvement, conversations might be<br>recorded or monitored.<br>
+
+## Software Technical Support and Update Service<br>
 All HP iLO licenses include one or three years of 24x7 HP Software Technical Support and Update<br>Service. This service provides access to HP technical resources for help in resolving software<br>implementation or operational problems. The service also provides access to software updates<br>and reference manuals either in electronic form or on physical media as they are made available<br>from HP.<br>
 For more information, see the iLO QuickSpecs document at the following website: <A href="http://www.hp.com/go/qs">http://<br>www.hp.com/go/qs.</a><br>
-How to use Software Technical Support and Update Service<br>
+
+### How to use Software Technical Support and Update Service<br>
 After you are registered, you will receive a service contract in the mail. The contract contains the<br>Customer Service phone number and your SAID. You will need your SAID when you call for<br>technical support. By using your SAID, you can also go to the HP Support Center website to view<br>your contract online.<br>
-HP Support Center<br>
-Join the discussion. The HP Support Center at <A href="http://www.hp.com/go/hpsc">http://www.hp.com/go/hpsc </a>is a community-based,<br>user-supported tool for HP customers to participate in discussions among the customer community<br>about HP products. For discussions related to iLO Advanced and iLO Advanced for BladeSystem<br>software, see the Management Software and System Tools area.<br>
-44<br>
-Support and other resources<br>
-<hr>
-<A name=45></a>HP authorized resellers<br>
+
+## HP Support Center<br>
+Join the discussion. The HP Support Center at <A href="http://www.hp.com/go/hpsc">http://www.hp.com/go/hpsc </a>is a community-based,<br>user-supported tool for HP customers to participate in discussions among the customer community<br>about HP products. For discussions related to iLO Advanced and iLO Advanced for BladeSystem<br>software, see the **Management Software and System Tools **area.<br>
+
+## HP Authorized Resellers
 For the name of the nearest HP authorized reseller, see the following sources:<br>·<br>
-In the United States, see the HP U.S. service locator website:<br>
+* In the United States, see the HP U.S. service locator website:<br>
 <A href="http://www.hp.com/service_locator">http://www.hp.com/service_locator</a><br>
-·<br>
-In other locations, see the Contact HP worldwide website:<br>
+* In other locations, see the Contact HP worldwide website:<br>
 <A href="http://www.hp.com/go/assistance">http://www.hp.com/go/assistance</a><br>
+
 Related information<br>
-Documents<br>·<br>
+Documents
 HP RESTful API Data Model Reference<br>
 ·<br>
 <i>HP iLO 4 Scripting and Command Line Guide</i><br>
