@@ -954,8 +954,7 @@ For more information on how to use a 3rd party REST web client, see <i>Managing 
 
 3. Start the hprest tool.
 hprest<br>
-4. 
-Log in to iLO.
+4. Log in to iLO.
 hprest&gt; login &lt;ilo-ip&gt;<br>
 5. Run the following command, pointing to the hprest_tool_clear_api.json file.
 hprest&gt; rawpost hprest_tool_clear_api.json
@@ -974,100 +973,23 @@ hprest&gt; rawpost hprest_tool_clear_api.json
 6. To switch to the file system, type the file system name (for example, shell&gt;FS0: ).<br>
 7. Execute the following command:<br>
 Fs0:&gt; restclient ­m POST ­uri "/rest/v1/managers/1" ­i clear_api.json<br>
-8.<br>
-Restart the server.<br>
-Procedure 4 Resolution 4: Resetting the HP RESTful API using the iLO SSH CLI<br>
-1.<br>
-Open an SSH connection with iLO, log in using an account with administrator privileges. For<br>more information, see the <i>HP iLO 4 Scripting and Command Line Guide </i>at <A href="http://www.hp.com/go/iLO">http://<br>www.hp.com/go/iLO</a>.<br>
-2.<br>
-At the CLI prompt, execute the command oemhp_clearRESTAPIstate. Note that this<br>command might take a few seconds to complete.<br>
-3.<br>
-Restart the server.<br>
-Resetting the HP RESTful API<br>
-41<br>
-<hr>
-<A name=42></a>10 HP RESTful API functionality for Gen9 servers<br>
-The following table lists the additional REST API functionality available for Gen9 servers running<br>iLO 4 2.30 as compared to Gen8 servers running iLO 4 2.30.<br></p>
-<h1 id="uefi-enhanced-memory-detailwzxhzdk1019">UEFI enhanced memory detail<br></h1>
-<p>/rest/v1/Systems/{item}/Memory/{item}<br>
-HpMemory.1.0.0 #/Manufacturer<br></p>
-<h1 id="uefi-enhanced-pci-device-detailwzxhzdk1022">UEFI enhanced PCI Device detail<br></h1>
-<p>/rest/v1/Systems/{item}/PCIDevices/{item}<br>
-HpServerPciDevice.1.0.0 #/ClassCode<br>
-/rest/v1/Systems/{item}/PCIDevices/{item}<br>
-HpServerPciDevice.1.0.0 #/DeviceID<br>
-/rest/v1/Systems/{item}/PCIDevices/{item}<br>
-HpServerPciDevice.1.0.0 #/DeviceInstance<br>
-/rest/v1/Systems/{item}/PCIDevices/{item}<br>
-HpServerPciDevice.1.0.0 #/DeviceSubInstance<br>
-/rest/v1/Systems/{item}/PCIDevices/{item}<br>
-HpServerPciDevice.1.0.0 #/SegmentNumber<br>
-/rest/v1/Systems/{item}/PCIDevices/{item}<br>
-HpServerPciDevice.1.0.0 #/StructuredName<br>
-/rest/v1/Systems/{item}/PCIDevices/{item}<br>
-HpServerPciDevice.1.0.0 #/SubclassCode<br>
-/rest/v1/Systems/{item}/PCIDevices/{item}<br>
-HpServerPciDevice.1.0.0 #/SubsystemDeviceID<br>
-/rest/v1/Systems/{item}/PCIDevices/{item}<br>
-HpServerPciDevice.1.0.0 #/SubsystemVendorID<br>
-/rest/v1/Systems/{item}/PCIDevices/{item}<br>
-HpServerPciDevice.1.0.0 #/UEFIDevicePath<br>
-/rest/v1/Systems/{item}/PCIDevices/{item}<br>
-HpServerPciDevice.1.0.0 #/VendorID<br></p>
-<h1 id="uefi-pci-slot-detailwzxhzdk1045">UEFI PCI Slot Detail<br></h1>
-<p>/rest/v1/Systems/{item}/PCISlots/{item}<br>
-HpServerPCISlot.1.0.0 #/UEFIDevicePath<br></p>
-<h1 id="bios-related-resourceswzxhzdk1048">BIOS-related resources<br></h1>
-<p>/rest/v1/Systems/{item}/SecureBoot<br>
-HpSecureBoot.1.0.0<br>
-/rest/v1/Systems/{item}/bios<br>
-HpBios.1.2.0<br>
-/rest/v1/Systems/{item}/bios/Settings<br>
-HpBios.1.2.0<br>
-/rest/v1/Systems/{item}/bios/iScsi/Settings<br>
-HpiSCSISoftwareInitiator.1.1.0<br>
-/rest/v1/Systems/{item}/bios/Mappings<br>
-HpBiosMapping.1.2.0<br>
-/rest/v1/Systems/{item}/bios/iScsi/BaseConfigs<br>
-HpBaseConfigs.0.10.0<br>
-/rest/v1/Systems/{item}/bios/iScsi<br>
-HpiSCSISoftwareInitiator.1.1.0<br>
-/rest/v1/Systems/{item}/bios/Boot/Settings<br>
-HpServerBootSettings.1.2.0<br>
-/rest/v1/Systems/{item}/bios/BaseConfigs<br>
-HpBaseConfigs.0.10.0<br></p>
-<h1 id="pci-device-firmware-versionswzxhzdk1067">PCI Device firmware versions<br></h1>
-<p>/rest/v1/Systems/{item}/FirmwareInventory<br>
-FwSwVersionInventory.1.0.0<br>#/Current/{PCIDeviceID}[]/ImageSizeBytes<br>
-/rest/v1/Systems/{item}/FirmwareInventory<br>
-FwSwVersionInventory.1.0.0<br>#/Current/{PCIDeviceID}[]/Key<br>
-/rest/v1/Systems/{item}/FirmwareInventory<br>
-FwSwVersionInventory.1.0.0<br>#/Current/{PCIDeviceID}[]/Location<br>
-/rest/v1/Systems/{item}/FirmwareInventory<br>
-FwSwVersionInventory.1.0.0<br>#/Current/{PCIDeviceID}[]/Updateable<br>
-42<br>
-HP RESTful API functionality for Gen9 servers<br>
-<hr>
-<A name=43></a>/rest/v1/Systems/{item}/FirmwareInventory<br>
-FwSwVersionInventory.1.0.0<br>#/Current/{PCIDeviceID}[]/VersionString<br></p>
-<h1 id="gen9-new-firmware-componentswzxhzdk1088">Gen9 new firmware components<br></h1>
-<p>/rest/v1/Systems/{item}/FirmwareInventory<br>
-FwSwVersionInventory.1.0.0<br>#/Current/SASProgrammableLogicDevice[]/Location<br>
-/rest/v1/Systems/{item}/FirmwareInventory<br>
-FwSwVersionInventory.1.0.0<br>#/Current/SASProgrammableLogicDevice[]/VersionString<br>
-/rest/v1/Systems/{item}/FirmwareInventory<br>
-FwSwVersionInventory.1.0.0<br>#/Current/StorageBattery[]/Location<br>
-/rest/v1/Systems/{item}/FirmwareInventory<br>
-FwSwVersionInventory.1.0.0<br>#/Current/StorageBattery[]/VersionString<br>
-/rest/v1/Chassis/{item}<br>
-HpServerChassis.1.0.0<br>#/Oem/Hp/Firmware/SASProgrammableLogicDevice/Curent/VersionString<br>
-43<br>
-<hr>
-<A name=44></a>11 Support and other resources<br>
-Information to collect before you contact HP<br>
-Be sure to have the following information available before you contact HP:<br>·<br>
+8. Restart the server.<br>
+
+**Procedure 4 Resolution 4: Resetting the HP RESTful API using the iLO SSH CLI**
+1. Open an SSH connection with iLO, log in using an account with administrator privileges. For<br>more information, see the <i>HP iLO 4 Scripting and Command Line Guide </i>at <A href="http://www.hp.com/go/iLO">http://<br>www.hp.com/go/iLO</a>.<br>
+2. At the CLI prompt, execute the command oemhp_clearRESTAPIstate. Note that this<br>command might take a few seconds to complete.<br>
+3. Restart the server.<br>
+
+# HP RESTful API functionality for Gen9 servers<br>
+The following table lists the additional REST API functionality available for Gen9 servers running<br>iLO 4 2.30 as compared to Gen8 servers running iLO 4 2.30.<br>
+
+**UEFI Table Image**
+
+# Support and other resources<br>
+## Information to collect before you contact HP<br>
+      Be sure to have the following information available before you contact HP:<br>·<br>
 Software product name<br>
-·<br>
+
 Hardware product model number<br>
 ·<br>
 Operating system type and version<br>
