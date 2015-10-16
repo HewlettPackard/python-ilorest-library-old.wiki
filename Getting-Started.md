@@ -807,7 +807,7 @@ When the sever is reset, the new boot order is validated and used.<br>
 ### BIOS Administrator Password Considerations
 If you have enabled a BIOS administrator password, you must supply extra information upon a<br>BIOS Settings PATCH or PUT operation. The PATCH or PUT operation must include an extra HTTP<br>header:<br>
 
-**Table BIOS Adm -Image**
+[[images/BIOS Adm.PNG]]
 
 ### Reset all BIOS and boot order settings to factory defaults
 **Reseting all BIOS and boot order settings to factory defaults**
@@ -824,7 +824,7 @@ PATCH <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS
 ## Power
 ### Reset a server example
 
-**Python Example 5 image**
+[[images/Python Example5.PNG]]
 
 Server power control is a system-node-level entity, not a chassis-level control. For example, you<br>can turn on one node in a multi-node chassis. You control power by performing an HTTP operation<br>on a computer system node object. For more information about computer system node objectssee <A href="displays.html#18">"Computer system" (page 18).
 Some operations in the interface are not truly RESTful GET, PUT, POST, DELETE, or PATCH. They are called custom actions and are performed with an HTTP POST containing a specific request<br>payload. Typically, actions are defined when the action you want to perform is not adequately<br>represented by the properties available in the type. For example, a power button is not readable,so you cannot GET the status of the power button. In this case, pressing the power button is an action.
@@ -864,7 +864,7 @@ The search returns a result similar to the following:
 
 Many error messages can also return parameters. These parameters might be plugged into the<br>strings in the registry to form detailed messages tailored to the instance of the error message
 
-**IMAGE redfish 6**
+[[images/Redfish6.PNG]]
 
 # Creating clients and avoiding incorrect assumptions
 
@@ -921,7 +921,7 @@ The event service is located in the data model at /rest/v1/EventService. This re
 In order to receive events, you must provide an HTTPS server accessible to iLO's network with a<br>URI you designate as the target for iLO-initiated HTTPS POST operations.<br>
 Construct a JSON object conforming to the type ListenerDestination (see example) and<br>POST this to the collection indicated by the EventSubscriptions link at<br>/rest/v1/EventService/EventSubscriptions. If you receive an HTTP 201 Created<br>response, a new subscription has been added. Note that iLO does not test the destination URI<br>during this phase, so if the indicated URI is not valid, this will not be flagged until events are emitted<br>and the connection to the destination fails.<br>
 
-**Example 2 Example POST IMAGE **
+[[images/Exampl2 POST.PNG]]
 
 Much of the above content depends entirely upon your needs and setup:
 * Destination </b>must be an HTTPS URI accessible to iLO's network.<br>
@@ -942,7 +942,7 @@ With iLO firmware v2.20 or later, you can reset the HP REST API. You do this thr
 **Procedure 1 Resolution 1: resetting the HP RESTful API using a 3rd party REST web client:**
 1.Execute a POST operation to the resource at URI &lt;ilo-ip&gt;/rest/v1/managers/1 with<br>the following JSON in the request body.<br>
 
-**CopyStart Image**
+[[images/CopyStart.PNG]]
 
 2.Restart the server.
 For more information on how to use a 3rd party REST web client, see <i>Managing HP Servers Using<br>the HP RESTful API </i>at <A href="http://www.hp.com/go/restfulapi">http://www.hp.com/go/restfulapi</a>.<br>
@@ -950,7 +950,7 @@ For more information on how to use a 3rd party REST web client, see <i>Managing 
 1. Download and install the HP RESTful Interface Tool. For more information on using this tool,refer to <A href="http://www.hp.com/go/resttool">http://www.hp.com/go/resttool.
 2. Copy and paste the following JSON into a text file and save it as hprest_tool_clear_api.json.
 
-**CopyStart1 Image**
+[[images/CopyStart1.PNG]]
 
 3. Start the hprest tool.
 hprest<br>
@@ -965,7 +965,7 @@ hprest&gt; rawpost hprest_tool_clear_api.json
 
 2. Copy and paste the following JSON into an ASCII text file save it as clear_api.json on<br>FAT formatted USB media.<br>
 
-**CopyStart2 Image**
+[[images/CopyStart2.PNG]]
 
 3. Attach the USB media to the server.
 4. Turn on the server and boot to the HP Embedded UEFI Shell.<br>
@@ -983,7 +983,7 @@ Fs0:&gt; restclient ­m POST ­uri "/rest/v1/managers/1" ­i clear_api.json<br>
 # HP RESTful API functionality for Gen9 servers<br>
 The following table lists the additional REST API functionality available for Gen9 servers running<br>iLO 4 2.30 as compared to Gen8 servers running iLO 4 2.30.<br>
 
-**UEFI Table Image**
+[[images/UEFI Table.png]]
 
 # Support and other resources<br>
 ## Information to collect before you contact HP<br>
@@ -1043,72 +1043,3 @@ For the name of the nearest HP authorized reseller, see the following sources:<b
 
 # Documentation feedback<br>
 HP is committed to providing documentation that meets your needs. To help us improve the<br>documentation, send any errors, suggestions, or comments to Documentation Feedback<br>(<A href="mailto:docsfeedback@hp.com">docsfeedback@hp.com)</a>. Include the document title and part number, version number, or the URL<br>when submitting your feedback.<br>
-46<br>
-Documentation feedback<br>
-<hr>
-<A name="outline"></a><h1>Document Outline</h1>
-<ul><li><A href="displays.html#1">Managing HP Servers Using the HP RESTful API</A>
-<li><A href="displays.html#3">Contents</A>
-<li><A href="displays.html#5">1 Introduction</A>
-<li><A href="displays.html#6">2 Redfish 1.0 conformance</A>
-<li><A href="displays.html#7">3 Learning about REST APIs architected using HATEOAS</A>
-<ul><li><A href="displays.html#7">Key benefits of the HP RESTful API</A>
-<li><A href="displays.html#7">Resource operations</A>
-<li><A href="displays.html#8">Return codes</A>
-</ul><li><A href="displays.html#9">4 Get started using the HP RESTful API</A>
-<ul><li><A href="displays.html#9">HP RESTful Interface Tool and Python Examples</A>
-<li><A href="displays.html#9">Perform your first REST API operation</A>
-<ul><li><A href="displays.html#10">Using CURL</A>
-<li><A href="displays.html#10">HTTP response headers</A>
-<li><A href="displays.html#11">Root JSON object</A>
-<ul><li><A href="displays.html#12">Type and resource version</A>
-<li><A href="displays.html#12">HP OneView Information</A>
-<li><A href="displays.html#12">Links</A>
-<li><A href="displays.html#12">Navigating the data model</A>
-</ul></ul><li><A href="displays.html#14">Basic Authentication</A>
-<li><A href="displays.html#15">Session management</A>
-<li><A href="displays.html#16">Navigating the data model</A>
-<ul><li><A href="displays.html#16">Collections</A>
-<li><A href="displays.html#18">Computer system</A>
-<li><A href="displays.html#18">Chassis</A>
-<li><A href="displays.html#19">Manager</A>
-</ul><li><A href="displays.html#19">Schemas</A>
-<ul><li><A href="displays.html#19">Finding message registries and schema</A>
-<ul><li><A href="displays.html#19">Offline .zip file in HP Service Pack for ProLiant</A>
-</ul><li><A href="displays.html#20">Handling Schema Version: Forward and backward compatibility</A>
-</ul></ul><li><A href="displays.html#21">5 Examples using the HP RESTful API for iLO</A>
-<ul><li><A href="displays.html#21">Accessing the HP RESTful API for iLO using Python</A>
-<li><A href="displays.html#21">BIOS</A>
-<ul><li><A href="displays.html#21">About BIOS</A>
-<ul><li><A href="displays.html#22">Changing settings and understanding SettingsResults</A>
-<li><A href="displays.html#22">Reading BIOS Defaults</A>
-<li><A href="displays.html#23">Attribute registry</A>
-</ul><li><A href="displays.html#26">Update the BIOS passwords example</A>
-<li><A href="displays.html#26">Update the BIOS settings example</A>
-<li><A href="displays.html#27">Enable BIOS UEFI Secure Boot example</A>
-<li><A href="displays.html#27">Revert BIOS UEFI settings to default example</A>
-<li><A href="displays.html#28">Configure the iSCSI Software Initiator example</A>
-</ul><li><A href="displays.html#29">Boot settings</A>
-<ul><li><A href="displays.html#30">UEFI boot structured name string</A>
-<li><A href="displays.html#32">Change UEFI boot order example</A>
-<li><A href="displays.html#33">BIOS administrator password considerations</A>
-<li><A href="displays.html#33">Reset all BIOS and boot order settings to factory defaults</A>
-</ul><li><A href="displays.html#33">Power</A>
-<ul><li><A href="displays.html#33">Reset a server example</A>
-</ul></ul><li><A href="displays.html#35">6 Error messages and registries in the HP RESTful API for iLO</A>
-<li><A href="displays.html#36">7 Creating clients and avoiding incorrect assumptions</A>
-<li><A href="displays.html#38">8 RESTful Events and the Event Service</A>
-<ul><li><A href="displays.html#38">Subscribing for Events</A>
-</ul><li><A href="displays.html#40">9 Troubleshooting</A>
-<ul><li><A href="displays.html#40">Resetting the HP RESTful API</A>
-</ul><li><A href="displays.html#42">10 HP RESTful API functionality for Gen9 servers</A>
-<li><A href="displays.html#44">11 Support and other resources</A>
-<ul><li><A href="displays.html#44">Information to collect before you contact HP</A>
-<li><A href="displays.html#44">How to contact HP</A>
-<li><A href="displays.html#44">Software Technical Support and Update Service</A>
-<ul><li><A href="displays.html#44">How to use Software Technical Support and Update Service</A>
-</ul><li><A href="displays.html#44">HP Support Center</A>
-<li><A href="displays.html#45">HP authorized resellers</A>
-<li><A href="displays.html#45">Related information</A>
-</ul><li><A href="displays.html#46">12 Documentation feedback</A>
-</ul><hr></p>
