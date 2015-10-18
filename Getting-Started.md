@@ -4,7 +4,7 @@
 The HP RESTful API for iLO 4 and iLO Chassis Management Module is a programming
 interface enabling state-of-the-art server management. This document contains helpful information
 about how to interact with the HP RESTful API. The HP RESTful API uses the basic HTTP operations
-(GET, PUT, POST, DELETE, and PATCH) to submit or return a JSON formatted resource to or from
+<code>(GET, PUT, POST, DELETE, and PATCH)</code> to submit or return a JSON formatted resource to or from
 a URI on iLO 4 or Moonshot iLO Chassis Management Module.
 
 With modern scripting languages, you can easily write simple REST clients for RESTful APIs. Most
@@ -25,7 +25,7 @@ standard by the DMTF SPMF members. At a high level, the changes include:
 * Revision of Error structures
 * Removal or Rename of certain JSON properties
 * Use of different collection schema
-* Use of a different set of entry-point URIs (/redfish/v1/ vs. /rest/v1)
+* Use of a different set of entry-point URIs <code>(/redfish/v1/ vs. /rest/v1)</code>
 
 iLO 4 2.30 is Redfish 1.0 conformant while remaining backward compatible with the existing HP
 RESTful API. Moving forward, the HP RESTful API will become the iLO 4 enhanced implementation
@@ -35,17 +35,17 @@ confirm to the Redfish standard. iLO will eventually remove any properties that 
 Redfish schema definitions (while preserving the OEM extensions.)
 iLO 4 2.30 achieves Redfish 1.0 conformance and backward compatibility by:
 
-1. Mirroring the resource model at both /redfish/v1/ and /rest/v1.
+1. Mirroring the resource model at both <code>/redfish/v1/ and /rest/v1</code>.
 2. Returning both compatibility and Redfish properties by default.
 3. Returning only Redfish conformant properties (with HP extensions) if the Redfish-required OData
 header is included in the request (OData-Version: 4.0).
 
 # 3 Learning about REST APIs Architected using HATEOAS
 Representational State Transfer (REST) is a web service that uses basic CRUD (Create, Read, Update,
-Delete, and Patch) operations performed on resources using HTTP commands such as POST, GET,
-PUT, PATCH, and DELETE. The HP RESTful API is designed using a REST architecture called
+Delete, and Patch) operations performed on resources using HTTP commands such as <code>POST, GET,
+PUT, PATCH, and DELETE</code>. The HP RESTful API is designed using a REST architecture called
 HATEOS (Hypermedia as the Engine of Application State). This architecture allows the client to
-interact with iLO through a simple fixed URL (rest/v1) and several other top-level URIs documented
+interact with iLO through a simple fixed URL <code>(rest/v1)</code> and several other top-level URIs documented
 in the iLO Data Model. The rest of the data model is discoverable by following clearly identified
 “links” in the data. This has the advantage that the client does not need to know a set of fixed
 URLs. When you create a script to automate tasks using the HP RESTful API, you only need to
@@ -116,11 +116,11 @@ iLO HTTPS port, typically port 443 (although it could be different if you have p
 iLO to use another port). Your client should be prepared to handle the HTTPS certificate challenge.
 The interface is not available over open HTTP (port 80), so you must use HTTPS.
 
-Our GET operation will be against a resource at /rest/v1 (without a trailing slash):
+Our GET operation will be against a resource at <code>/rest/v1</code> (without a trailing slash):
 • Correct: GET https://myilo/rest/v1
 • Incorrect: GET https://myilo/rest/v1/
 
-It is best to perform this initial GET with a tool like the CURL or the Postman REST Client mentioned
+It is best to perform this initial <code>GET</code> with a tool like the CURL or the Postman REST Client mentioned
 above. Later you will want to do this with your own scripting code, but for now it’s useful to see
 the HTTP header information exchanged using a browser.
 
@@ -152,16 +152,13 @@ response in compressed form. Even though it looks messy, JSON is highly structur
 [[images/HTTP Response Headers.PNG]]
 
 The first detail to notice is a couple of the response headers. The ETag header is a digest of the
-JSON content. ETag handing is an advanced topic, so we will ignore it for now, except to say
-that the string value of an ETag is not intended to be parsed by the client. It is an opaque string
-and iLO might change its ETag generation algorithm in a future version.
+JSON content. <code>ET</code>ag handing is an advanced topic, so we will ignore it for now, except to say
+that the string value of an <code>ET</code>ag is not intended to be parsed by the client. It is an opaque string
+and iLO might change its <code>ET</code>ag generation algorithm in a future version.
 
-The second interesting header is the Allow header. Allow is supplied on all GET operations by
-the HP RESTful API and indicates which HTTP operations are allowed on this resource. You will
-10 Get started using the HP RESTful API notice that only GET is allowed against /rest/v1. This means it is a read-only object because you cannot use PATCH, PUT, or DELETE (the modification operations.) On many resources, you
-will discover that the interface supports PATCH. PATCH is specifically intended to update an existing
-object instead of replacing it (like PUT would.) This enables you to PATCH a partial object and
-not worry that you are removing any properties you omitted.
+The second interesting header is the <code>Allow</code> header. Allow is supplied on all <code>GET</code> operations by the HP RESTful API and indicates which HTTP operations are allowed on this resource. You will
+10 Get started using the HP RESTful API notice that only <code>GET</code> is allowed against <code>/rest/v1</code>. This means it is a read-only object because you cannot use <code>PATCH</code>, <code>PUT</code>, or <code>DELETE</code> (the modification operations.) On many resources, you
+will discover that the interface supports <code>PATCH</code>. <code>PATCH</code> is specifically intended to update an existing object instead of replacing it (like <code>PUT</code> would.) This enables you to <code>PATCH</code> a partial object and not worry that you are removing any properties you omitted.
 
 ## Root JSON object
 Here is the full version of the above JSON response (edited for length):
@@ -178,17 +175,17 @@ names. It also allows us to use identical blocks of JSON in many places in the d
 status.
 
 #### Type and Resource Version
-Notice that the JSON response has a property named Type with a value of
-“ServiceRoot.1.0.0”. Type is very important in the HP RESTful API. It is the key to understanding
+Notice that the JSON response has a property named <code>Type</code> with a value of
+<code>"ServiceRoot.1.0.0”. </code> Type is very important in the HP RESTful API. It is the key to understanding
 what all of the other properties in the object mean. Resources that have the same type follow the
 same _schema definition _(meaning that like-named properties mean the same thing.)
 
-Type includes a name (“ServiceRoot”) as well as version information (“1.0.0”). Version
-information is formatted as major.minor.errata. Future iLO firmware releases will certainly
+Type includes a name <code>(“ServiceRoot”)</code>  as well as version information <code>(“1.0.0”)</code>. Version
+information is formatted as <code>major.minor.errata</code>. Future iLO firmware releases will certainly
 expand the data included in its various resources, so as a client, you should be prepared to see
 different versions of a Type. Anything but a major version is backward compatible, so a new
-property added to an object might result in minor Type increments (for example, Chassis.1.0.0
-becomes Chassis.1.1.0). Moving to a major version change (for example, Chassis.2.0.0)
+property added to an object might result in minor Type increments (for example, <code>Chassis.1.0.0</code> 
+becomes <code>Chassis.1.1.0</code>). Moving to a major version change (for example, <code>Chassis.2.0.0</code>)
 is a breaking change without any guarantee of backward compatibility.
 
 The initial releases of the HP RESTful API contained many resources of type version 0.9.5 where
@@ -201,9 +198,7 @@ data model.
 
 #### HP OneView Information
 If the server is managed by HP OneView, information about the HP OneView instance is included
-in this root resource. See the property at JSON pointer path
-/rest/v1#/Oem/Hp/Manager/0/IPManager. The content of this sub-object includes a reference
-back to the HP OneView server.
+in this root resource. See the property at JSON pointer path <code>/rest/v1#/Oem/Hp/Manager/0/IPManager</code> . The content of this sub-object includes a reference back to the HP OneView server.
 
 **NOTE: **If the server is managed by HP OneView, many of the settings are specifically configured
 for HP OneView use. Use care in modifying any properties in the HP RESTful API directly when
@@ -217,15 +212,15 @@ over time without the specification changes. This is called a hypermedia API whe
 is built into the data (like web pages). The links property contains the pointers to other related
 resources. Inside the links objects are various defined relationship types, like Systems, Managers,
 Chassis, or Sessions. Each of these contain a property called href that is the URI of the related
-resource. A relationship type (for example, Systems) distinguishes the various links by what they
-navigate to. For instance, Systems navigates to a collection of ComputerSystem resources.
+resource. A relationship type (for example, <code>Systems</code>) distinguishes the various links by what they
+navigate to. For instance, Systems navigates to a collection of <code>ComputerSystem</code> resources.
 
 #### Navigating the Data Model
 The HP RESTful API does not define all of the URIs to various items, like temperatures or power
 supplies on a server. You cannot assume the BIOS version information is always at a particular
 URI. This is more complex for the client, but is necessary to make sure the data model can change
 to accommodate various future server architectures without requiring specification changes. As an
-example, if the BIOS version is at /rest/v1/Systems/1, and a client assumed it is always
+example, if the BIOS version is at <code>/rest/v1/Systems/1</code>, and a client assumed it is always
 there, the client would then break when the interface is implemented on a Moonshot with 180
 compute nodes, each with its own BIOS version. Defining pointers to specific features in the
 specification makes the HP RESTful API too rigid. For this reason, only a select few URIs are published
@@ -242,20 +237,20 @@ _**Redfish:** Redfish uses the @odata.id property to indicate a link to another 
 #### Fixed Entry Point URIs in the Data Model
 The following URIs are fixed in the data model and client software may start with any of these as
 it accesses the HP RESTful API.
-* /rest/v1
+* <code>/rest/v1</code>
   The root resource.
-* /rest/v1/Systems
+* <code>/rest/v1/Systems</code>
   The collection of compute nodes.
-* /rest/v1/Chassis
+* <code>/rest/v1/Chassis</code>
   The collection of chassis.
-* /rest/v1/Managers
+* <code>/rest/v1/Managers</code>
   The collection of management processors (iLO).
-* /rest/v1/Sessions
-  The Session management API.
-* /rest/v1/Registries
+* <code>/rest/v1/Sessions</code>    
+The Session management API.
+* <code>/rest/v1/Registries</code>
   The collection of Registries.
-*/rest/v1/Schemas
-  The collection of Schema.
+*<code>/rest/v1/Schemas</code>
+ The collection of Schema.
 Let’s look at some of the links:
 
 ### Systems
@@ -264,29 +259,29 @@ DMTF) with, for example, CPUs, memory, expansion slots, power management, and BI
 A DL or BL server has a single compute node in the Systems collection while Moonshot might have
 up to 180 items in the collection.
 You should think of the System link as your portal into the logical view of the server or servers. The
-collection of Systems is documented to be /rest/v1/Systems.
+collection of Systems is documented to be <code>/rest/v1/Systems</code>.
 
 #### Chassis
-This is the physical view. A Chassis should be thought of as a physical container. The Chassis
-relationship type is a link to the collection of Chassis. On a ProLiant DL/ML/BL server, this will
-be a collection of one chassis. A Moonshot Chassis collection might include the cartridges, as
+This is the physical view. A <code>Chassis</code> should be thought of as a physical container. The Chassis
+relationship type is a link to the collection of <code>Chassis</code>. On a ProLiant DL/ML/BL server, this will
+be a collection of one chassis. A Moonshot <code>Chassis</code> collection might include the cartridges, as
 well as the enclosure (as cartridges are a type of chassis.)
 Perform your first REST API operation 13
-Chassis are containers that often have power supplies, temperature sensors, and have a physical
-location. Chassis contain logical computer nodes (systems) but can also contain another chassis
+<code>Chassis</code> are containers that often have power supplies, temperature sensors, and have a physical
+location. <code>Chassis</code> contain logical computer nodes (systems) but can also contain another chassis
 (consider: a Moonshot chassis contains cartridges that are another kind of chassis, each containing
 nodes). Also, there is no 1:1 relationship between chassis and systems to accommodate multi-node
 systems and systems that spread across more than one chassis.
-The collection of Chassis is documented to be /rest/v1/Chassis.
+The collection of Chassis is documented to be <code>/rest/v1/Chassis</code>.
 
 #### Managers
 This is a link into the iLO 4 or Moonshot iLO Chassis Management Module itself for iLO management
 tasks traditionally done with RIBCL. For example, network settings, license administration, and iLO
 firmware management.
-The collection of Chassis is documented to be /rest/v1/Managers.
+The collection of Chassis is documented to be <code>/rest/v1/Managers</code>.
 
 ## Basic Authentication
-The following shows the error displayed on GET /rest/v1/Systems when no authentication
+The following shows the error displayed on <code>GET /rest/v1/Systems</code> when no authentication
 is attempted:
 
 ### A Look at ExtendedError/ExtendedInfo Responses
@@ -308,13 +303,13 @@ To add Basic Authentication in Postman:
 
 
 To add Basic Authentication to a CURL command line, add the following parameter:
--u username:password
+<code>-u username:password</code> 
 For example:
 
 [[images/Basic AuthenticationExample.PNG]]
 
 ## Session Management
-If you perform a GET on any other resource other than the root /rest/v1 resource, you receive
+If you perform a GET on any other resource other than the root <code>/rest/v1</code> resource, you receive
 an HTTP 401 (Forbidden) error indicating that you don’t have the authentication needed to access
 the resource.
 The HP RESTful API allows you to use HTTP Basic Authentication if you wish for one-time operations.
@@ -323,15 +318,15 @@ base64 encoding for basic authentication credentials into your requests.
 
 ### Logging In and Out
 For more complex multi-resource operations, you should log in and establish a session. To log in,
-iLO has a session manager object at the documented URI /rest/v1/Sessions. To create a
+iLO has a session manager object at the documented URI <code>/rest/v1/Sessions</code>. To create a
 session we need to POST a JSON object to the Session manager:
-Session management 15
-POST /rest/v1/Sessions with the required HTTP headers and a body containing
+
+<code>POST /rest/v1/Sessions</code> with the required HTTP headers and a body containing
 {
 "UserName": "username",
 "Password": "password"
 }
-**IMPORTANT:** You must include the HTTP header Content-Type: application/json for
+**IMPORTANT:** You must include the HTTP header <code>Content-Type</code>: application/json for
 all RESTful API operations that include a request body in JSON format.
 
 If the session is created successfully, you receive an HTTP 201 (Created) response from iLO. There
@@ -348,12 +343,12 @@ on each object (with recursion for sub-objects and arrays) looking for hrefs wit
 Note that even though you start at a well-known URI, the data model is not, strictly speaking, a
 tree because there can be cross references throughout the data model (for example, from chassis
 to system and vice versa), so you will need to build a dictionary of visited URIs as you crawl the
-model to avoid infinite traversal. As you GET a URI, add it to this dictionary, and then if you see
-that URI again, do not perform another GET. As additional advice, you should keep the visited
-dictionary URI keys as lowercase, for example, tolower(). URIs in the data model should use
+model to avoid infinite traversal. As you <code>GET</code> a URI, add it to this dictionary, and then if you see
+that URI again, do not perform another <code>GET</code>. As additional advice, you should keep the visited
+dictionary URI keys as lowercase, for example, <code>tolower()</code>. URIs in the data model should use
 consistent lowercase and uppercase conventions, but bugs happen, and if there is inconsistency
 in casing, keeping the dictionary keyed as lowercase URI strings protects the traversal algorithm.
-As you crawl the data model, you will notice a large number of objects are of type Collection.
+As you crawl the data model, you will notice a large number of objects are of type <code>Collection</code>.
 
 ## Collections
 
@@ -366,42 +361,40 @@ As you crawl the data model, you will notice a large number of objects are of ty
 Collections are a frequently used type of object in the HP RESTful API. Collections always have a
 generic type of Collection (which means they all conform to the same schema and share the same
 property names). Collections are very versatile and are distinguished by a property called
-MemberType that indicates the type of the members it collects. The MemberType only specifies
+<code>MemberType</code> that indicates the type of the members it collects. The <code>MemberType</code> only specifies
 down to the type name and major version, allowing mixing of minor versions of the same type in
 the same collection.
 
 Collections are very flexible in implementation and can present members in several different ways.
 The two basic data structures in a collection: the links to the members of the collection
-(/links/Member array) and the Items array. Depending on how the collection is implemented,
-you might see either the Members or Items array omitted from a collection:
+<code>(/links/Member array)</code> and the <code>Items</code> array. Depending on how the collection is implemented, you might see either the <code>Members</code> or <code>Items</code> array omitted from a collection:
 
 
 [[images/Collections Flexible.PNG]]
 
 A description of each form follows:
-* **Form 1**: is a fully modifiable collection that requires you to iterate by using the GET command
+* **Form 1**: is a fully modifiable collection that requires you to iterate by using the <code>GET</code> command
 for each href in the Member array. This is the most flexible and generic form, but is less efficient
 because it requires more HTTP operations to fully iterate. Collections of this form might allow
-POST to create items, and the child resources might allow DELETE to remove items. The
-children might allow PATCH to modify items. This form of a collection is used with Sessions
+POST to create items, and the child resources might allow <code>DELETE</code> to remove items. The
+children might allow <code>PATCH</code> to modify items. This form of a collection is used with Sessions
 and Accounts for which creation and deletion of members are supported and iteration of the
 collection is less important.
-* **Form 2**: is a variant of Form 1 and includes an Items array that contains either a subset or
+* **Form 2**: is a variant of Form 1 and includes an <code>Items</code> array that contains either a subset or
 the full item representation in the collection object itself, as well as a link to the child resource.
 If the subset of the member is well chosen by the implementer, you might peek at collection
-members by looking at the top-level information in the Items array, and decide to do a
-Navigating the data model 17
-separate GET for items of interest (drill down). This increases scalability by enabling the client
+members by looking at the top-level information in the <code>Items</code> array, and decide to do a
+separate <code>GET</code> for items of interest (drill down). This increases scalability by enabling the client
 to better determine which children to GET. The Items array representation does not need to
-be fully compliant with the MemberType schema because it might omit items to save space.
-The Items array does not replace the child resource, but provides a peek at the key
+be fully compliant with the <code>MemberType</code> schema because it might omit items to save space.
+The <code>Items</code> array does not replace the child resource, but provides a peek at the key
 differentiating data.
 * **Form 3**: is for read-only collections (for example, PCI Devices or Slots) where item creation,
 deletion, or modification is not needed. There are no child resources and there might not be
-a links section. The Items array carries entire schema-compliant members. The advantages
+a links section. The <code>Items</code> array carries entire schema-compliant members. The advantages
 are size efficiency, no links section, and no need to iterate using separate GET operations.
 This is ideal for things that are best represented as read-only arrays.
-To iterate collection in the HP RESTful API see collection() in the Python example code—this
+To iterate collection in the HP RESTful API see <code>collection()</code> in the Python example code—this
 is a Python generator function that returns each collection member using the yield keyword.
 
 ## Computer System
@@ -418,22 +411,21 @@ Chassis represent physical or virtual containers for compute resources. For inst
 rack server has a single chassis representing the metal container of the server. Chassis resources
 describe the physical aspects of the server. For an example of how to iterate all the Chassis resources
 in the data mode:
-**NOTE: **Python: See ex29_get_PowerMetrics_Average() in the Python example code.
+**NOTE: **Python: <code>See ex29_get_PowerMetrics_Average()</code> in the Python example code.
 
-After you GET a chassis object, you can see the attributes, including ChassisType, shared
-properties from the system (for example, AssetTag), and dimension information.
-The ChassisType is overloaded to a variety of things, so Chassis can be within another
+After you <code>GET</code> a chassis object, you can see the attributes, including <code>ChassisType</code>, shared properties from the system (for example, <code>AssetTag</code>), and dimension information.
+The <code>ChassisType</code> is overloaded to a variety of things, so <code>Chassis</code> can be within another
 Chassis. For example, a blade chassis is within a blade enclosure chassis, which is within a
-rack—also considered a chassis. The contains and contained by relationships are in the
+rack—also considered a chassis. The <code>contains</code> and <code><contained/code> by relationships are in the
 links section of the chassis object.
 
 #### Manager
 The Manager resource represents iLO 4 itself. For an example of how to iterate all the Manager
 resources in the data mode:
-Python: See ex7_find_iLO_MAC_address() in the Python example code.
+Python: See <code>ex7_find_iLO_MAC_address()</code> in the Python example code.
 
-**NOTE: **The top level loop using the collection iteration function with /rest/v1/Managers.
-After you GET the iLO object, including Manager, you can see the attributes, including Model
+**NOTE: **The top level loop using the collection iteration function with <code>/rest/v1/Managers</code>.
+After you <code>GET</code> the iLO object, including Manager, you can see the attributes, including Model
 and Firmware information and links to various iLO services. Services include the license service,
 network service, and iLO NIC information and configuration resources.
 
@@ -449,11 +441,10 @@ the available properties. A client must be aware that not every property in the 
 in every instance. Omissions might be the result of one or more of the following:
 * The property might not apply to a specific HP server model.
 
-**NOTE: **Each property is identified as readonly = true or readonly = false. This indicates
-that a PATCH operation can be performed on the property, but only if the resource has an Allow
-header that allows PATCH. Two resources might share the same Type but have different Allow
-headers, that allow or disallow a PATCH operation, even for properties that are readonly =
-false.
+**NOTE: **Each property is identified as <code>readonly = true or readonly = false</code>. This indicates
+that a PATCH operation can be performed on the property, but only if the resource has an <code>Allow
+</code> header that allows <code>PATCH</code>. Two resources might share the same Type but have different Allow
+headers, that allow or disallow a <code>PATCH</code> operation, even for properties that are <code>readonly = false</code> .
 
 #### Finding Message Registries and Schema
 There are two methods, online and offline, for finding the schema defines the data in the HP RESTful
@@ -461,49 +452,46 @@ API. Online, means the schema information is available by performing a GET opera
 Offline means the schema files are available on the HP ProLiant Support Pack DVD.
 
 #### Offline .zip File in HP Service Pack for ProLiant
-The HP Service Pack for ProLiant (SPP) contains a folder called hp_restful_api which contains
+The HP Service Pack for ProLiant (SPP) contains a folder called <code>hp_restful_api</code> which contains
 several ZIP files consisting of the schema and registries of the HP RESTful API.
 Within this .zip file is a structure identical to the structure found in the RESTful interface on iLO
-except that you begin the search by reading either /Schemas/index.json or
-/Registries/index.json. The format of these two index.json files matches the
-SchemaFile.0.9.5 format of the iLO resources referenced by /rest/v1.Schemas/href.
+except that you begin the search by reading either <code>/Schemas/index.json</code> or
+<code>/Registries/index.json</code>. The format of these two <code>index.json</code> files matches the
+SchemaFile.0.9.5 format of the iLO resources referenced by <code>/rest/v1.Schemas/href</code>.
 In addition, the SPP contains a .zip file of the published schemas and registries for the UEFI BIOS
-of each supported ProLiant server. Those .zip files are named as
-hp-rest-classes-bios-P89-1.00_07_11_2014.zip, where the P89 is the ROM family
-name (for each ProLiant system), and the 1.00-07_011_2014 is the ROM version and date.
+of each supported ProLiant server. Those .zip files are named as <code>hp-rest-classes-bios-P89-1.00_07_11_2014.zip</code>, where the P89 is the ROM family name (for each ProLiant system), and the <code>1.00-07_011_2014</code> is the ROM version and date.
 To download the offline schema and registry .zip files, see: www.hp.com.
 
 #### Handling Schema Version: Forward and Backward Compatibility
-Resources in the HP RESTful API are typed by name and version (e.g. “ServiceRoot.1.0.0”).
+Resources in the HP RESTful API are typed by name and version (e.g.<code>“ServiceRoot.1.0.0"</code>).
 This provides enough information to identify not only the correct schema but also the precise version.
 There are cases where the precise schema version may not be available either online or offline
 (for example a BIOS update may use a newer schema than iLO presents in its schema repository.)
 For this reason it is necessary for client code to perform some form of best match when searching
-schemas. For instance, a resource may be of type “HpBaseConfigs.1.1.0” and the only
-schema available is “HpBaseConfigs.1.0.3” or vice versa.
+schemas. For instance, a resource may be of type <code><“HpBaseConfigs.1.1.0”/code> and the only
+schema available is <code>“HpBaseConfigs.1.0.3”</code> or vice versa.
 
 In order to facilitate best match, the following guidance is offered:
 1. A schema file (offline in a folder) is typically named for the schema with a .json extension,
 but this is not the official name of the schema. The official name base name of the schema is
-included in the title property of the schema object. Additionally, because of some type
-renames in Redfish, sometimes an old name of the schema is available in an oldtitle
-property. 
+included in the <code>title</code> property of the schema object. Additionally, because of some type
+renames in Redfish, sometimes an old name of the schema is available in an <code>oldtitle</code> property. 
 
 [[images/For exampl under num 1.PNG]]
 
 2. The major version of a schema, along with the name, defines a compatible family of schema.
-For example, EthernetInterface.2.x.y is not necessarily compatible with
-EthernetInterface.1.x.y. The exception is version 1 should be considered forward
+For example, <code>EthernetInterface.2.x.y</code> is not necessarily compatible with
+<code>EthernetInterface.1.x.y</code>. The exception is version 1 should be considered forward
 compatible with version 0 schema because the version 0 to 1 transition is a maturing of the
 initial versions of the schema.
 
 3. Higher minor and errata version numbers indicate forward compatible differences. For example,
-EthernetInterface1.1.1 is a superset of EthernetInterface.1.0.0, so if a client
+<code>EthernetInterface1.1.1</code>  is a superset of <code>EthernetInterface.1.0.0</code>, so if a client
 is only using 1.0.0 property definitions, the client may use the 1.1.1 schema as easily as the
 1.0.0 schema. However, if the client needs to use properties new to 1.1.1, the new data is
 not present in a resource of type 1.0.0.
 
-One possible best-match schema algorithm might attempt to calculate the mathematical difference
+One possible _best-match _schema algorithm might attempt to calculate the mathematical difference
 between the version of a resource and all candidate schema, and choose the schema with the
 smallest difference.
 
@@ -538,10 +526,10 @@ servers or later.
 To GET the current BIOS configuration:
 The HP RESTful API for iLO enables a UEFI BIOS configuration. BIOS is a system-level entity on
 current architectures. The link to the BIOS configuration is from the computer system node object.
-SystemCollection = GET /rest/v1/Systems
-For each item in SystemCollection.links.Member # this is a collection
-  System = GET item.href
-  BIOS = GET System.Oem.Hp.links.BIOS.href
+<code>SystemCollection = GET /rest/v1/Systems</code>
+<code>For each item in SystemCollection.links.Member # this is a collection</code>
+  <code>System = GET item.href</code>  
+  <code>BIOS = GET System.Oem.Hp.links.BIOS.href</code>
 
 [[images/About BIOS.PNG]]
 
@@ -550,12 +538,9 @@ value. You can only perform GET operations on this resource.
 
 #### Changing Settings and Understanding SettingsResults
 The current configuration object for BIOS is read only. This object contains a link to a Settings
-resource that you can perform a PATCH operation on, which is the pending settings. If you GET
-the Settings resource, you will see that it allows PATCH commands. You can change properties
-and then PATCH them back to the Settings URI. Changes to settings do not take effect until the
-server is reset. Before the server is reset, the current and pending settings are independently
+resource that you can perform a <code>PATCH</code> operation on, which is the pending settings. If you <code><GET/code> the <code><Settings/code> resource, you will see that it allows <code>PATCH</code> commands. You can change properties and then <code>PATCH</code> them back to the Settings URI. Changes to settings do not take effect until the server is reset. Before the server is reset, the current and pending settings are independently
 available. After the server is reset, the pending settings are applied and you can view any errors
-in the SettingsResults property on the main object.
+in the <code>SettingsResults</code>  property on the main object.
 Using two separate resources offers the following benefits:
 * Enables offline components (for example, BIOS) to process changes to settings in a deferred
 manner.
@@ -568,18 +553,18 @@ The BIOS current configuration object contains a link to a separate read-only ob
 BaseConfigs, which list the BIOS default settings. 
 
 You can GET the BIOS BaseConfigs resource:
-_SystemCollection = GET /rest/v1/Systems_
-_For each item in SystemCollection.links.Member # this is a collection_
-_System = GET item.href_
-_BIOS = GET System.Oem.Hp.links.BIOS.href_
-_BaseConfig = GET BIOS.links.BaseConfigs.href_
+<code>SystemCollection = GET /rest/v1/Systems</code>
+<code>For each item in SystemCollection.links.Member # this is a collection</code>
+  <code>System = GET item.href</code>  
+  <code>BaseConfig = GET BIOS.links.BaseConfigs.href</code>
+  <code>BIOS = GET System.Oem.Hp.links.BIOS.href</code>
 
 [[images/Reading BIOS Defaults.PNG]]
 
 Notice that BaseConfigs contains an array of default sets (or base configuration sets). Each
 base config set contains a list of BIOS properties and their default values. The default base config
 set contains the BIOS manufacturing defaults. It is possible for BaseConfigs to contain other sets,
-like default.user for user custom defaults.
+like <code>default.user</code> for user custom defaults.
 
 #### Attribute Registry
 The BIOS resources are formatted differently than most other resources. BIOS resources do conform
@@ -587,7 +572,7 @@ to a schema type as all objects do. However, BIOS settings vary widely across se
 BIOS revisions, so it is extremely difficult to publish a standard schema defining all the possible
 BIOS setting properties. Furthermore, it is not possible to communicate some of the advanced
 settings such as inter-setting dependencies, and menu structure in json-schema. Therefore, BIOS
-uses an Attribute Registry.
+uses an _Attribute Registry_.
 
 When you GET the BIOS configuration object, observe that it still has the basic structure including
 a Type. However, it also has a property called AttributeRegistry. This property points to a
