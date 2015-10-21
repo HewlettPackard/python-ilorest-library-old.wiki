@@ -6,8 +6,6 @@ With modern scripting languages, you can easily write simple REST clients for RE
 
 About Python-Proliant-SDK  | Project & Community| Technical Documentation
 ------------- | -------------| -------------
-Introducing Python-Proliant-SDK| About the Python-Proliant-SDK Project | Detailed Technical Documentation on Python-Proliant-SDK
-
-(Should we add a [Link Text](URL_to_wiki) Questions or [Link Text](URL_to_wiki) Need Help section)
-
-
+<a href="http://hp.com/go/restfulapi">HP ProLiant REST API</a>| images/Community.PNG | <a href="http://hp.com/go/restfulapi">Detailed Technical Documentation on Python-Proliant-SDK
+<a href="http://hp.com/go/restfulapi">HP ProLiant REST API</a>| <a href="http://hp.com/go/restfulapi">About the Python-Proliant-SDK Project</a> | <a href="http://hp.com/go/restfulapi">Detailed Technical Documentation on Python-Proliant-SDK
+</a>
