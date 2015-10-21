@@ -580,18 +580,18 @@ registry file. This file contains a set of data for each BIOS setting (for examp
 including menu structure information, any dependencies with other settings, and other information.
 
 To find the BIOS Attribute registry resource:
-_SystemCollection = GET /rest/v1/Systems_
-_For each item in SystemCollection.links.Member # this is a collection_
-_System = GET item.href_
-_BIOS = GET System.Oem.Hp.links.BIOS.href_
-_AttributeRegistryName = the value of the "AttributeRegistry" property in BIOS object_
-_RegistryCollection = GET /rest/v1/Registries_
-_For each item in RegistryCollection.links.Member # this is a collection_
-_Registry = GET item.href_
-_If Registry.Schema beginswith AttributeRegistryName_
-_For each language in Registry.Location_
-_If language.Language == "en" # or choose another_
-_AttributeRegistry = GET language.Uri.extref_
+<code>SystemCollection = GET /rest/v1/Systems</code>
+<code>For each item in SystemCollection.links.Member # this is a collection</code>
+  <code>System = GET item.href</code>  
+  <code>BIOS = GET System.Oem.Hp.links.BIOS.href</code>
+<code>AttributeRegistryName = the value of the "AttributeRegistry" property in BIOS object</code>
+<code>RegistryCollection = GET /rest/v1/Registries</code>  
+<code>For each item in RegistryCollection.links.Member # this is a collection</code>
+<code>Registry = GET item.href</code>
+<code>If Registry.Schema beginswith AttributeRegistryName</code>
+<code>For each language in Registry.Location</code>
+<code>If language.Language == "en" # or choose another</code>
+<code>AttributeRegistry = GET language.Uri.extref</code>
 
 Due to their size, BIOS Attribute Registries are compressed JSON resources (gzip), so the returned
 HTTP headers indicate a content-encoding of gzip. The REST client will need to decompress the
@@ -615,31 +615,31 @@ attributes.
 The BIOS Attribute Registries contains three top-level arrays:
 * **Menus**: Array containing the BIOS attributes menus and their hierarchy. This can be used (for
 instance) to build a user interface that resembles the local BIOS Setup, or to group properties
-that are related such as ProcessorOptions and UsbOptions.
+that are related such as <code>ProcessorOptions and UsbOptions</code>.
 * **Dependencies**: Array containing a list of dependencies of BIOS attributes on this server. This
 includes inter-setting dependencies that might cause one BIOS setting to change its value or
-its ReadOnly property based on the value of another BIOS setting.
+its <code>ReadOnly</code> property based on the value of another BIOS setting.
 * **BaseConfigs**: Array containing a list of default manufacturing settings of BIOS attributes. This
 is equivalent to reading the BaseConfigs resource and parsing the object named default.
 Update the BIOS passwords example
 To change the Administrator and Power On passwords, you must change two properties for each
 password:
-* **Administrator password**: Set AdminPassword to the new password and OldAdminPassword
+* **Administrator password**: Set <code>AdminPassword</code> to the new password and <code>OldAdminPassword</code>
 to the old password.
-* **Power On password**: Set PowerOnPassword to the new password and
-OldPowerOnPassword with the old password.
+* **Power On password**: Set <code>PowerOnPassword</code> to the new password and
+<code>OldPowerOnPassword</code> with the old password.
 If you the old password is not set, you must use a blank string ("") for the old password property.
 
 ### Updating the Administrator BIOS Password Example
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem.
-Result = {ilo-ip-address}/rest/v1/Systems/1/BIOS
-2. Find a link in the Oem/Hp/links called Bios and note the BiosURI.
-3. GET BiosObj from BiosURI and note that it only allows GET (this is the current settings).
-4. Find a link in BiosObj called Settings and note this URI.
-5. Create a new JSON object with the AdminPassword and OldAdminPassword property changed
-to{"AdminPassword":"@Pa$$w0rd", "OldAdminPassword":""}.
+1. Iterate through <code>/rest/v1/Systems</code>  and choose a member ComputerSystem.
+<code>Result = {ilo-ip-address}/rest/v1/Systems/1/BIOS</code>
+2. Find a link in the <code>Oem/Hp/links</code> called Bios and note the <code>BiosURI</code>.
+3. <code>GET BiosObj</code> from <code>BiosURI</code> and note that it only allows <code>GET</code> (this is the current settings).
+4. Find a link in <code>BiosObj</code> called <code>Settings</code> and note this URI.
+5. Create a new JSON object with the <code>AdminPassword</code> and <code>OldAdminPassword</code> property changed
+to <code>{"AdminPassword":"@Pa$$w0rd", "OldAdminPassword":""}</code>.
 6. Update the BIOS settings. You only need to send the updated AdminName property in the request body.
-PATCH {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
+<code>PATCH {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings</code>
 When the server is reset, the BIOS settings are validated and adopted.
 
 ### Update the BIOS settings example
@@ -648,18 +648,19 @@ When the server is reset, the BIOS settings are validated and adopted.
 
 **Updating the BIOS Settings Example**
 
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem.
-Result = {ilo-ip-address}/rest/v1/Systems/1/BIOS
-2. Find a link in the Oem/Hp/links called Bios and note the BiosURI.
-3. GET BiosObj from BiosURI and note that it only allows GET (this is the current settings).
-4. Find a link in BiosObj called Settings and note this URI.
+1. Iterate through <code>/rest/v1/Systems</code> and choose a member ComputerSystem.
+<code>Result = {ilo-ip-address}/rest/v1/Systems/1/BIOS
+</code>
+2. Find a link in the <code>Oem/Hp/links </code>called <code>Bios</code> and note the <code>BiosURI</code>.
+3. <code>GET BiosObj</code> from BiosURI and note that it only allows <code>GET</code> (this is the current settings).
+4. Find a link in <code>BiosObj</code> called Settings and note this URI.
 5. Obtain the BIOS settings using the URI from step 4.
-GET {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
-6. Create a new JSON object with the AdminName property changed to{"AdminName":"Joe Smith"}.
+<code>GET {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings</code>
+6. Create a new JSON object with the <code>AdminName</code> property changed to <code>{"AdminName":"Joe Smith"}</code>. 
 7. Update the BIOS settings. You only need to send the updated AdminName property in the request body.
-PATCH {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
+<code>PATCH {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings</code>
 8. Obtain the BIOS settings to verify you made the change to the AdminName property.
-GET {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
+<code>GET {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings</code>
 When the server is reset, the BIOS settings are validated and adopted.
 
 [[images/Python Examples4.PNG]]
@@ -668,50 +669,45 @@ When the server is reset, the BIOS settings are validated and adopted.
 #### Prerequisites
 * Minimum required session ID privileges: Configure
 **Enabling BIOS UEFI Secure Boot example**
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type
-HpSecureBoot that allows PATCH operations (there might be more than one but for this exercise, just choose the
-first one).
-{ilo-ip-address}/rest/v1/Systems/1/SecureBoot
+1. Iterate through <code>/rest/v1/Systems </code> and choose a member <code>ComputerSystem</code>. Find a child resource of type <code>HpSecureBoot</code> that allows <code>PATCH</code> operations (there might be more than one but for this exercise, just choose the first one).
+<code>{ilo-ip-address}/rest/v1/Systems/1/SecureBoot</code> 
 2. Obtain the secure boot settings.
-GET {ilo-ip-address}/rest/v1/Systems/1/SecureBoot
-3. Create a new JSON object with the SecureBootEnable property changed to {"SecureBootEnable":true}.
-4. Update the secure boot settings. You only need to send the updated SecureBootEnable property in the request
-body.
-PATCH {ilo-ip-address}/rest/v1/Systems/1/SecureBoot
+<code>GET {ilo-ip-address}/rest/v1/Systems/1/SecureBoot</code>
+3. Create a new JSON object with the SecureBootEnable property changed to <code>{"SecureBootEnable":true}</code>. 
+4. Update the secure boot settings. You only need to send the updated <code>SecureBootEnable</code> property in the request body.
+<code>PATCH {ilo-ip-address}/rest/v1/Systems/1/SecureBoot</code>
 When the sever is reset, the boot settings are validated and adopted.
 
 ## Revert BIOS UEFI Settings to Default Example
 The BIOS Settings resource supports a special feature that allows you to revert BIOS settings to
 default for the selected resource. This is accomplished by performing the PATCH or PUT operation
-on a special property in the BIOS settings object: {"BaseConfig": "default"}. This can be
+on a special property in the BIOS settings object: <code>{"BaseConfig": "default"}</code>. This can be
 combined with other property sets to first set default values and then set specific settings all in one
 operation.
 
-**NOTE: The BaseConfig property might not already exist in the BIOS or BIOS Settings resources.**
+**NOTE: The <code>BaseConfig</code> property might not already exist in the BIOS or BIOS Settings resources.**
 To determine if the BIOS resource supports reverting the settings to default, GET the BIOS
-BaseConfigs resource, and view the Capabilities property.
+BaseConfigs resource, and view the <code>Capabilities</code> property.
 
 ### Prerequisites
 • Minimum required session ID privileges: Configure
 **Revert BIOS UEFI settings to default example**
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type
-HpBios that allows PUT operations (there might be more than one but for this exercise, just choose the first one).
-{ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
+1. Iterate through <code>/rest/v1/Systems </code> and choose a member <code>ComputerSystem</code>. Find a child resource of type <code>HpBios</code> that allows PUT operations (there might be more than one but for this exercise, just choose the first one).
+<code>{ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings</code> 
 2. Obtain the BIOS UEFI settings.
 GET {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
-3. Change or add the BaseConfig property to {"BaseConfig":"default"} in the response body.
+3. Change or add the <code>BaseConfig</code> property to <code>{"BaseConfig":"default"}</code>  in the response body.
 4. Update the BIOS UEFI settings.
-PUT {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings
+<code>PUT {ilo-ip-address}/rest/v1/Systems/1/BIOS/Settings</code>
 When the sever is reset, the BIOS UEFI settings are reverted to default.
 **NOTE**:
-* You might also view the default values for BIOS settings by finding the resource type HpBaseConfigs.
-{ilo-ip-address}/rest/v1/Systems/1/BIOS/BaseConfigs
-* BaseConfig can be combined with other property values to first reset everything to default and then apply some
-specific settings in one operation.
+* You might also view the default values for BIOS settings by finding the resource type <code>HpBaseConfigs</code>.
+<code>{ilo-ip-address}/rest/v1/Systems/1/BIOS/BaseConfigs</code> 
+* <code>BaseConfig</code> can be combined with other property values to first reset everything to default and then apply some specific settings in one operation.
 
 ## Configure the iSCSI Software Initiator Example
 
-The iSCSI Software Initiator allows you to configure an iSCSI target device to be used as a boot<br>source. The BIOS current configuration object contains a link to a separate resource of type<br>HpiSCSISoftwareInitiator. The BIOS current configuration resource and the iSCSI Software<br>Initiator current configuration resources are read-only. To change iSCSI settings, you need to follow<br>another link to the Settings resource, which allows PUT and PATCH operations.
+The iSCSI Software Initiator allows you to configure an iSCSI target device to be used as a boot<br>source. The BIOS current configuration object contains a link to a separate resource of type <code>HpiSCSISoftwareInitiator</code>. The BIOS current configuration resource and the iSCSI Software Initiator current configuration resources are read-only. To change iSCSI settings, you need to follow<br>another link to the <code>Settings</code> resource, which allows <code>PUT</code> and <code>PATCH</code> operations.
 
 The iSCSI target configurations are represented in an iSCSIBootSources property, that is an<br>array of objects, each containing the settings for a single target. The size of the array represents<br>the total number of iSCSI boot sources that can be configured at the same time. Many mutable<br>properties exist, including iSCSIBootAttemptInstance, which can be set to a unique integer<br>in the range [1, <i>N</i>], where <i>N </i>is the boot sources array size. By default, this <i>instance number </i>is 0<br>for all objects, indicating that the object should be ignored when configuring iSCSI.<br>
 
