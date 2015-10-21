@@ -4,5 +4,5 @@
 * [User manual][usermanual]
 
 [home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[getting started]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started
 [usermanual]: https://github.com/myproject/wiki/User-manual
