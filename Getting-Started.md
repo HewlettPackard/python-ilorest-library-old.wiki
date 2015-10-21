@@ -580,6 +580,7 @@ registry file. This file contains a set of data for each BIOS setting (for examp
 including menu structure information, any dependencies with other settings, and other information.
 
 To find the BIOS Attribute registry resource:
+
 <code>SystemCollection = GET /rest/v1/Systems</code>
 <code>For each item in SystemCollection.links.Member # this is a collection</code>
   <code>System = GET item.href</code>  
@@ -709,46 +710,47 @@ When the sever is reset, the BIOS UEFI settings are reverted to default.
 
 The iSCSI Software Initiator allows you to configure an iSCSI target device to be used as a boot<br>source. The BIOS current configuration object contains a link to a separate resource of type <code>HpiSCSISoftwareInitiator</code>. The BIOS current configuration resource and the iSCSI Software Initiator current configuration resources are read-only. To change iSCSI settings, you need to follow<br>another link to the <code>Settings</code> resource, which allows <code>PUT</code> and <code>PATCH</code> operations.
 
-The iSCSI target configurations are represented in an iSCSIBootSources property, that is an<br>array of objects, each containing the settings for a single target. The size of the array represents<br>the total number of iSCSI boot sources that can be configured at the same time. Many mutable<br>properties exist, including iSCSIBootAttemptInstance, which can be set to a unique integer<br>in the range [1, <i>N</i>], where <i>N </i>is the boot sources array size. By default, this <i>instance number </i>is 0<br>for all objects, indicating that the object should be ignored when configuring iSCSI.<br>
+The iSCSI target configurations are represented in an <code>iSCSIBootSources</code> property, that is an array of objects, each containing the settings for a single target. The size of the array represents the total number of iSCSI boot sources that can be configured at the same time. Many mutable properties exist, including <code>iSCSIBootAttemptInstance</code>, which can be set to a unique integer in the range [1, <i>N</i>], where <i>N </i>is the boot sources array size. By default, this <i>instance number </i>is 0<br>for all objects, indicating that the object should be ignored when configuring iSCSI.
 
-Each object also contains two read-only properties--StructuredBootString and<br>UEFIDevicePath, which are only populated after the target has been successfully configured<br>as a boot source. More information about each property is available in the corresponding schema.<br>
+Each object also contains two read-only properties--<code>StructuredBootString</code> and <code>UEFIDevicePath</code>, which are only populated after the target has been successfully configured as a boot source. More information about each property is available in the corresponding schema.
 
-The iSCSI initiator name is represented by the iSCSIInitiatorName property.<br>
-An additional read-only property, iSCSINicSources, is only shown in the iSCSI current<br>configuration resource. This property is an array of strings representing the possible NIC instances<br>that can be used as targets for iSCSI boot configuration. To confirm which NIC device each string<br>corresponds to, it is recommended to cross-reference two other resources:
+The iSCSI initiator name is represented by the <code>iSCSIInitiatorName</code> property.
+An additional read-only property, <code>iSCSINicSources</code>, is only shown in the iSCSI current configuration resource. This property is an array of strings representing the possible NIC instances that can be used as targets for iSCSI boot configuration. To confirm which NIC device each string corresponds to, it is recommended to cross-reference two other resources:
 * A resource of type HpBiosMapping can be found through a Mappings link in the BIOS<br>current configurations resource. Within its BiosPciSettingsMappings property is an<br>array of mappings between BIOS-specific device strings (such as the NIC source string) and<br>a CorrelatableID string that can be used to refer to the same device in non-BIOS contexts.
 <br>
-* A collection of HpServerPciDevices may be found through a PCIDevices link in the<br>ComputerSystem resource. The specific PCI device corresponding to the NIC instance can<br>be found by searching for the CorrelatableID that will usually match a UEFIDevicePath.<br>Once the HpServerPciDevice resource is found, you have access to all the human-readable<br>properties useful for describing a NIC source.
+* A collection of <code>HpServerPciDevices</code> may be found through a PCIDevices link in the <code>ComputerSystem</code> resource. The specific PCI device corresponding to the NIC instance can be found by searching for the <code>CorrelatableID</code> that will usually match a <code>UEFIDevicePath</code>. Once the <code>HpServerPciDevice</code> resource is found, you have access to all the human-readable properties useful for describing a NIC source.
 
-Changing the iSCSIBootSources and iSCSIInitiatorName settings can be done through<br>PATCH operations, very similar to how HpBios settings are changed. However, whereas all BIOS<br>settings are located in a single flat object, iSCSI settings are nested into arrays and sub-objects.<br>When doing a PATCH operation, use empty objects ({}) in place of those boot source objects that<br>you do not want to alter.
+Changing the <code>iSCSIBootSources</code> and <code>iSCSIInitiatorName</code> settings can be done through <code>PATCH</code> operations, very similar to how <code>HpBios</code> settings are changed. However, whereas all BIOS settings are located in a single flat object, iSCSI settings are nested into arrays and sub-objects. When doing a <code>PATCH</code> operation, use empty objects ({}) in place of those boot source objects that<br>you do not want to alter.
 
 **Example 1 Configuring the iSCSI Software Initiator example**
-This example covers a situation where you have configured two iSCSI boot sources, and you would<br>like to edit some existing settings, and add a third source.
+This example covers a situation where you have configured two iSCSI boot sources, and you would like to edit some existing settings, and add a third source.
 
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child<br>resource of type HpiSCSISoftwareInitiator that allows PATCH operations.
-{ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings
-2. Inspect the existing iSCSIBootSources array. You need to inspect the<br>iSCSIBootAttemptInstance property of each object to find the boot sources you are<br>prefer to change.
+1. Iterate through <code>/rest/v1/Systems</code> and choose a member <code>ComputerSystem</code>. Find a child<br>resource of type <code>HpiSCSISoftwareInitiator</code> that allows <code>PATCH</code> operations.
+<code>{ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings</code>
+2. Inspect the existing <code>iSCSIBootSources</code> array. You need to inspect the <code>iSCSIBootAttemptInstance</code>  property of each object to find the boot sources you are prefer to change. 
 Existing example resource:
 {<br> &quot;iSCSIBootSources&quot;: [<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 1,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 2,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 0,<br> ...<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 0,<br> ...<br> }<br> ],<br> ...<br> }<br>
-3. Create a new JSON object with the iSCSIBootSources property.<br>
+3. Create a new JSON object with the <code>iSCSIBootSources</code> property.<br>
 {<br> &quot;iSCSIBootSources&quot;: [<br> {},<br> {<br> &quot;iSCSIConnectRetry&quot;: 2<br> },<br> {<br> &quot;iSCSIBootAttemptInstance&quot;: 3,<br> &quot;iSCSIBootAttemptName&quot;: &quot;Name&quot;,<br> &quot;iSCSINicSource&quot;: &quot;NicBootX&quot;,<br> ...<br> },<br> {}<br> ]<br> }<br>
-Use an empty object in the position of instance 1 to indicate that it should not be modified.<br>Use an object in the position of instance 2 containing the properties that should be modified--all<br>omitted properties will remain unmodified.
 
-To add a new boot source, find any position of instance 0 and replace it with an object<br>containing all the new settings, and most importantly, a new unique value of<br>iSCSIBootAttemptInstance.
+Use an empty object in the position of instance 1 to indicate that it should not be modified. Use an object in the position of instance 2 containing the properties that should be modified--all omitted properties will remain unmodified.
+
+To add a new boot source, find any position of instance 0 and replace it with an object containing all the new settings, and most importantly, a new unique value of <code>iSCSIBootAttemptInstance</code>.
 
 4. Change the iSCSI software initiator settings.
-PATCH {ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings<br>
+<code>PATCH {ilo-address}/rest/v1/Systems/1/BIOS/iSCSI/Settings</code>
 
-## Boot Settings<br>
-### UEFI boot structured name string<br>
+## Boot Settings
+### UEFI boot structured name string
 This UEFI boot structured name string is unique and represents each UEFI boot option in the system.<br>Software can identify and manipulate devices using the string's fixed format as defined in this<br>specification. Software can assume that the string unique for each boot device in the UEFI BootOrder.<br>
-The UEFI boot structured name string is divided into sections separated by `.' characters, using the<br>following format:<br>
-<i>&lt;DeviceType&gt;</i>.<i>&lt;Location&gt;</i>.<i>&lt;Instance&gt;</i>.<i>&lt;Sub-instance&gt;</i>.<i>&lt;Qualifier&gt;</i><br>
+The UEFI boot structured name string is divided into sections separated by `.' characters, using the<br>following format:
+<code><i>&lt;DeviceType&gt;</i>.<i>&lt;Location&gt;</i>.<i>&lt;Instance&gt;</i>.<i>&lt;Sub-instance&gt;</i>.<i>&lt;Qualifier&gt;</i></code> 
 *** DeviceType**: The first section describes the device type (For example, HD, CD, NIC, and PCI.).<br>
 * **Location**: The second and the third section together describes the location of the device (For<br>example, Slot.7 or Emb.4).<br>
-* **Instance**: The third section is used with the <i>Location </i>section to describe the device location<br>(for example, the slot number or embedded instance number).<br>
-* **Sub-instance**: The fourth section is optional, and is used as a sub-instance number in case of<br>multiple boot options using the same instance. For example, this can be the port number for<br>a multi-port NIC.<br>
-* **Qualifier**: The fifth section is optional, and describes the logical protocol (for example, IPv4,<br>IPv6, and iSCSI).<br>
-The Structured Boot String information is part of the BootSources[]property in the<br>HpServerBootSettings object and the StructuredName property in the<br>HpServerPciDevice object.<br>
+* **Instance**: The third section is used with the <code><i>Location </i></code> section to describe the device location (for example, the slot number or embedded instance number).
+* **Sub-instance**: The fourth section is optional, and is used as a sub-instance number in case of multiple boot options using the same instance. For example, this can be the port number for<br>a multi-port NIC.
+* **Qualifier**: The fifth section is optional, and describes the logical protocol (for example, IPv4,<br>IPv6, and iSCSI).
+The Structured Boot String information is part of the <code>BootSources[]property</code> in the <code>HpServerBootSettings</code> object and the <code>StructuredName</code> property in the <code>HpServerPciDevice</code> object.
 
 
 [[images/Sample 1_Table_Boot Settings.PNG]]
@@ -756,37 +758,32 @@ The Structured Boot String information is part of the BootSources[]property in t
 [[images/Table 2_Boot Settings 1.PNG]]
 
 ### Change UEFI Boot Order Example
-The BIOS current configuration object contains a link to a separate read-only resource of type<br>HpServerBootSettings that lists the UEFI Boot Order current configuration. This is the system<br>boot order when the system is configured in the UEFI Boot Mode. The UEFI Boot Order current<br>configuration resource contains a BootSources property, which is an array of UEFI boot sources.
-Each object in that array has a unique StructuredBootString, among other properties that<br>identify that boot source.
+The BIOS current configuration object contains a link to a separate read-only resource of type <code>HpServerBootSettings</code> that lists the UEFI Boot Order current configuration. This is the system<br>boot order when the system is configured in the UEFI Boot Mode. The UEFI Boot Order current<br>configuration resource contains a <code>BootSources</code> property, which is an array of UEFI boot sources. Each object in that array has a unique <code>StructuredBootString</code>, among other properties that identify that boot source.
 
-The UEFI boot order list itself is represented in a separate PersistentBootConfigOrder<br>property that is an ordered array of boot sources, each referenced by its<br>StructuredBootString. In addition, a DesiredBootDevices property lists a separate<br>ordered list of desired boot sources that might not be listed in the BootSources property. This is<br>useful for configuring boot from a specific SCSI or FC LUN or iSCSI target that might have not<br>been configured (and discovered by BIOS) yet.
+The UEFI boot order list itself is represented in a separate <code>PersistentBootConfigOrder</code>property that is an ordered array of boot sources, each referenced by its <code>StructuredBootString</code>. In addition, a <code>DesiredBootDevices</code> property lists a separate ordered list of desired boot sources that might not be listed in the BootSources property. This is useful for configuring boot from a specific SCSI or FC LUN or iSCSI target that might have not<br>been configured (and discovered by BIOS) yet.
 
 As with the BIOS current configuration resource, the UEFI Boot Order current configuration resource
-is read only (as evident by the allow header, which do not list PATCH as an allowed operation).
+is read only (as evident by the allow header, which do not list <code>PATCH</code> as an allowed operation).
 To change the UEFI Boot Order, you need to follow the link to a separate Settings resource that
-you can perform a PATCH operation on that contains the pending UEFI Boot Order settings, and
-Examples using the HP RESTful API for iLO update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in that Settings resource. The settings remain pending until next reboot, and the results are reflected
-back in the SettingsResults property in the UEFI Boot Order current configuration resource.
-Update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in<br>that Settings resource. The settings remain pending until next reboot, and the results are reflected<br>back in the SettingsResults property in the UEFI Boot Order current configuration resource.
+you can perform a <code>PATCH</code> operation on that contains the pending UEFI Boot Order settings, and
+Examples using the HP RESTful API for iLO update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in that <code>Settings</code> resource. The settings remain pending until next reboot, and the results are reflected back in the <code>SettingsResults</code> property in the UEFI Boot Order current configuration resource. Update that <code>PersistentBootConfigOrder</code> and/or the <code>DesiredBootDevices</code> properties in that <code>Settings</code> resource. The settings remain pending until next reboot, and the results are reflected back in the <code>SettingsResults</code> property in the UEFI Boot Order current configuration resource.
 
 #### Prerequisites
 * Minimum required session ID privileges: Configure
 **Changing UEFI boot order example**
 
-1. Iterate through /rest/v1/Systems and choose a member ComputerSystem. Find a child resource of type<br>
-HpServerBootSettings that allows PATCH operations (there might be more than one but for this exercise, just<br>choose the first one).
-<i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings
+1. Iterate through <code>/rest/v1/Systems</code> and choose a member <code>ComputerSystem</code>. Find a child resource of type<br> HpServerBootSettings that allows PATCH operations (there might be more than one but for this exercise, just<br>choose the first one).
+<code><i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings</code> 
 2. Obtain the UEFI boot order.
-GET <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings
-3. Create a new JSON object with the PersistentBootConfigOrder property and change the boot order.
-4. Change the UEFI boot order. You only need to send the updated PersistentBootConfigOrder property in the request body.
+<code>GET <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings</code>
+3. Create a new JSON object with the <code>PersistentBootConfigOrder</code> property and change the boot order.
+4. Change the UEFI boot order. You only need to send the updated <code>PersistentBootConfigOrder</code> property in the request body.
+<code>PATCH <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings</code>
 
-PATCH <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS/Boot/Settings
-
-When the sever is reset, the new boot order is validated and used.<br>
+When the sever is reset, the new boot order is validated and used.
 
 ### BIOS Administrator Password Considerations
-If you have enabled a BIOS administrator password, you must supply extra information upon a<br>BIOS Settings PATCH or PUT operation. The PATCH or PUT operation must include an extra HTTP<br>header:<br>
+If you have enabled a BIOS administrator password, you must supply extra information upon a<br>BIOS Settings <code>PATCH or PUT</code> operation. The <code>PATCH or PUT</code> operation must include an extra HTTP header:
 
 [[images/BIOS Adm.PNG]]
 
