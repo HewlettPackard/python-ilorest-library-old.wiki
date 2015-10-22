@@ -28,8 +28,8 @@
   * [Chassis][chassis]
   * [Managers][managers]
 * [Basic Authentication][basic Authentication]
-* [A Look at ExtendedError/ExtendedInfo Responses][a Look at ExtendedError/ExtendedInfo Responses]
-* [][]
+  * [A Look at ExtendedError/ExtendedInfo Responses][a Look at ExtendedError/ExtendedInfo Responses]
+* [Session Management][session Management]
 * [][]
 * [][]
 * [][]
@@ -73,7 +73,7 @@
 [Managers]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#managers
 [Basic Authentication]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#basic-authentication
 [A Look at ExtendedError/ExtendedInfo Responses]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#a-look-at-extendederrorextendedinfo-responses
-[]: 
+[Session Management]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#session-management
 []: 
 []: 
 []: 
