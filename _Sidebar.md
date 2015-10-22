@@ -18,8 +18,22 @@
 * [Perform your First REST API Operation][perform your First REST API Operation]
 * [Using CURL][using CURL]
 * [HTTP response headers][hTTP response headers]
-* [Root JSON object][Root JSON object]
-  * [Type and Resource Version][Type and Resource Version]
+* [Root JSON object][root JSON object]
+  * [Type and Resource Version][type and Resource Version]
+  * [HP OneView Information][hP OneView Information]
+  * [Links][links]
+  * [Navigating the Data Model][navigating the Data Model]
+  * [Fixed Entry Point URIs in the Data Model][fixed Entry Point URIs in the Data Model]
+  * [Systems][systems]
+  * [Chassis][chassis]
+  * [Managers][managers]
+* [Basic Authentication][basic Authentication]
+* [A Look at ExtendedError/ExtendedInfo Responses][a Look at ExtendedError/ExtendedInfo Responses]
+* [][]
+* [][]
+* [][]
+* [][]
+* [][]
 * [][]
 * [][]
 * [][]
@@ -50,6 +64,20 @@
 [HTTP response headers]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#http-response-headers
 [Root JSON object]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#root-json-object
 [Type and Resource Version]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#type-and-resource-version
+[HP OneView Information]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#hp-oneview-information
+[Links]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#links
+[Navigating the Data Model]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#navigating-the-data-model
+[Fixed Entry Point URIs in the Data Model]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#fixed-entry-point-uris-in-the-data-model
+[Systems]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#systems
+[Chassis]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#chassis
+[Managers]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#managers
+[Basic Authentication]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#basic-authentication
+[A Look at ExtendedError/ExtendedInfo Responses]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#a-look-at-extendederrorextendedinfo-responses
+[]: 
+[]: 
+[]: 
+[]: 
+[]: 
 []: 
 []: 
 []: 
