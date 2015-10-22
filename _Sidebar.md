@@ -9,9 +9,8 @@
 **Getting Started**
 
 * [Introduction][introduction]
-* [Technical documentation][techdocs]
+* [Redfish 1.0 Conformance][redfish 1.0 Conformance]
 * [User manual][usermanual]
 
 [Introduction]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#introduction
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[Redfish 1.0 Conformance]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#2-redfish-10-conformance[usermanual]: https://github.com/myproject/wiki/User-manual
