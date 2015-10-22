@@ -11,22 +11,23 @@
 * [Introduction][introduction]
 * [Redfish 1.0 Conformance][redfish 1.0 Conformance]
 * [Learning about REST APIs Architected using HATEOAS][learning about REST APIs Architected using HATEOAS]
-* [Resource Operations][resource Operations]
-* [Return codes][Return codes]
-* [4 Get Started using the HP RESTful API][4 Get Started using the HP RESTful API]
-* [HP RESTful Interface Tool and Python Examples][hP RESTful Interface Tool and Python Examples]
-* [Perform your First REST API Operation][perform your First REST API Operation]
-* [Using CURL][using CURL]
-* [HTTP response headers][hTTP response headers]
-* [Root JSON object][root JSON object]
-  * [Type and Resource Version][type and Resource Version]
-  * [HP OneView Information][hP OneView Information]
-  * [Links][links]
-  * [Navigating the Data Model][navigating the Data Model]
-  * [Fixed Entry Point URIs in the Data Model][fixed Entry Point URIs in the Data Model]
+  * [Key Benefits of the HP RESTful API][key Benefits of the HP RESTful API]
+  * [Resource Operations][resource Operations]
+  * [Return codes][Return codes]
+* [Get Started using the HP RESTful API][Get Started using the HP RESTful API]
+  * [HP RESTful Interface Tool and Python Examples][hP RESTful Interface Tool and Python Examples]
+  * [Perform your First REST API Operation][perform your First REST API Operation]
+  * [Using CURL][using CURL]
+  * [HTTP response headers][hTTP response headers]
+  * [Root JSON object][root JSON object]
+    * [Type and Resource Version][type and Resource Version]
+    * [HP OneView Information][hP OneView Information]
+    * [Links][links]
+    * [Navigating the Data Model][navigating the Data Model]
+    * [Fixed Entry Point URIs in the Data Model][fixed Entry Point URIs in the Data Model]
   * [Systems][systems]
-  * [Chassis][chassis]
-  * [Managers][managers]
+    * [Chassis][chassis]
+    * [Managers][managers]
 * [Basic Authentication][basic Authentication]
   * [A Look at ExtendedError/ExtendedInfo Responses][a Look at ExtendedError/ExtendedInfo Responses]
 * [Session Management][session Management]
@@ -56,8 +57,9 @@
 [Redfish 1.0 Conformance]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#2-redfish-10-conformance
 [Learning about REST APIs Architected using HATEOAS]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#3-learning-about-rest-apis-architected-using-hateoas
 [Resource Operations]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#resource-operations
+[Key Benefits of the HP RESTful API]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#key-benefits-of-the-hp-restful-api
 [Return codes]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#return-codes
-[4 Get Started using the HP RESTful API]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#hp-restful-interface-tool-and-python-examples
+[Get Started using the HP RESTful API]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#hp-restful-interface-tool-and-python-examples
 [HP RESTful Interface Tool and Python Examples]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#hp-restful-interface-tool-and-python-examples
 [Perform your First REST API Operation]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#perform-your-first-rest-api-operation
 [Using CURL]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#using-curl
