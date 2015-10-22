@@ -10,7 +10,8 @@
 
 * [Introduction][introduction]
 * [Redfish 1.0 Conformance][redfish 1.0 Conformance]
-* [User manual][usermanual]
+* [Learning about REST APIs Architected using HATEOAS][learning about REST APIs Architected using HATEOAS]
 
 [Introduction]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#introduction
 [Redfish 1.0 Conformance]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#2-redfish-10-conformance
+[Learning about REST APIs Architected using HATEOAS]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#3-learning-about-rest-apis-architected-using-hateoas
