@@ -11,7 +11,52 @@
 * [Introduction][introduction]
 * [Redfish 1.0 Conformance][redfish 1.0 Conformance]
 * [Learning about REST APIs Architected using HATEOAS][learning about REST APIs Architected using HATEOAS]
+* [Resource Operations][resource Operations]
+* [Return codes][Return codes]
+* [4 Get Started using the HP RESTful API][4 Get Started using the HP RESTful API]
+* [HP RESTful Interface Tool and Python Examples][hP RESTful Interface Tool and Python Examples]
+* [Perform your First REST API Operation][perform your First REST API Operation]
+* [Using CURL][using CURL]
+* [HTTP response headers][hTTP response headers]
+* [Root JSON object][Root JSON object]
+  * [Type and Resource Version][Type and Resource Version]
+* [][]
+* [][]
+* [][]
+* [][]
+* [][]
+* [][]
+* [][]
+* [][]
+* [][]
+* [][]
+
+
+
+
+
+
+
 
 [Introduction]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#introduction
 [Redfish 1.0 Conformance]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#2-redfish-10-conformance
 [Learning about REST APIs Architected using HATEOAS]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#3-learning-about-rest-apis-architected-using-hateoas
+[Resource Operations]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#resource-operations
+[Return codes]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#return-codes
+[4 Get Started using the HP RESTful API]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#hp-restful-interface-tool-and-python-examples
+[HP RESTful Interface Tool and Python Examples]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#hp-restful-interface-tool-and-python-examples
+[Perform your First REST API Operation]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#perform-your-first-rest-api-operation
+[Using CURL]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#using-curl
+[HTTP response headers]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#http-response-headers
+[Root JSON object]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#root-json-object
+[Type and Resource Version]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#type-and-resource-version
+[]: 
+[]: 
+[]: 
+[]: 
+[]: 
+[]: 
+[]: 
+[]: 
+[]: 
+[]: 
