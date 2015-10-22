@@ -1,9 +1,9 @@
 **Home**
 
 
-*<a href="http://hp.com/go/restfulapi">About HP ProLiant REST API</a><br />
-*<a href="http://hp.com/go/restfulapi">About the Python-Proliant-SDK Project</a><br />
-*<a href="http://h17007.www1.hpe.com/us/en/enterprise/servers/solutions/info-library/index.aspx?cat=hp_restful_interface&subcat=restful_interface_tool#.VieXyE2FOM8">Detailed Technical Documentation on Python-Proliant-SDK
+<a href="http://hp.com/go/restfulapi">About HP ProLiant REST API</a><br />
+<a href="http://hp.com/go/restfulapi">About the Python-Proliant-SDK Project</a><br />
+<a href="http://h17007.www1.hpe.com/us/en/enterprise/servers/solutions/info-library/index.aspx?cat=hp_restful_interface&subcat=restful_interface_tool#.VieXyE2FOM8">Detailed Technical Documentation on Python-Proliant-SDK
 </a>
 
 **Installation**
