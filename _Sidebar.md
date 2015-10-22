@@ -28,29 +28,53 @@
   * [Systems][systems]
     * [Chassis][chassis]
     * [Managers][managers]
-* [Basic Authentication][basic Authentication]
+  * [Basic Authentication][basic Authentication]
   * [A Look at ExtendedError/ExtendedInfo Responses][a Look at ExtendedError/ExtendedInfo Responses]
-* [Session Management][session Management]
-* [Logging In and Out][logging In and Out]
-* [Navigating the Data Model][navigating the Data Model]
-* [Collections][collections]
-  * [Example collection][example collection]
-* [Computer System][computer System]
-* [Chassis][chassis]
-  * [Manager][manager]
-* [Schemas][schemas]
-* [Finding Message Registries and Schema][finding Message Registries and Schema]
-* [Offline .zip File in HP Service Pack for ProLiant][offline .zip File in HP Service Pack for ProLiant]
-* [Handling Schema Version: Forward and Backward Compatibility][Handling Schema Version: Forward and Backward Compatibility]
-* [Examples using the HP RESTful API for iLO][Examples using the HP RESTful API for iLO]
+  * [Session Management][session Management]
+  * [Logging In and Out][logging In and Out]
+  * [Navigating the Data Model][navigating the Data Model]
+  * [Collections][collections]
+    * [Example collection][example collection]
+  * [Computer System][computer System]
+  * [Chassis][chassis]
+    * [Manager][manager]
+    * [Schemas][schemas]
+    * [Finding Message Registries and Schema][finding Message Registries and Schema]
+    * [Offline .zip File in HP Service Pack for ProLiant][offline .zip File in HP Service Pack for ProLiant]
+    * [Handling Schema Version: Forward and Backward Compatibility][Handling Schema Version: Forward and Backward Compatibility]
+* [Examples using the HP RESTful API for iLO][examples using the HP RESTful API for iLO]
+  * [Accessing the HP RESTful API for iLO Using Python][accessing the HP RESTful API for iLO Using Python]
+  * [BIOS][bIOS]
+  * [About BIOS][about BIOS]
+    * [Changing Settings and Understanding SettingsResults][changing Settings and Understanding SettingsResults]
+  * [Reading BIOS Defaults][reading BIOS Defaults]
+    * [Attribute Registry][attribute Registry]
+    * [Updating the Administrator BIOS Password Example][updating the Administrator BIOS Password Example]
+    * [Update the BIOS settings example][update the BIOS settings example]
+      * [Prerequisites][prerequisites]
+    * [Enable BIOS UEFI Secure Boot Example][enable BIOS UEFI Secure Boot Example]
+      * [Prerequisites][prerequisites]
+  * [Revert BIOS UEFI Settings to Default Example][revert BIOS UEFI Settings to Default Example]
+      * [Prerequisites][prerequisites]
+  * [Configure the iSCSI Software Initiator Example][configure the iSCSI Software Initiator Example]
+  * [Boot Settings][boot Settings]
+    * [UEFI boot structured name string][uEFI boot structured name string]
+    * [Change UEFI Boot Order Example][change UEFI Boot Order Example]
+      * [Prerequisites][Prerequisites]
+   * [BIOS Administrator Password Considerations][bIOS Administrator Password Considerations]
+   * [Reset all BIOS and boot order settings to factory defaults][reset all BIOS and boot order settings to factory defaults]
+  * [Power][power]
+    * [Reset a server example][reset a server example]
+      * [Prerequisites][prerequisites]
+* [Error messages and registries in the HP RESTful API for iLO][error messages and registries in the HP RESTful API for iLO]
+* [Creating clients and avoiding incorrect assumptions][creating clients and avoiding incorrect assumptions]
 * [][]
 * [][]
-
-
-
-
-
-
+* [][]
+* [][]
+* [][]
+* [][]
+* [][]
 
 
 [Introduction]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#introduction
@@ -88,6 +112,37 @@
 [Offline .zip File in HP Service Pack for ProLiant]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#offline-zip-file-in-hp-service-pack-for-proliant
 [Handling Schema Version: Forward and Backward Compatibility]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#handling-schema-version-forward-and-backward-compatibility
 [Examples using the HP RESTful API for iLO]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#examples-using-the-hp-restful-api-for-ilo
+[Accessing the HP RESTful API for iLO Using Python]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#accessing-the-hp-restful-api-for-ilo-using-python
+[BIOS]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#bios
+[About BIOS]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#about-bios
+[Changing Settings and Understanding SettingsResults]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#changing-settings-and-understanding-settingsresults
+[Reading BIOS Defaults]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#reading-bios-defaults
+[Attribute Registry]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#attribute-registry
+[Updating the Administrator BIOS Password Example]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#updating-the-administrator-bios-password-example
+[Update the BIOS settings example]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#update-the-bios-settings-example
+[Prerequisites]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#prerequisites
+[Enable BIOS UEFI Secure Boot Example]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#enable-bios-uefi-secure-boot-example
+[Prerequisites]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#prerequisites-1
+[Revert BIOS UEFI Settings to Default Example]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#revert-bios-uefi-settings-to-default-example
+[Prerequisites]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#prerequisites-2
+[Configure the iSCSI Software Initiator Example]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#configure-the-iscsi-software-initiator-example
+[Boot Settings]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#boot-settings
+[UEFI boot structured name string]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#uefi-boot-structured-name-string
+[Change UEFI Boot Order Example]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#change-uefi-boot-order-example
+[BIOS Administrator Password Considerations]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#bios-administrator-password-considerations
+[Reset all BIOS and boot order settings to factory defaults]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#reset-all-bios-and-boot-order-settings-to-factory-defaults
+[Power]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#power
+[Reset a server example]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#reset-a-server-example
+[Prerequisites]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#prerequisites-4
+[Error messages and registries in the HP RESTful API for iLO]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#error-messages-and-registries-in-the-hp-restful-api-for-ilo
+[Creating clients and avoiding incorrect assumptions]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#creating-clients-and-avoiding-incorrect-assumptions
+[]: 
+[]: 
+[]: 
+[]: 
+[]: 
+[]: 
+[]: 
 []: 
 []: 
 []: 
