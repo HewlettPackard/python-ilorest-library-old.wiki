@@ -30,12 +30,12 @@
 * [Basic Authentication][basic Authentication]
   * [A Look at ExtendedError/ExtendedInfo Responses][a Look at ExtendedError/ExtendedInfo Responses]
 * [Session Management][session Management]
-* [][]
-* [][]
-* [][]
-* [][]
-* [][]
-* [][]
+* [Logging In and Out][logging In and Out]
+* [Navigating the Data Model][navigating the Data Model]
+* [Collections][collections]
+  * [Example collection][example collection]
+* [Computer System][computer System]
+* [Chassis][chassis]
 * [][]
 * [][]
 * [][]
@@ -74,11 +74,11 @@
 [Basic Authentication]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#basic-authentication
 [A Look at ExtendedError/ExtendedInfo Responses]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#a-look-at-extendederrorextendedinfo-responses
 [Session Management]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#session-management
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
+[Logging In and Out]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#logging-in-and-out
+[Navigating the Data Model]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#navigating-the-data-model-1
+[Collections]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#collections
+[Computer System]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#computer-system
+[Chassis]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#chassis-1
 []: 
 []: 
 []: 
