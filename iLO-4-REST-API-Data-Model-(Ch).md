@@ -1,7 +1,252 @@
 # HP RESTful API Data Model Reference for iLO 4—Redfish 1.0 Conformance (Cont)
 
-<h2 class="ResourceTypeName" id="Chassis">
-"Chassis" Resource Type
+<p></div>
+<h1 id="DataModelTypeReference">
+Data Model Type Reference</h1>
+<p>
+This section documents each type of resource.&nbsp; Note that more than one resource
+may be of the same type.&nbsp; Not all resource instances implement every 
+property specified in the definition.</p>
+<p></p><div></p>
+<p>&nbsp;<h2 class="ResourceTypeName" id="AccountService">
+"AccountService" Resource Type
+</h2></p>
+
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/AccountService">/rest/v1/AccountService</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p>This is the schema definition for the Account service. It represents the properties for this service and has links to the list of accounts.</p>
+<div id="AccountService" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="AccountService">
+<p>
+You may create an iLO account by building a request JSON object of type <a href="#ManagerAccount">
+ManagerAccount
+</a> and POSTing it to the Collection pointed to by the "Accounts"
+link. For Example:
+</p>
+<div class="Code">
+POST {"UserName": "newuser", "Password": "newpassword", "Oem": {"Hp": {"Privileges":
+{"RemoteConsolePriv": true, "VirtualMediaPriv": true, "UserConfigPriv": true, "iLOConfigPriv":
+true, "VirtualPowerAndResetPriv": true}, "LoginName": "newuser"}}}
+</div>
+</div>
+</div>
+<p>
+"AccountService" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"Oem/Hp/AuthFailureDelayTimeSeconds"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#AccountService">AccountService</a></p>
+<div class="PropertyDescription">The time in seconds to delay after AuthFailuresBeforeDelay+1 authentication attempts have failed. Values of 2, 5, 10, and 30 seconds are valid.</div>
+</div>
+<div id="AccountService:Oem/Hp/AuthFailureDelayTimeSeconds" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table></p>
+
+<h4>PATCH Example</h4>
+
+<p><p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"AuthFailureDelayTimeSeconds": &lt;integer-value&gt;}}}</div>
+<p>
+The property "Oem/Hp/AuthFailureDelayTimeSeconds" on resource type <a href="#AccountService">AccountService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div></p>
+
+
+<h3 class="PropertyName">
+"Oem/Hp/AuthFailureLoggingThreshold"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#AccountService">AccountService</a></p>
+<div class="PropertyDescription">This property enables you to view and configure logging criteria for failed authentications. A failed login log entry is recorded after the configured number of attempts. 0 = feature disabled; 1-3 and 5 are allowable values.</div>
+</div>
+
+<div id="AccountService:Oem/Hp/AuthFailureLoggingThreshold" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="AccountService:Oem/Hp/AuthFailureLoggingThreshold">
+<p>
+"AuthFailureLoggingThreshold" may be PATCHed to the values 0, 1, 2, 3, or 5. The
+value of 4 is not supported by iLO 4.
+</p>
+</div>
+
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"AuthFailureLoggingThreshold": &lt;integer-value&gt;}}}</div>
+<p>
+The property "Oem/Hp/AuthFailureLoggingThreshold" on resource type <a href="#AccountService">AccountService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/AuthFailuresBeforeDelay"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#AccountService">AccountService</a></p>
+<div class="PropertyDescription">The number of failed authentication attempts allowed before authentication is delayed by AuthFailureDelayTimeSeconds. Values of 0, 1, 3, and 5 are valid, with 0 indicating delay after each authentication failure.</div>
+</div>
+
+<div id="AccountService:Oem/Hp/AuthFailuresBeforeDelay" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+
+<h4>PATCH Example</h4>
+
+<p><p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"AuthFailuresBeforeDelay": &lt;integer-value&gt;}}}</div>
+<p>
+The property "Oem/Hp/AuthFailuresBeforeDelay" on resource type <a href="#AccountService">AccountService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div></p>
+
+
+<h3 class="PropertyName">
+"Oem/Hp/MinPasswordLength"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#AccountService">AccountService</a></p>
+<div class="PropertyDescription">This property specifies the minimum number of characters allowed when a user password is set or changed. It must be a value from 0 to 39.</div>
+</div>
+
+<div id="AccountService:Oem/Hp/MinPasswordLength" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 0 to 39.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"MinPasswordLength": &lt;integer-value&gt;}}}</div>
+<p>
+The property "Oem/Hp/MinPasswordLength" on resource type <a href="#AccountService">AccountService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+
+<div></div>
+
+<h2 class="ResourceTypeName" id="BaseNetworkAdapter">
+"BaseNetworkAdapter" Resource Type
 </h2>
 
 <h4>
@@ -9,37 +254,34 @@ Resource Instances
 </h4>
 
 <p class="TypeInstanceLink">
-<a href="#/rest/v1/Chassis/{item}">/rest/v1/Chassis/{item}</a>
+<a href="#/rest/v1/Systems/{item}/NetworkAdapters/{item}">/rest/v1/Systems/{item}/NetworkAdapters/{item}</a>
 </p>
 
 <p>
 See <a href="#ResourceMap">Resource Map</a> for more details.
 </p>
 
-<p>The schema definition for the Chassis resource represents the properties for physical components for any system. This object represents racks, rack mount servers, blades, standalone, modular systems, enclosures, and all other containers. The non-CPU/device-centric parts of the schema are accessed either directly or indirectly through this resource.</p>
+<p></p>
 
-<div id="Chassis" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="Chassis">
-Chassis resources are members of the Chassis collection at /rest/v1/Chassis. Each
-Chassis contains an OEM section with HP-specific properties.
-</div>
-
+<div id="BaseNetworkAdapter" class="ExternalDoc">
+<!-- tag1 -->
 </div>
 
 <p>
-"Chassis" defines the following properties:
+"BaseNetworkAdapter" defines the following properties:
 </p>
 
 <h3 class="PropertyName">
-"AssetTag"
+"Firmware/Current/VersionString"
 </h3>
 
 <div>
 <p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis user-assigned asset tag.</div>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">This string represents the version of the firmware image.</div>
 </div>
 
-<div id="Chassis:AssetTag" class="ExternalDoc">
+<div id="BaseNetworkAdapter:Firmware/Current/VersionString" class="ExternalDoc">
 <!-- tag3 -->
 </div>
 
@@ -60,153 +302,18 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 Rendered if supported by the implementation or omitted if not.
 The value of this property may also be null if it is unavailable at the time of the request.</td>
 </tr>
-<tr>
-<td class="HTTPOperation">PATCH</td>
-<td class="HTTPSupport">
-This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
-</td>
-</tr>
 </table>
-<h4>PATCH Example</h4>
-<p>HTTP PATCH to resource with request JSON:</p>
-<div class="Code">{"AssetTag": "&lt;string-value&gt;"}</div>
+
 <p>
-The property "AssetTag" on resource type <a href="#Chassis">Chassis</a> may
-not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
-Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
-on skipped array entries.
-</p>
-</div>
-
-<h3 class="PropertyName">
-"ChassisType"
-</h3>
-
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">This property indicates the physical form factor type of this resource.</div>
-</div>
-
-<div id="Chassis:ChassisType" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-
-<p></p>
-
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">
-String containing one of the following supported values:
-
-<table><tr><td class="EnumValue">
-"Rack"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Blade"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Enclosure"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"StandAlone"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"RackMount"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Card"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Cartridge"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Row"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Pod"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Expansion"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Sidecar"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Zone"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Sled"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Shelf"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Other"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
-
-<p></div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"IndicatorLED"
+"BaseNetworkAdapter" defines the following p<h3 class="PropertyName">
+"PartNumber"
 </h3>
 <div>
 <p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis indicator LED that is used to identify the chassis. The user can manipulate this LED.</div>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">The device part number.</div>
 </div>
-<div id="Chassis:IndicatorLED" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Unknown"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Lit"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Blinking"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Off"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-The value of this property may also be null if it is unavailable at the time of the request.</td>
-</tr>
-<tr>
-<td class="HTTPOperation">PATCH</td>
-<td class="HTTPSupport">
-This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
-</td>
-</tr>
-</table>
-<h4>PATCH Example</h4>
-<p>HTTP PATCH to resource with request JSON:</p>
-<div class="Code">{"IndicatorLED": "Lit"}</div>
-<p>
-The property "IndicatorLED" on resource type <a href="#Chassis">Chassis</a> may
-not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
-Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
-on skipped array entries.
-</p>
-</div>
-<h3 class="PropertyName">
-"Manufacturer"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis manufacturer.</div>
-</div>
-<div id="Chassis:Manufacturer" class="ExternalDoc">
+<div id="BaseNetworkAdapter:PartNumber" class="ExternalDoc">
 <!-- tag3 -->
 </div>
 <p></p>
@@ -227,687 +334,15 @@ The value of this property may also be null if it is unavailable at the time of 
 </table>
 </div>
 <h3 class="PropertyName">
-"Model"
+"PhysicalPorts[]/FullDuplex"
 </h3>
 <div>
 <p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis model number.</div>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">Full-duplex data transmission means that data can be transmitted in both directions on a signal carrier at the same time.</div>
 </div>
-<div id="Chassis:Model" class="ExternalDoc">
+<div id="BaseNetworkAdapter:PhysicalPorts[]/FullDuplex" class="ExternalDoc">
 <!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-The value of this property may also be null if it is unavailable at the time of the request.</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/BayNumber"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The position of the chassis inside an enclosure.</div>
-</div>
-<div id="Chassis:Oem/Hp/BayNumber" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/BayNumber">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div>
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/BaysConsumedHeight"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The number of enclosure bays this chassis consumes in height.</div>
-</div>
-<div id="Chassis:Oem/Hp/BaysConsumedHeight" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/BaysConsumedHeight">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div>
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 1.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/BaysConsumedWidth"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The number of enclosure bays this chassis consumes in width.</div>
-</div>
-<div id="Chassis:Oem/Hp/BaysConsumedWidth" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/BaysConsumedWidth">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div>
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 1.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Firmware/PlatformDefinitionTable/Current/VersionString"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The version of the Intelligent Platform Abstraction Data.</div>
-</div>
-<div id="Chassis:Oem/Hp/Firmware/PlatformDefinitionTable/Current/VersionString" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Firmware/PowerManagementController/Current/VersionString"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The firmware version of the Power Monitor.</div>
-</div>
-<div id="Chassis:Oem/Hp/Firmware/PowerManagementController/Current/VersionString" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Firmware/PowerManagementControllerBootloader/Current/Family"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The family type of the Power Monitor hardware.</div>
-</div>
-<div id="Chassis:Oem/Hp/Firmware/PowerManagementControllerBootloader/Current/Family" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Firmware/PowerManagementControllerBootloader/Current/VersionString"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The firmware version of the Power Monitor boot loader.</div>
-</div>
-<div id="Chassis:Oem/Hp/Firmware/PowerManagementControllerBootloader/Current/VersionString" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Firmware/SASProgrammableLogicDevice/Current/VersionString"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The firmware version of the SAS controller.</div>
-</div>
-<div id="Chassis:Oem/Hp/Firmware/SASProgrammableLogicDevice/Current/VersionString" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Firmware/SPSFirmwareVersionData/Current/VersionString"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The SPS FW Version number, aka ME FW Version, AAAA.BBBB.CCCC.DDDD.E</div>
-</div>
-<div id="Chassis:Oem/Hp/Firmware/SPSFirmwareVersionData/Current/VersionString" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Firmware/SystemProgrammableLogicDevice/Current/VersionString"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The firmware version of the CPLD.</div>
-</div>
-<div id="Chassis:Oem/Hp/Firmware/SystemProgrammableLogicDevice/Current/VersionString" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Images/Front/extref"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The URI of an external resource.</div>
-</div>
-<div id="Chassis:Oem/Hp/Images/Front/extref" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Images/Model/extref"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The URI of an external resource.</div>
-</div>
-<div id="Chassis:Oem/Hp/Images/Model/extref" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Location/GeographicLocation/RackName"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The name of the chassis enclosure.</div>
-</div>
-<div id="Chassis:Oem/Hp/Location/GeographicLocation/RackName" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/GeographicLocation/RackName">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Location/LocationInRack/RackLdsPartNumber"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis rack part number.</div>
-</div>
-<div id="Chassis:Oem/Hp/Location/LocationInRack/RackLdsPartNumber" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/RackLdsPartNumber">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Location/LocationInRack/RackLdsProductDescription"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription"> The chassis rack product description.</div>
-</div>
-<div id="Chassis:Oem/Hp/Location/LocationInRack/RackLdsProductDescription" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/RackLdsProductDescription">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Location/LocationInRack/RackUHeight"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis rack U height.</div>
-</div>
-<div id="Chassis:Oem/Hp/Location/LocationInRack/RackUHeight" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/RackUHeight">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Location/LocationInRack/RackUUID"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis rack UUID.</div>
-</div>
-<div id="Chassis:Oem/Hp/Location/LocationInRack/RackUUID" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/RackUUID">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Location/LocationInRack/TagVersion"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis rack tag version.</div>
-</div>
-<div id="Chassis:Oem/Hp/Location/LocationInRack/TagVersion" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/TagVersion">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Location/LocationInRack/ULocation"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis rack U location.</div>
-</div>
-<div id="Chassis:Oem/Hp/Location/LocationInRack/ULocation" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/ULocation">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Location/LocationInRack/UPosition"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis U position in the rack.</div>
-</div>
-<div id="Chassis:Oem/Hp/Location/LocationInRack/UPosition" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/UPosition">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/Location/LocationOfChassis/UUID"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis UUID provided by SMBIOS.</div>
-</div>
-<div id="Chassis:Oem/Hp/Location/LocationOfChassis/UUID" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Oem/Hp/PowerAlertMode/Activated"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The power alert mode activation state.</div>
-</div>
-<div id="Chassis:Oem/Hp/PowerAlertMode/Activated" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/PowerAlertMode/Activated">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div>
 </div>
 <p></p>
 <div>
@@ -924,52 +359,19 @@ Boolean ('true' or 'false')
 <td class="HTTPOperation">GET</td>
 <td class="HTTPSupport">
 Rendered if supported by the implementation or omitted if not.
-</td>
+The value of this property may also be null if it is unavailable at the time of the request.</td>
 </tr>
 </table>
 </div>
 <h3 class="PropertyName">
-"Oem/Hp/PowerAlertMode/AlertPowerWatts"
+"PhysicalPorts[]/IPv4Addresses[]/Address"
 </h3>
 <div>
 <p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The power consumption of the system when operating in alert mode.</div>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">This is the IPv4 Address.</div>
 </div>
-<div id="Chassis:Oem/Hp/PowerAlertMode/AlertPowerWatts" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/PowerAlertMode/AlertPowerWatts">
-<p>
-<em>This property is only available on blade servers.</em>
-</p>
-</div>
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"PartNumber"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis part number.</div>
-</div>
-<div id="Chassis:PartNumber" class="ExternalDoc">
+<div id="BaseNetworkAdapter:PhysicalPorts[]/IPv4Addresses[]/Address" class="ExternalDoc">
 <!-- tag3 -->
 </div>
 <p></p>
@@ -988,23 +390,28 @@ Rendered if supported by the implementation or omitted if not.
 The value of this property may also be null if it is unavailable at the time of the request.</td>
 </tr>
 </table>
-</div>
+
 <h3 class="PropertyName">
-"SKU"
+"PhysicalPorts[]/IPv6Addresses[]/Address"
 </h3>
+
 <div>
 <p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis SKU.</div>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">This is the IPv6 Address.</div>
 </div>
-<div id="Chassis:SKU" class="ExternalDoc">
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/IPv6Addresses[]/Address" class="ExternalDoc">
 <!-- tag3 -->
 </div>
+
 <p></p>
+
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">String</div>
 </div>
+
 <div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
@@ -1017,22 +424,514 @@ The value of this property may also be null if it is unavailable at the time of 
 </tr>
 </table>
 </div>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/MacAddress"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">The port MAC address.</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/MacAddress" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/Oem/Hp/BadReceives"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">A count of frames that were received by the adapter but which had an error. This counter is the sum of mib items cpqNicIfPhysAdapterAlignmentErrors, cpqNicIfPhysAdapterFCSErrors, cpqNicIfPhysAdapterFrameTooLongs, and cpqNicIfPhysAdapterInternalMacReceiveErrors. If this counter increments frequently, check the more detailed error statistics and take appropriate action.</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/Oem/Hp/BadReceives" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/Oem/Hp/BadTransmits"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">A count of frames that were not transmitted by the adapter because of an error. This counter is the sum of MIB items cpqNicIfPhysAdapterDeferredTransmissions, cpqNicIfPhysAdapterLateCollisions, cpqNicIfPhysAdapterExcessiveCollisions, cpqNicIfPhysAdapterCarrierSenseErrors, and cpqNicIfPhysAdapterInternalMacTransmitErrors. If this counter increments frequently, check the more detailed error statistics and take appropriate action.</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/Oem/Hp/BadTransmits" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/Oem/Hp/GoodReceives"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">A count of frames successfully received by the physical adapter.</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/Oem/Hp/GoodReceives" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/Oem/Hp/GoodTransmits"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">A count of frames successfully transmitted by the physical adapter.</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/Oem/Hp/GoodTransmits" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/Oem/Hp/StructuredName"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">PCI device structured name in UTF-8 format (e.g. 'NIC.LOM.1.1' - see PCIDevices in /rest/v1/Systems/x/PCIDevices - this comes from SMBIOS</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/Oem/Hp/StructuredName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/Oem/Hp/Team"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">If a port is configured for NIC teaming, the name of the configured link between the physical ports that form a logical network adapter. This value is displayed for system NICs only (embedded and stand-up).</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/Oem/Hp/Team" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/SpeedMbps"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">An estimate of the interface's current bandwidth in Megabits per second. For interfaces which do not vary in bandwidth or for those where no accurate estimation can be made, this object should contain the nominal bandwidth.</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/SpeedMbps" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/Status/Health"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/Status/Health" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"OK"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Warning"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Critical"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div></p>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/Status/HealthRollUp"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/Status/HealthRollUp" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"OK"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Warning"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Critical"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div></p>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/Status/HealthRollup"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/Status/HealthRollup" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"OK"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Warning"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Critical"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PhysicalPorts[]/Status/State"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
+</div>
+<div id="BaseNetworkAdapter:PhysicalPorts[]/Status/State" class="ExternalDoc">
+<!-- tag3 -->
+</div></p>
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"Enabled"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Disabled"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Offline"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"InTest"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Starting"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Absent"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"PhysicalPorts[]/UEFIDevicePath"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">UEFIDevice Path for correlation purposes</div>
+</div>
+
+<div id="BaseNetworkAdapter:PhysicalPorts[]/UEFIDevicePath" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
 <h3 class="PropertyName">
 "SerialNumber"
 </h3>
+
 <div>
 <p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis serial number.</div>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">The device serial number.</div>
 </div>
-<div id="Chassis:SerialNumber" class="ExternalDoc">
+
+<div id="BaseNetworkAdapter:SerialNumber" class="ExternalDoc">
 <!-- tag3 -->
 </div>
+
 <p></p>
+
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">String</div>
 </div>
+
 <div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
@@ -1045,31 +944,37 @@ The value of this property may also be null if it is unavailable at the time of 
 </tr>
 </table>
 </div>
+
 <h3 class="PropertyName">
 "Status/Health"
 </h3>
+
 <div>
 <p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
 <div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
 </div>
-<div id="Chassis:Status/Health" class="ExternalDoc">
+
+<div id="BaseNetworkAdapter:Status/Health" class="ExternalDoc">
 <!-- tag3 -->
 </div>
 <p></p>
+
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
 "OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+</div>
+
 <div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
@@ -1082,31 +987,38 @@ The value of this property may also be null if it is unavailable at the time of 
 </tr>
 </table>
 </div>
+
 <h3 class="PropertyName">
 "Status/HealthRollUp"
 </h3>
+
 <div>
 <p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
-<div id="Chassis:Status/HealthRollUp" class="ExternalDoc">
+
+<div id="BaseNetworkAdapter:Status/HealthRollUp" class="ExternalDoc">
 <!-- tag3 -->
 </div>
+
 <p></p>
+
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
 "OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+</div>
+
 <div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
@@ -1119,31 +1031,38 @@ The value of this property may also be null if it is unavailable at the time of 
 </tr>
 </table>
 </div>
+
 <h3 class="PropertyName">
 "Status/HealthRollup"
 </h3>
+
 <div>
 <p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
-<div id="Chassis:Status/HealthRollup" class="ExternalDoc">
+
+<div id="BaseNetworkAdapter:Status/HealthRollup" class="ExternalDoc">
 <!-- tag3 -->
 </div>
+
 <p></p>
+
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
 "OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+</div>
+
 <div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
@@ -1156,37 +1075,44 @@ The value of this property may also be null if it is unavailable at the time of 
 </tr>
 </table>
 </div>
+
 <h3 class="PropertyName">
 "Status/State"
 </h3>
+
 <div>
 <p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
 <div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
 </div>
-<div id="Chassis:Status/State" class="ExternalDoc">
+
+<div id="BaseNetworkAdapter:Status/State" class="ExternalDoc">
 <!-- tag3 -->
 </div>
+
 <p></p>
+
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
 "Enabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Disabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Offline"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "InTest"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Starting"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Absent"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+</div>
+
 <div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
@@ -1199,22 +1125,28 @@ The value of this property may also be null if it is unavailable at the time of 
 </tr>
 </table>
 </div>
+
 <h3 class="PropertyName">
-"Version"
+"StructuredName"
 </h3>
+
 <div>
 <p>
-This property is a member of <a href="#Chassis">Chassis</a></p>
-<div class="PropertyDescription">The chassis version.</div>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">PCI device structured name in UTF-8 format (e.g. 'NIC.LOM.1.1' - see PCIDevices in /rest/v1/Systems/x/PCIDevices - this comes from SMBIOS</div>
 </div>
-<div id="Chassis:Version" class="ExternalDoc">
+
+<div id="BaseNetworkAdapter:StructuredName" class="ExternalDoc">
 <!-- tag3 -->
 </div>
+
 <p></p>
+
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">String</div>
 </div>
+
 <div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
@@ -1227,723 +1159,40 @@ The value of this property may also be null if it is unavailable at the time of 
 </tr>
 </table>
 </div>
+
+<h3 class="PropertyName">
+"UEFIDevicePath"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+<div class="PropertyDescription">UEFIDevice Path for correlation purposes</div>
+</div>
+
+<div id="BaseNetworkAdapter:UEFIDevicePath" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
 <div></div>
-<h2 class="ResourceTypeName" id="Collection">
-"Collection" Resource Type
-</h2>
-<h4>
-Resource Instances
-</h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/AccountService/Accounts">/rest/v1/AccountService/Accounts</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Chassis">/rest/v1/Chassis</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/EventService/EventSubscriptions">/rest/v1/EventService/EventSubscriptions</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers">/rest/v1/Managers</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/EthernetInterfaces">/rest/v1/Managers/{item}/EthernetInterfaces</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/FederationGroups">/rest/v1/Managers/{item}/FederationGroups</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/FederationPeers">/rest/v1/Managers/{item}/FederationPeers</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/LicenseService">/rest/v1/Managers/{item}/LicenseService</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/LogServices">/rest/v1/Managers/{item}/LogServices</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/LogServices/IEL/Entries">/rest/v1/Managers/{item}/LogServices/IEL/Entries</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/VirtualMedia">/rest/v1/Managers/{item}/VirtualMedia</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Registries">/rest/v1/Registries</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Schemas">/rest/v1/Schemas</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/SessionService/Sessions">/rest/v1/SessionService/Sessions</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems">/rest/v1/Systems</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/LogServices">/rest/v1/Systems/{item}/LogServices</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/LogServices/IML/Entries">/rest/v1/Systems/{item}/LogServices/IML/Entries</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Memory">/rest/v1/Systems/{item}/Memory</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/NetworkAdapters">/rest/v1/Systems/{item}/NetworkAdapters</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/PCIDevices">/rest/v1/Systems/{item}/PCIDevices</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/PCISlots">/rest/v1/Systems/{item}/PCISlots</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/SmartStorage/ArrayControllers">/rest/v1/Systems/{item}/SmartStorage/ArrayControllers</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/DiskDrives">/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/DiskDrives</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/LogicalDrives">/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/LogicalDrives</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/StorageEnclosures">/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/StorageEnclosures</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/SmartStorage/HostBusAdapters">/rest/v1/Systems/{item}/SmartStorage/HostBusAdapters</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
-<div id="Collection" class="ExternalDoc">
-<!-- tag1 -->
-</div>
-<p>
-"Collection" defines the following properties:
-</p>
-<h3 class="PropertyName">
-"MemberType"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">This property has the type of members in this collection. All of the members of a collection have the same value for their Type property, thus they are all the same kind of resource.</div>
-</div>
-<div id="Collection:MemberType" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Members@odata.count"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The total number of collection members.</div>
-</div>
-<div id="Collection:Members@odata.count" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Total"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The total number of collection members.</div>
-</div>
-<div id="Collection:Total" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/FirstPage/0/count"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of resources represented on the referenced page.</div>
-</div>
-<div id="Collection:links/FirstPage/0/count" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/FirstPage/0/page"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of the first page.</div>
-</div>
-<div id="Collection:links/FirstPage/0/page" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/FirstPage/1/count"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of resources represented on the referenced page.</div>
-</div>
-<div id="Collection:links/FirstPage/1/count" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/FirstPage/1/start"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The start item index of the first page.</div>
-</div>
-<div id="Collection:links/FirstPage/1/start" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/LastPage/0/count"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of resources represented on the referenced page.</div>
-</div>
-<div id="Collection:links/LastPage/0/count" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/LastPage/0/page"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of the last page.</div>
-</div>
-<div id="Collection:links/LastPage/0/page" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/LastPage/1/count"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of resources represented on the referenced page.</div>
-</div>
-<div id="Collection:links/LastPage/1/count" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/LastPage/1/start"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The start item index of the last page.</div>
-</div>
-<div id="Collection:links/LastPage/1/start" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/Member[]/frag"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">A JSON path fragment to a member of the items array.</div>
-</div>
-<div id="Collection:links/Member[]/frag" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/Member[]/id"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The identifier value of the linked resource.</div>
-</div>
-<div id="Collection:links/Member[]/id" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/NextPage/0/count"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of resources represented on the referenced page.</div>
-</div>
-<div id="Collection:links/NextPage/0/count" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/NextPage/0/page"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of the next page.</div>
-</div>
-<div id="Collection:links/NextPage/0/page" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/NextPage/1/count"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of items on the next page.</div>
-</div>
-<div id="Collection:links/NextPage/1/count" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/NextPage/1/start"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The start value can be used in a query on the URI to get the next page.</div>
-</div>
-<div id="Collection:links/NextPage/1/start" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/PrevPage/0/count"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of resources represented on the referenced page.</div>
-</div>
-<div id="Collection:links/PrevPage/0/count" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/PrevPage/0/page"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of the previous page.</div>
-</div>
-<div id="Collection:links/PrevPage/0/page" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/PrevPage/1/count"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The number of resources represented on the referenced page.</div>
-</div>
-<div id="Collection:links/PrevPage/1/count" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"links/PrevPage/1/start"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
-<div class="PropertyDescription">The start item index of the previous page.</div>
-</div>
-<div id="Collection:links/PrevPage/1/start" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer
-greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<div></div>
+
