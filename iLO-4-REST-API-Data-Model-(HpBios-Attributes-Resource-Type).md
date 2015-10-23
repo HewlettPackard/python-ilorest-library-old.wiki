@@ -7415,3 +7415,1677 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </tr>
 </table>
 </div></p>
+<h3 class="PropertyName">
+"Slot6NicBoot7"
+
+: Slot 6 NIC Port 7 Boot</h3>
+
+<div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
+</div>
+
+<div id="HpBios Attributes:Slot6NicBoot7" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"NetworkBoot"
+</td><td class="EnumDescription"><!-- tag4 -->Network Boot</td></tr><tr><td class="EnumValue">
+"Disabled"
+</td><td class="EnumDescription"><!-- tag4 -->Disabled</td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Slot6NicBoot8"</p>
+<pre><code> : Slot 6 NIC Port 8 Boot&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
+</div>
+<div id="HpBios Attributes:Slot6NicBoot8" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NetworkBoot"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Network Boot&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Slot6StorageBoot"</p>
+<pre><code> : PCIe Slot 6&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Boot All Targets is selected, the UEFI BIOS will allow all valid boot targets attached to the storage controller to be made available in the UEFI Boot Order List. If Boot No Targets is selected, no boot targets from this storage controller will be made available in the UEFI Boot Order.If Boot Limit to 3 Targets is selected, 3 boot targets attached to the storage controller will be made available in the UEFI Boot Order.</div>
+</div>
+<div id="HpBios Attributes:Slot6StorageBoot" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"AllTargets"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Boot All Targets&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ThreeTargets"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Boot Limit to 3 Targets&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NoTargets"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Boot No Targets&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Sriov"</p>
+<pre><code> : SR-IOV&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">If enabled, SR-IOV support enables a hypervisor to create virtual instances of a PCI-express device, potentially increasing performance. If enabled, the BIOS allocates additional resources to PCI-express devices. You can leave this option set to enabled even if you are not using a hypervisor.</div>
+</div>
+<div id="HpBios Attributes:Sriov" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ThermalConfig"</p>
+<pre><code> : Thermal Configuration&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to select the fan cooling solution for the system. Optimal Cooling provides the most efficient solution by configuring fan speeds to the minimum required speedto provide adequate cooling. Increased Cooling runs fans at higher speeds to provide additional cooling. Select Increased Cooling when third-party storage controllers are cabled to the embedded hard drive cage, or if the system is experiencing thermal issues that cannot be resolved. Maximum cooling provides the maximum cooling available on this platform.</div>
+</div>
+<div id="HpBios Attributes:ThermalConfig" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OptimalCooling"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Optimal Cooling&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"IncreasedCooling"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Increased Cooling&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"MaxCooling"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Maximum Cooling&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ThermalShutdown"</p>
+<pre><code> : Thermal Shutdown&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to control the reaction of the system to caution level thermal events. When disabled, the System Management Firmware ignores thermal events and the system immediately powers off in data-destructive situations.</div>
+</div>
+<div id="HpBios Attributes:ThermalShutdown" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TimeFormat"</p>
+<pre><code> : Time Format&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">This option controls how the system time is stored in the hardware Real Time Clock (RTC). When configured to 'Coordinated Universal Time (UTC)' (default) the local time is calculated from the associated time zone value. When configured to 'Local Time' the time is stored directly as local time and the time zone option does not have meaning. Setting this option to 'Local Time' works around an issue when using Microsoft Windows operating systems in Legacy Boot Mode where the time is set incorrectly.</div>
+</div>
+<div id="HpBios Attributes:TimeFormat" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Utc"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Coordinated Universal Time (UTC)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Local"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Local Time&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TimeZone"</p>
+<pre><code> : Time Zone&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">This option displays the current time zone setting for the system.</div>
+</div>
+<div id="HpBios Attributes:TimeZone" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM12"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-12:00, International Date Line West&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM11"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-11:00, Midway Island, Samoa&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM10"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-10:00, Hawaii&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM9"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-09:00, Alaska&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM8"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-08:00, Pacific Time(US &amp;amp; Canada)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM7"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-07:00, Mountain Time (US &amp;amp; Canada)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM6"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-06:00, Central America, Central Time(US &amp;amp; Canada)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM5"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-05:00, Eastern Time(US &amp;amp; Canada)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM430"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-04:30, Caracas&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM4"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-04:00, Atlantic Time(Canada), Caracas, Santiago&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM330"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-03:30, Newfoundland&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM3"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-03:00, Brasilia, Buenos Aires, Georgetown, Greenland&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM2"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-02:00, Mid-Atlantic&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcM1"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-01:00, Azores, Cape Verde Is.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Utc0"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC-00:00, Greenwich Mean Time, Dublin, London&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP1"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+01:00, Amsterdam, Berlin, Rome, Paris, West Central Africa&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP2"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+02:00, Athens, Istanbul, Cairo, Jerusalem&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP3"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+03:00, Baghdad, Kuwait, Riyadh, Moscow, Nairobi&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP330"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+03:30, Tehran&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP4"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+04:00, Abu Dhabi, Muscat, Baku, Tbilisi, Yerevan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP430"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+04:30, Kabul&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP5"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+05:00, Ekaterinburg, Islamabad, Karachi, Tashkent&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP530"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+05:30, Chennai, Kolkata, Mumbai, New Delhi&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP545"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+05:45, Kathmandu&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP6"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+06:00, Almaty, Novosibirsk, Astana, Dhaka&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP630"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+06:30, Rangoon&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP7"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+07:00, Bangkok, Hanio, Jakarta, Krasnoyarsk&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP8"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+08:00, Taipei, Beijing, Chongqing, Hong Kong, Urumqi&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP9"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+09:00, Osaka, Sapporo, Tokyo, Seoul, Yakutsk&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP930"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+09:30, Adelaide, Darwin&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP10"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+10:00, Canberra, Melbourne, Sydney, Guam, Hobart, Vladivostok&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP11"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+11:00, Magadan, Solomon Is., New Caledonia&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP12"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+12:00, Auckland, Wellington, Fiji, Kamchatka, Marshall Is.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP13"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+13:00, Nuku'alofa&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UtcP14"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;UTC+14:00, Line Islands&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Unspecified"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Unspecified Time Zone&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TmOperation"</p>
+<pre><code> : TM 1.0 Operation&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable the Trusted Module (TM) and BIOS secure startup. When enabled, the TM is fully functional. When disabled, the TM is visible; however, functionality is limited. This option also enables you to reset the TM to factory settings, which clears any assigned passwords, keys, or ownership data. Clearing the TM can prevent the server from booting to a TM-aware operating system if the operating system uses TM's measurements.</div>
+</div>
+<div id="HpBios Attributes:TmOperation" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NoAction"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;No Action&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enable"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enable&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disable"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disable&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Clear"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Clear&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TmVisibility"</p>
+<pre><code> : TM 1.0 Visibility&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to hide the Trusted Module (TM) from the operating system. When the TM is hidden, BIOS secure startup is disabled, and the TM does not respond to any commands. Intended use is for removing the TM option from the system without removing the actual hardware.</div>
+</div>
+<div id="HpBios Attributes:TmVisibility" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Hidden"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Hidden&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Visible"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Visible&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Tpm2Operation"</p>
+<pre><code> : TPM 2.0 Operation&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to perform a clear operation on the TPM. Clearing the TPM can prevent the server from booting to a TPM-aware operating system if the operating system uses TPM's measurements. TPM 2.0 is supported only in UEFI Boot Mode.</div>
+</div>
+<div id="HpBios Attributes:Tpm2Operation" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NoAction"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;No Action&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Clear"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Clear&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Tpm2Ppi"</p>
+<pre><code> : TPM 2.0 Physical Presence Confirmation&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to control Physical Presence Interface for TPM 2.0 operation. This option is used to control whether the user is prompted during the next boot after a TPM 2.0 operation request was initiated by the Operating System. When TPM 2.0 Physical Presence Confirmation is Enabled, the system will prompt for confirmation during POST. When TPM 2.0 Physical Presence Confirmation is Disabled, the system will not prompt for confirmation during POST.</div>
+</div>
+<div id="HpBios Attributes:Tpm2Ppi" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Tpm2Visibility"</p>
+<pre><code> : TPM 2.0 Visibility&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to hide TPM from the operating system. When the TPM is hidden, BIOS secure startup is disabled, and the TPM does not respond to any commands. Intended use is for removing the TPM option from the system without removing the actual hardware. TPM 2.0 is only supported in UEFI boot mode.</div>
+</div>
+<div id="HpBios Attributes:Tpm2Visibility" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Hidden"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Hidden&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Visible"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Visible&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TpmBinding"</p>
+<pre><code> : TPM Binding&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to bind the TPM module to the system board by using a value that is unique to each server board. This option ensures that the TPM measurement in PCR[0] is unique for every server regardless of hardware and firmware configuration.</div>
+</div>
+<div id="HpBios Attributes:TpmBinding" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TpmOperation"</p>
+<pre><code> : TPM 1.2 Operation&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable the Trusted Platform Module and BIOS secure startup. When enabled, the TPM is fully functional. When disabled, the TPM is visible; however, functionality is limited. This option also enables you to reset the TPM to factory settings, which clears any assigned passwords, keys, or ownership data. Clearing the TPM can prevent the server from booting to a TPM-aware operating system if the operating system uses TPM's measurements.</div>
+</div>
+<div id="HpBios Attributes:TpmOperation" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NoAction"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;No Action&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enable"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enable&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disable"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disable&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Clear"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Clear&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TpmState"</p>
+<pre><code> : Current TPM State&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Current TPM device state: Not Present; Present and Disabled; Present and Enabled.</div>
+</div>
+<div id="HpBios Attributes:TpmState" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NotPresent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Not Present&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PresentDisabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Present and Disabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PresentEnabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Present and Enabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TpmType"</p>
+<pre><code> : Current TPM Type&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Current TPM device type.</div>
+</div>
+<div id="HpBios Attributes:TpmType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NoTpm"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;No TPM&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Tpm12"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;TPM 1.2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Tpm20"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;TPM 2.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Tm10"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;TM 1.0&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TpmUefiOpromMeasuring"</p>
+<pre><code> : TPM UEFI Option ROM Measurement&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable measuring the UEFI PCI option ROMs. Disabling this option skips measuring the UEFI PCI option ROMs.</div>
+</div>
+<div id="HpBios Attributes:TpmUefiOpromMeasuring" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TpmVisibility"</p>
+<pre><code> : TPM 1.2 Visibility&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to hide TPM from the operating system. When the TPM is hidden, BIOS secure startup is disabled, and the TPM does not respond to any commands. Intended use is for removing the TPM option from the system without removing the actual hardware.</div>
+</div>
+<div id="HpBios Attributes:TpmVisibility" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Hidden"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Hidden&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Visible"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Visible&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UefiOptimizedBoot"</p>
+<pre><code> : UEFI Optimized Boot&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When enabled, the System BIOS boots using native UEFI graphics drivers. When disabled, the System BIOS boots using INT10 legacy video support. You cannot disable this option if Secure Boot is enabled. You can only configure this option if Boot Mode is configured to UEFI. 
+Set this option to disabled for compatibility with Microsoft Windows 2008 and Windows 2008 R2 operating systems on a system configured for UEFI Boot Mode. 
+Set this option to enabled for compatibility with VMWare ESXi operating systems on a system configured for UEFI Boot Mode.</div>
+</div>
+<div id="HpBios Attributes:UefiOptimizedBoot" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UefiPxeBoot"</p>
+<pre><code> : UEFI PXE Boot Policy&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to control the ordering of network boot targets in the UEFI Boot Order list.
+If configured for Auto, the order of the existing network boot targets is not modified in the UEFI Boot Order list. New network boot targets are added to the end of the list using the default policy of the System ROM.
+If configured for IPv4 then IPv6, the UEFI Boot Order is modified to list all existing IPv4 targets before any existing IPv6 targets. New network boot targets will have IPv4 targets added before IPv6 targets. 
+If configured for IPv6 then IPv4, the UEFI Boot Order is modified to list all existing IPv6 targets before any existing IPv4 targets. 
+If configured for IPv4, all existing IPv6 network boot targets are removed in the UEFI Boot Order. No new IPv6 network boot targets are added to the list. 
+If configured for IPv6, all existing IPv4 network boot targets in the UEFI Boot Order are removed. No new IPv4 network boot targets are added to the list. 
+When modifying these settings, changes to the UEFI Boot Order are not reflected until you reboot the system. You can configure this option only when Boot Mode is set to UEFI.</div>
+</div>
+<div id="HpBios Attributes:UefiPxeBoot" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Auto"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Auto&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"IPv4ThenIPv6"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;IPv4 then IPv6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"IPv4"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;IPv4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"IPv6"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;IPv6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"IPv6ThenIPv4"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;IPv6 then IPv4&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UefiShellBootOrder"</p>
+<pre><code> : Add Embedded UEFI Shell to Boot Order&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When enabled, this option adds the Embedded UEFI Shell as an entry in the UEFI Boot Order list. This option is only available when the Boot Mode is configured as UEFI, and the Embedded UEFI Shell is enabled.</div>
+</div>
+<div id="HpBios Attributes:UefiShellBootOrder" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UefiShellStartup"</p>
+<pre><code> : UEFI Shell Script Auto-Start&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable or disable automatic execution of the Embedded UEFI Shell startup script. You can store the script file on local media or access it from a network location. The script file must be named "startup.nsh" and must be placed on local media or a network location accessible to the server.</div>
+</div>
+<div id="HpBios Attributes:UefiShellStartup" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UefiShellStartupLocation"</p>
+<pre><code> : Shell Auto-Start Script Location&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to select the location of the Embedded UEFI Shell startup script. For the 'File Systems on Attached Media' option, you must name the script file "startup.nsh" and place it on a UEFI accessible local file system, such as a FAT32 partition on a USB disk or HDD. For the 'Network Location' option, the file must end with a .nsh extension, and must be placed at an HTTP or FTP location accessible to the server. When you select the 'Auto' option, the system attempts to retrieve the startup script from the network location first, followed by locally attached media.</div>
+</div>
+<div id="HpBios Attributes:UefiShellStartupLocation" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Auto"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Auto&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"AttachedMedia"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;File Systems on Attached Media&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NetworkLocation"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Network Location&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UefiShellStartupUrl"</p>
+<pre><code> : Network Location for Shell Auto-Start Script&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to configure a network URL to a UEFI Shell startup script. URLs in HTTP or FTP formats are accepted using either an IPv4 server address or host name. For example, this can be http://192.168.0.0/file/file.nsh or http://example.com/file/file.nsh. IPv6 server addresses are not supported. The file must end with an .nsh extension. When configured, the Embedded UEFI Shell attempts to load and execute the startup script from the network location pointed to by this URL.</div>
+</div>
+<div id="HpBios Attributes:UefiShellStartupUrl" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 255 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UrlBootFile"</p>
+<pre><code> : Boot from URL&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to configure a network URL to a bootable ISO or EFI file. URLs in HTTP or FTP formats are accepted using either an IPv4 server address or host name. For example, this can be http://192.168.0.0/file/image.iso or http://example.com/file/image.efi. IPv6 server addresses are not supported. When configured, this URL is listed as a boot option in the UEFI boot menu. Selecting the boot option downloads the file to the system memory and attempts booting from it. This setting requires configuring the pre-boot network settings to access the URL location. It is supported only in UEFI boot mode. 
+Note: Booting from an ISO file is limited to files that enable the system to boot a preliminary OS environment (such as WinPE or a mini Linux) where further installation can proceed over an OS network connection. ISO files that contain the full OS installation media are not supported.</div>
+</div>
+<div id="HpBios Attributes:UrlBootFile" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 254 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Usb3Mode"</p>
+<pre><code> : USB 3.0 Mode&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to configure the operating mode of the USB 3.0 ports. If set to Auto Mode, USB 3.0 capable devices operate at USB 2.0 speeds in the pre-boot environment and during boot. When a USB 3.0 capable OS USB driver loads, USB 3.0 devices transition to USB 3.0 speeds. This mode provides compatibility with operating systems that do not support USB 3.0, while enabling USB 3.0 devices to operate at USB 3.0 speeds with current operating systems. If enabled, USB 3.0 capable devices operate at USB 3.0 speeds at all times (including the pre-boot environment) when in UEFI Boot Mode. Do not use this mode with operating systems that do not support USB 3.0. If operating in Legacy Boot Mode, the USB 3.0 ports do not function in the pre-boot environment, and are not bootable. If set to disabled, USB 3.0 capable devices function at USB 2.0 speeds at all times.</div>
+</div>
+<div id="HpBios Attributes:Usb3Mode" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Auto"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Auto&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UsbBoot"</p>
+<pre><code> : USB Boot Support&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Set this option to disabled to prevent the system from booting to any USB devices connected to the server. This includes preventing boot to virtual media devices and the embedded SD or uSD card slot (if supported).</div>
+</div>
+<div id="HpBios Attributes:UsbBoot" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UsbControl"</p>
+<pre><code> : USB Control&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">USB Enabled: Enables all USB ports and embedded devices. External USB Ports Disabled: Disables only external USB ports.</div>
+</div>
+<div id="HpBios Attributes:UsbControl" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UsbEnabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;USB Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ExternalUsbDisabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;External USB Ports Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UtilityLang"</p>
+<pre><code> : Utility Language&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Select this option to adjust the current language for the system.</div>
+</div>
+<div id="HpBios Attributes:UtilityLang" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"English"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;English&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Japanese"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&amp;#26085;&amp;#26412;&amp;#35486;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Chinese"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&amp;#20013;&amp;#25991;&amp;#65288;&amp;#31616;&amp;#20307;&amp;#65289;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"VideoOptions"</p>
+<pre><code> : Video Options&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to configure video settings in the system. When set to Add-in Video Enabled, Embedded Video Disabled, the system only displays video to the first discovered add-in video controller. When set to Both Add-in and Embedded Video Enabled, the system displays video to both the embedded and the first discovered add-in video controllers. In both modes, early system startup video is displayed to the embedded video controller.</div>
+</div>
+<div id="HpBios Attributes:VideoOptions" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OptionalVideoOnly"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Add-in Video Enabled, Embedded Video Disabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"BothVideoEnabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Both Add-in and Embedded Video Enabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"VirtualInstallDisk"</p>
+<pre><code> : Virtual Install Disk&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to control the Virtual Install Disk. The Virtual Install Disk contains drivers specific to this server that an OS can use during installation. If enabled, the Virtual Install Disk appears as a drive in the operating system.</div>
+</div>
+<div id="HpBios Attributes:VirtualInstallDisk" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"VirtualSerialPort"</p>
+<pre><code> : Virtual Serial Port&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to assign the logical COM port address and associated default resources used by the Virtual Serial Port (VSP). VSP enables the Management Processor topresent an emulated serial port to support the BIOS Serial Console and operating system serial console.</div>
+</div>
+<div id="HpBios Attributes:VirtualSerialPort" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Com1Irq4"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;COM 1; IRQ4; I/O: 3F8h-3FFh&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Com2Irq3"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;COM 2; IRQ3; I/O: 2F8h-2FFh&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"VlanControl"</p>
+<pre><code> : VLAN Control&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable or disable VLAN tagging on all enabled network interfaces.</div>
+</div>
+<div id="HpBios Attributes:VlanControl" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"VlanId"</p>
+<pre><code> : VLAN ID&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to set the global VLAN ID for all enabled network interfaces. Possible values are 0 to 4094.A value of 0 indicates that the device will send untagged frames.</div>
+</div>
+<div id="HpBios Attributes:VlanId" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 0 to 4094.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"VlanPriority"</p>
+<pre><code> : VLAN Priority&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to set the priority for the VLAN tagged frames. Possible values are 0 to 7.</div>
+</div>
+<div id="HpBios Attributes:VlanPriority" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 0 to 7.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"WakeOnLan"</p>
+<pre><code> : Wake-On LAN&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">You can configure the server to be powered on remotely when it receives a special packet. This option requires a NIC, NIC driver, and operating system that are WOL-capable.</div>
+</div>
+<div id="HpBios Attributes:WakeOnLan" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<div></div>
