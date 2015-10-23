@@ -288,3 +288,339 @@ Multiple properties may be included in a single HTTP PATCH operation as long as 
 on skipped array entries.
 </p>
 </div></p>
+<h3 class="PropertyName">
+"KeyManagerConfig/Password"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpESKM">HpESKM</a></p>
+<div class="PropertyDescription">ESKM administrator account password. This property always returns null on GET.</div>
+</div>
+
+<div id="HpESKM:KeyManagerConfig/Password" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"KeyManagerConfig": {"Password": "&lt;string-value&gt;"}}</div>
+<p>
+The property "KeyManagerConfig/Password" on resource type <a href="#HpESKM">HpESKM</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+
+<h3 class="PropertyName">
+"KeyServerRedundancyReq"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpESKM">HpESKM</a></p>
+<div class="PropertyDescription">If true encryption keys will be maintained on both the configured key servers. When this option is disabled, iLO will not verify that encryption keys are copied to both of the configured key servers.</div>
+</div>
+
+<div id="HpESKM:KeyServerRedundancyReq" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"KeyServerRedundancyReq": true}</div>
+<p>
+The property "KeyServerRedundancyReq" on resource type <a href="#HpESKM">HpESKM</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+
+<h3 class="PropertyName">
+"PrimaryKeyServerAddress"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpESKM">HpESKM</a></p>
+<div class="PropertyDescription">Primary key server IP address or FQDN. Set to null to clear the value.</div>
+</div>
+
+<div id="HpESKM:PrimaryKeyServerAddress" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"PrimaryKeyServerAddress": "&lt;string-value&gt;"}</div>
+<p>
+The property "PrimaryKeyServerAddress" on resource type <a href="#HpESKM">HpESKM</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+
+<h3 class="PropertyName">
+"PrimaryKeyServerPort"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpESKM">HpESKM</a></p>
+<div class="PropertyDescription">Primary key server port number. Set to null to clear the value.</div>
+</div>
+
+<div id="HpESKM:PrimaryKeyServerPort" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"PrimaryKeyServerPort": &lt;integer-value&gt;}</div>
+<p>
+The property "PrimaryKeyServerPort" on resource type <a href="#HpESKM">HpESKM</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+
+<h3 class="PropertyName">
+"SecondaryKeyServerAddress"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpESKM">HpESKM</a></p>
+<div class="PropertyDescription">Secondary key server IP address or FQDN. Set to null to clear the value.</div>
+</div>
+
+<div id="HpESKM:SecondaryKeyServerAddress" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SecondaryKeyServerAddress": "&lt;string-value&gt;"}</div>
+<p>
+The property "SecondaryKeyServerAddress" on resource type <a href="#HpESKM">HpESKM</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+
+<h3 class="PropertyName">
+"SecondaryKeyServerPort"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpESKM">HpESKM</a></p>
+<div class="PropertyDescription">Secondary key server port number. Set to null to clear the value.</div>
+</div>
+
+<div id="HpESKM:SecondaryKeyServerPort" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SecondaryKeyServerPort": &lt;integer-value&gt;}</div>
+<p>
+The property "SecondaryKeyServerPort" on resource type <a href="#HpESKM">HpESKM</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+
+<div></div>
+
+<h3 id="HpESKM:TestESKMConnections" class="PropertyName">
+POST Action "TestESKMConnections"
+</h3>
+
+<div class="PropertyDescription">Test ESKM connections.</div>
+
+<div id="HpESKM:TestESKMConnections" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<h4>Example</h4>
+
+<p>HTTP POST to resource with request JSON:</p>
+
+<div class="Code">
+{
+"Action": "TestESKMConnections"}
+</div>
+
+<h3 id="HpESKM:ClearESKMLog" class="PropertyName">
+POST Action "ClearESKMLog"
+</h3>
+
+<div class="PropertyDescription">Clears ESKM log.</div>
+
+<div id="HpESKM:ClearESKMLog" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<h4>Example</h4>
+
+<p>HTTP POST to resource with request JSON:</p>
+
+<div class="Code">
+{
+"Action": "ClearESKMLog"}
+</div>
+
