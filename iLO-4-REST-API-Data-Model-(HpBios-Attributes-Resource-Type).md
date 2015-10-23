@@ -3977,3 +3977,3441 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </tr>
 </table>
 </div></p>
+<h3 class="PropertyName">
+"NvdmAcpi"
+
+: HPE NVDIMM-N ACPI Objects</h3>
+
+<div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When enabled, the Microsoft specific NVDIMM-N ACPI device objects will be generated.</div>
+</div>
+
+<div id="HpBios Attributes:NvdmAcpi" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"Enabled"
+</td><td class="EnumDescription"><!-- tag4 -->Enabled</td></tr><tr><td class="EnumValue">
+"Disabled"
+</td><td class="EnumDescription"><!-- tag4 -->Disabled</td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"OldAdminPassword"</p>
+<pre><code> : Enter previous Admin Password&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">In order to set a new Admin Password, the previous Admin Password must be specified.</div>
+</div>
+<div id="HpBios Attributes:OldAdminPassword" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Password</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"OldPowerOnPassword"</p>
+<pre><code> : Enter previous Power On Password&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">In order to set a new Power On Password, the previous Power On Password must be specified.</div>
+</div>
+<div id="HpBios Attributes:OldPowerOnPassword" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Password</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PciBusPadding"</p>
+<pre><code> : PCI Bus Padding&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to disable the default PCI Bus setting where each expansion slot is provided with an extra PCI Bus number. By default, the System BIOS pads one PCI bus per expansion slot so that expansion cards with PCI-PCI bridges do not effect current bus numbering schemes. Disabling this option works around issues with certain expansion cards. It is recommended that you do not disable this option unless a specific issue is encountered.</div>
+</div>
+<div id="HpBios Attributes:PciBusPadding" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PciSlot1Enable"</p>
+<pre><code> : PCIe Slot 1&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
+</div>
+<div id="HpBios Attributes:PciSlot1Enable" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PciSlot2Enable"</p>
+<pre><code> : PCIe Slot 2&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
+</div>
+<div id="HpBios Attributes:PciSlot2Enable" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PciSlot3Enable"</p>
+<pre><code> : PCIe Slot 3&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
+</div>
+<div id="HpBios Attributes:PciSlot3Enable" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PciSlot4Enable"</p>
+<pre><code> : PCIe Slot 4&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
+</div>
+<div id="HpBios Attributes:PciSlot4Enable" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PciSlot5Enable"</p>
+<pre><code> : PCIe Slot 5&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
+</div>
+<div id="HpBios Attributes:PciSlot5Enable" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PciSlot6Enable"</p>
+<pre><code> : PCIe Slot 6&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
+</div>
+<div id="HpBios Attributes:PciSlot6Enable" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PcieExpressEcrcSupport"</p>
+<pre><code> : PCI Express ECRC Support&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to control the PCI Express End-to-End CRC (ECRC) policy for all installed PCIe Devices. When set to enabled, a PCI Express device that supports this option can take advantage of end-to-end CRC checking to increase the reliability of data transfers. </div>
+</div>
+<div id="HpBios Attributes:PcieExpressEcrcSupport" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PostF1Prompt"</p>
+<pre><code> : POST F1 Prompt&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to configure the system to display the F1 key in the server POST screen. If an error is encountered, you can press the F1 key to continue with the server power-up sequence. Select one of the following options: 
+Delayed 20 Seconds - If an error occurs, the system pauses for 20 seconds at the F1 prompt and continues to boot the OS. 
+Delayed 2 Seconds - If an error occurs, the system pauses for 2 seconds at the F1 prompt and continues to boot the OS. 
+Disabled - If an error occurs, the system bypasses the F1 prompt and continues to boot the OS. 
+Note: For critical errors, the system pauses for 20 seconds at the F1 prompt, regardless of how this option is configured.</div>
+</div>
+<div id="HpBios Attributes:PostF1Prompt" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Delayed20Sec"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Delayed 20 seconds&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Delayed2Sec"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Delayed 2 seconds&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerButton"</p>
+<pre><code> : Power Button Mode&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Disabling this option disables the momentary power button functionality. This option does not affect the four-second power button override or the remote power control functionality.</div>
+</div>
+<div id="HpBios Attributes:PowerButton" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerOnDelay"</p>
+<pre><code> : Power-On Delay&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to delay the server from turning on for a specified time. Pressing the power button (using the Virtual Power Button), or Wake-ON LAN events, and RTC Wake-up events override the delay and immediately turn on the server. This enables staggering when servers power-up after a power loss to prevent power usage spikes.</div>
+</div>
+<div id="HpBios Attributes:PowerOnDelay" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"None"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;No Delay&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Random"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Random Delay&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"15Sec"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;15 Second Delay&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"30Sec"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;30 Second Delay&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"45Sec"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;45 Second Delay&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"60Sec"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;60 Second Delay&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerOnLogo"</p>
+<pre><code> : Power-On Logo&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to disable the display of the logo during system boot. This option does not affect system boot times.</div>
+</div>
+<div id="HpBios Attributes:PowerOnLogo" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerOnPassword"</p>
+<pre><code> : Set Power On Password&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When the server powers on, a prompt is displayed to enter a password before continuing the boot process. In the event of an ASR reboot, the Power-On Password is bypassed and the server boots normally.</div>
+</div>
+<div id="HpBios Attributes:PowerOnPassword" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Password</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerProfile"</p>
+<pre><code> : Power Profile&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">- Balanced Power and Performance: Provides the optimum settings to maximize power savings with minimal impact to performance for most operating systems and applications. 
+- Minimum Power Usage: Enables power reduction mechanisms that can negatively affect performance. This mode guarantees a lower maximum power usage by the system. 
+- Maximum Performance: Disables all power management options that can negatively affect performance.</div>
+</div>
+<div id="HpBios Attributes:PowerProfile" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"BalancedPowerPerf"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Balanced Power and Performance&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"MinPower"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Minimum Power Usage&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"MaxPerf"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Maximum Performance&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Custom"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Custom&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerRegulator"</p>
+<pre><code> : Power Regulator&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">You can only configure this option if the Power Profile is set to Custom. Use this option to configure the following Power Regulator support: 
+- Dynamic Power Savings Mode: Automatically varies processor speed and power usage based on processor utilization. Allows for the reduction of overall power consumption with little or no impact on performance. Does not require OS support. 
+- Static Low Power Mode: Reduces processor speed and power usage. Guarantees a lower maximum power usage for the system. Performance impacts are greater for environments with higher processor utilization. 
+- Static High Performance Mode: Processors run in their maximum power/performance state at all times regardless of the OS power management policy. 
+- OS Control Mode: Processors run in their maximum power/performance state at all times unless the OS enables a power management policy.</div>
+</div>
+<div id="HpBios Attributes:PowerRegulator" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"DynamicPowerSavings"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Dynamic Power Savings Mode&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"StaticLowPower"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Static Low Power Mode&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"StaticHighPerf"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Static High Performance Mode&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OsControl"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;OS Control Mode&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PreBootNetwork"</p>
+<pre><code> : Pre-Boot Network Interface&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to select the network interface used for pre-boot network connections. If the selected NIC has more than one port, only the first port with a network connection is used. When the selection is Auto, the system uses the first available port with a network connection.</div>
+</div>
+<div id="HpBios Attributes:PreBootNetwork" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Auto"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Auto&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"EmbNic"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Embedded NIC&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"FlexLom1"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Embedded FlexibleLOM 1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PciSlot1"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;PCIe Slot 1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PciSlot2"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;PCIe Slot 2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PciSlot3"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;PCIe Slot 3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PciSlot4"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;PCIe Slot 4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PciSlot5"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;PCIe Slot 5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PciSlot6"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;PCIe Slot 6&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ProcAes"</p>
+<pre><code> : Processor AES-NI Support&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable or disable the Advanced Encryption Standard Instruction Set (AES-NI) in the processor.</div>
+</div>
+<div id="HpBios Attributes:ProcAes" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ProcCoreDisable"</p>
+<pre><code> : Processor Core Disable&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to disable processor cores using Intel's Core Multi-Processing (CMP) Technology. This option disables a specific number of the cores on each physical processor, which can reduce processor power usage and can improve performance for some applications, such as those that benefit from higher performance cores rather than more processing cores. This option also addresses issues with software that is licensed on a per-core basis. Enter a value equal to the number of enabled cores per socket.</div>
+</div>
+<div id="HpBios Attributes:ProcCoreDisable" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 0 to 24.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ProcHyperthreading"</p>
+<pre><code> : Intel(R) Hyperthreading&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable or disable Intel Hyperthreading. When enabled, each physical processor core operates as two logical processor cores. When disabled, each physical processor core operates as only one logical processor core. Enabling this option can improve overall performance for applications that benefit from a higher processor core count.</div>
+</div>
+<div id="HpBios Attributes:ProcHyperthreading" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ProcNoExecute"</p>
+<pre><code> : No-Execute Protection&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to protect your system against malicious code and viruses. Memory is marked as non-executable unless the location contains executable code. Some viruses attempt to insert and execute code from non-executable memory locations. Attacks are intercepted and an exception is generated. Your operating system must support this option. </p>
+<p>Certain operating systems (including Windows 2012 and Windows 2012 R2) require this option to be enabled and override this setting. See your operating system documentation for more details.</div>
+</div>
+<div id="HpBios Attributes:ProcNoExecute" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ProcTurbo"</p>
+<pre><code> : Intel(R) Turbo Boost Technology&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Turbo Boost Technology enables the processor to transition to a higher frequency than the processor's rated speed if the processor has available power and is within temperature specifications. Disabling this option reduces power usage and also reduces the system's maximum achievable performance under some workloads.</div>
+</div>
+<div id="HpBios Attributes:ProcTurbo" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ProcVirtualization"</p>
+<pre><code> : Virtualization Technology&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When enabled, a hypervisor or operating system supporting this option can use hardware capabilities provided by Intel's Virtualization Technology. Some hypervisors require thatyou enable Virtualization Technology. You can leave this set to enabled even if you are not using a hypervisor or an operating system that uses this option.</div>
+</div>
+<div id="HpBios Attributes:ProcVirtualization" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ProcX2Apic"</p>
+<pre><code> : Processor x2APIC Support&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">x2APIC support enables operating systems to run more efficiently on high core count configurations. It also optimized interrupt distribution in virtualized environments. In most cases, set this option to enabled. This configures the operating system to optionally enable x2APIC support when it loads. Some older hypervisors and operating systems might have issues with optional x2APIC support, in which case disabling x2APIC might be necessary to address those issues. Additionally, some hypervisors and operating systems will not use X2APIC unless this option is set to Force Enabled prior to booting. The Force Enabled option also causes the Intel(R) VT-d setting to be set to enabled.</div>
+</div>
+<div id="HpBios Attributes:ProcX2Apic" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ForceEnabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Force Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ProductId"</p>
+<pre><code> : Product ID&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to set the system product ID. This value must always match the product ID sticker located on the chassis.</div>
+</div>
+<div id="HpBios Attributes:ProductId" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 16 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div></p>
+<h3 class="PropertyName">
+"QpiBandwidthOpt"
+
+: QPI Bandwidth Optimization (RTID)</h3>
+
+<div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">The QPI link between two processors provides the best performance for most applications. The Balanced option provides the best performance for most applications and benchmarks. The optimized for I/O option can increase bandwidth from I/O devices, such as GPUs that rely on direct access to system memory. This option is only configurable if two or more CPUs are present.</div>
+</div>
+
+<div id="HpBios Attributes:QpiBandwidthOpt" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"Balanced"
+</td><td class="EnumDescription"><!-- tag4 -->Balanced</td></tr><tr><td class="EnumValue">
+"OptimizedForIo"
+</td><td class="EnumDescription"><!-- tag4 -->Optimized for I/O (Alternate RTID)</td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"QpiSnoopConfig"</p>
+<pre><code> : QPI Snoop Configuration&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to select the snoop mode used by the processor and QPI bus. Changing this option can have an impact on memory performance. The Home Snoop option provides high-memory bandwidth in an average NUMA environment. The Cluster on Die option can provide increased memory bandwidth in highly optimized NUMA workloads. The Early Snoop option can decrease memory latency, but can also result in lower overall bandwidth as compared to the other modes. </div>
+</div>
+<div id="HpBios Attributes:QpiSnoopConfig" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Standard"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Home Snoop&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"EarlySnoop"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Early Snoop&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ClusterOnDie"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Cluster on Die&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"RedundantPowerSupply"</p>
+<pre><code> : Redundant Power Supply Mode&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to configure how the system handles redundant power supply configurations. Balanced Mode shares the power delivery equally between all installed power supplies. All High Efficiency Mode options provide the most power efficient operation with redundant power supplies by keeping half of the power supplies in standby mode at lower power usage levels. The High Efficiency Mode options enable the system to select which power supply to place in standby. Auto enables the system to select between the odd or even power supply based on a semi-random distribution within a group of systems.</div>
+</div>
+<div id="HpBios Attributes:RedundantPowerSupply" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"BalancedMode"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Balanced Mode&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"HighEfficiencyAuto"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;High Efficiency Mode (Auto)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"HighEfficiencyOddStandby"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;High Efficiency Mode (Odd Supply Standby)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"HighEfficiencyEvenStandby"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;High Efficiency Mode (Even Supply Standby)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"RemovableFlashBootSeq"</p>
+<pre><code> : Removable Flash Media Boot Sequence&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to select which USB or SD Card devices you want to search for first when enumerating boot devices. You can select whether the systemboots to external USB drive keys, internal USB drive keys, or the internal SD card slot. This option does not override the device boot order in the Standard Boot Order (IPL) option. You can only configure this option when Boot Mode is set to Legacy BIOS.</div>
+</div>
+<div id="HpBios Attributes:RemovableFlashBootSeq" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"InternalSdCardFirst"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Internal SD Card First&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"InternalKeysFirst"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Internal DriveKeys First&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ExternalKeysFirst"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;External DriveKeys First&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"RestoreDefaults"</p>
+<pre><code> : Restore Default System Settings&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to reset all configuration settings to their default values. Changes that have been made might be lost. You need to reboot the system for changes to take effect.</div>
+</div>
+<div id="HpBios Attributes:RestoreDefaults" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"No"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;No, cancel the restore procedure.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Yes"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Yes, restore the default settings.&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"RestoreManufacturingDefaults"</p>
+<pre><code> : Restore Default Manufacturing Settings&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to reset all configuration settings to their default manufacturing values. Changes that have been made might be lost. If Secure Boot is enabled, related security settings might be lost. You need to reboot the system for changes to take effect.</div>
+</div>
+<div id="HpBios Attributes:RestoreManufacturingDefaults" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"No"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;No, cancel restore procedure.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Yes"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Yes, restore the default settings.&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"RomSelection"</p>
+<pre><code> : ROM Selection&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to revert the server to a previous BIOS ROM image. The backup image is the BIOS ROM image that was used prior to the last flash event.</div>
+</div>
+<div id="HpBios Attributes:RomSelection" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"CurrentRom"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Use Current ROM&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"BackupRom"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Switch to Backup ROM&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeAllNvDimmN"</p>
+<pre><code> : Sanitize/Erase all NVDIMM-N in the System&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in ALL NVDIMMs of type NVDIMM-N in the system will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeAllNvDimmN" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm1"</p>
+<pre><code> : Sanitize/Erase Processor 1 DIMM 1&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1Dimm1" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm10"</p>
+<pre><code> : Sanitize/Erase Processor 1 DIMM 10&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1Dimm10" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm11"</p>
+<pre><code> : Sanitize/Erase Processor 1 DIMM 11&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1Dimm11" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm12"</p>
+<pre><code> : Sanitize/Erase Processor 1 DIMM 12&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1Dimm12" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm2"</p>
+<pre><code> : Sanitize/Erase Processor 1 DIMM 2&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1Dimm2" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm3"</p>
+<pre><code> : Sanitize/Erase Processor 1 DIMM 3&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1Dimm3" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm4"</p>
+<pre><code> : Sanitize/Erase Processor 1 DIMM 4&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1Dimm4" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm5"</p>
+<pre><code> : Sanitize/Erase Processor 1 DIMM 5&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1Dimm5" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm6"</p>
+<pre><code> : Sanitize/Erase Processor 1 DIMM 6&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1Dimm6" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm7"</p>
+<pre><code> : Sanitize/Erase Processor 1 DIMM 7&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1Dimm7" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div></p>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm8"
+
+: Sanitize/Erase Processor 1 DIMM 8</h3>
+
+<div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+
+<div id="HpBios Attributes:SanitizeProc1Dimm8" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"Enabled"
+</td><td class="EnumDescription"><!-- tag4 -->Enabled</td></tr><tr><td class="EnumValue">
+"Disabled"
+</td><td class="EnumDescription"><!-- tag4 -->Disabled</td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1Dimm9"</p>
+<pre><code> : Sanitize/Erase Processor 1 DIMM 9&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1Dimm9" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc1NvDimmN"</p>
+<pre><code> : Sanitize/Erase all NVDIMM-N on Processor 1&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in ALL NVDIMMs of type NVDIMM-N installed on the selected processor will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc1NvDimmN" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm1"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 1&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm1" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm10"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 10&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm10" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm11"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 11&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm11" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm12"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 12&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm12" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm2"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 2&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm2" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm3"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 3&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm3" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm4"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 4&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm4" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm5"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 5&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm5" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm6"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 6&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm6" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm7"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 7&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm7" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm8"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 8&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm8" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2Dimm9"</p>
+<pre><code> : Sanitize/Erase Processor 2 DIMM 9&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2Dimm9" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SanitizeProc2NvDimmN"</p>
+<pre><code> : Sanitize/Erase all NVDIMM-N on Processor 2&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">When Enabled, all user data in ALL NVDIMMs of type NVDIMM-N installed on the selected processor will be erased on the next reboot.</div>
+</div>
+<div id="HpBios Attributes:SanitizeProc2NvDimmN" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SataSecureErase"</p>
+<pre><code> : SATA Secure Erase&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to control whether Secure Erase functionality is supported. When enabled, the Security Freeze Lock command is not sent to supported SATA hard drives, enabling Secure erase to function (the Secure Erase command is supported). This option is only supported when the SATA controller is in AHCI mode. Secure Erase only operates with hard drives that support the Secure Erase command.</div>
+</div>
+<div id="HpBios Attributes:SataSecureErase" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SaveUserDefaults"</p>
+<pre><code> : Save User Defaults&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Select this option to save the current settings as the system defaults.</div>
+</div>
+<div id="HpBios Attributes:SaveUserDefaults" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"No"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;No, Cancel&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Yes"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Yes, Save&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SecureBootStatus"</p>
+<pre><code> : Secure Boot Status&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">The current state of Secure Boot configuration.</div>
+</div>
+<div id="HpBios Attributes:SecureBootStatus" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Enabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SerialConsoleBaudRate"</p>
+<pre><code> : BIOS Serial Console Baud Rate&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">This is the transfer rate at which data is transmitted through the serial port.</div>
+</div>
+<div id="HpBios Attributes:SerialConsoleBaudRate" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"9600"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;9600&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"19200"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;19200&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"38400"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;38400&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"57600"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;57600&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"115200"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;115200&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SerialConsoleEmulation"</p>
+<pre><code> : BIOS Serial Console Emulation Mode&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to select the emulation mode type. The option you select depends on the emulation you want to use in your serial terminal program (such as Hyperterminal or Putty). The BIOS emulation mode must match the mode you select in your terminal program.</div>
+</div>
+<div id="HpBios Attributes:SerialConsoleEmulation" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Vt100"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;VT100&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Ansi"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;ANSI&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Vt100Plus"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;VT100+&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SerialConsolePort"</p>
+<pre><code> : BIOS Serial Console Port&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to re-direct video and keystrokes through the serial port to OS boot. This option can interfere with non-terminal devices attached to the serial port. In such cases, set this option to Disabled. This option is only supported in English language mode when running in the UEFI pre-boot System Utilities.</div>
+</div>
+<div id="HpBios Attributes:SerialConsolePort" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Auto"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Auto&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Physical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Physical Serial Port&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Virtual"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Virtual Serial Port&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SerialNumber"</p>
+<pre><code> : Serial Number&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to set the system serial number. This value must always match the serial number sticker located on the chassis.</div>
+</div>
+<div id="HpBios Attributes:SerialNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 16 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ServerAssetTag"</p>
+<pre><code> : Server Asset Tag&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Select this option to modify the Server Asset Tag text line.</div>
+</div>
+<div id="HpBios Attributes:ServerAssetTag" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 32 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ServerName"</p>
+<pre><code> : Server Name&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Select this option to modify the server name text line.</div>
+</div>
+<div id="HpBios Attributes:ServerName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 28 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ServerOtherInfo"</p>
+<pre><code> : Server Other Information&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to modify the Other Server text line.</div>
+</div>
+<div id="HpBios Attributes:ServerOtherInfo" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 28 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ServerPrimaryOs"</p>
+<pre><code> : Server Primary OS&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to modify the Server Primary OS text line.</div>
+</div>
+<div id="HpBios Attributes:ServerPrimaryOs" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 42 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ServiceEmail"</p>
+<pre><code> : Service Contact E-mail Address&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Enter the server service contact e-mail address.</div>
+</div>
+<div id="HpBios Attributes:ServiceEmail" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 28 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ServiceName"</p>
+<pre><code> : Service Contact Name&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Enter the server service contact name text.</div>
+</div>
+<div id="HpBios Attributes:ServiceName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 28 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ServiceOtherInfo"</p>
+<pre><code> : Service Contact Other Information&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Enter the other server service contact information text.</div>
+</div>
+<div id="HpBios Attributes:ServiceOtherInfo" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 28 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ServicePhone"</p>
+<pre><code> : Service Contact Phone Number&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Enter the server service contact phone number text.</div>
+</div>
+<div id="HpBios Attributes:ServicePhone" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String
+from 0 to 28 characters in length.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Slot1NicBoot1"</p>
+<pre><code> : Slot 1 NIC Port 1 Boot&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
+</div>
+<div id="HpBios Attributes:Slot1NicBoot1" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NetworkBoot"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Network Boot&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Slot1NicBoot2"</p>
+<pre><code> : Slot 1 NIC Port 2 Boot&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
+</div>
+<div id="HpBios Attributes:Slot1NicBoot2" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NetworkBoot"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Network Boot&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Slot1NicBoot3"</p>
+<pre><code> : Slot 1 NIC Port 3 Boot&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
+</div>
+<div id="HpBios Attributes:Slot1NicBoot3" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NetworkBoot"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Network Boot&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Slot1NicBoot4"</p>
+<pre><code> : Slot 1 NIC Port 4 Boot&lt;/h3&gt;
+</code></pre>
+<p><div>
+<h4>Description</h4>
+<p>
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
+<div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
+</div>
+<div id="HpBios Attributes:Slot1NicBoot4" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NetworkBoot"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Network Boot&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;Disabled&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+</div></p>
