@@ -2065,3 +2065,6828 @@ Rendered if supported by the implementation or omitted if not.
 </table>
 </div>
 <div></div>
+<h2 class="ResourceTypeName" id="HpiLOEmbeddedMedia">
+"HpiLOEmbeddedMedia" Resource Type
+</h2>
+
+<h4>
+Resource Instances
+</h4>
+
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Managers/{item}/EmbeddedMedia">/rest/v1/Managers/{item}/EmbeddedMedia</a>
+</p>
+
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+
+<p></p>
+
+<div id="HpiLOEmbeddedMedia" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+
+<p>
+"HpiLOEmbeddedMedia" defines the following properties:
+</p>
+
+<h3 class="PropertyName">
+"Controller/Firmware/Current/VersionString"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">The current version of the embedded media controller.</div>
+</div>
+
+<div id="HpiLOEmbeddedMedia:Controller/Firmware/Current/VersionString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Controller/Status/Health"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
+</div>
+
+<div id="HpiLOEmbeddedMedia:Controller/Status/Health" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"OK"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Warning"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Critical"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Controller/Status/HealthRollUp"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+</div>
+<div id="HpiLOEmbeddedMedia:Controller/Status/HealthRollUp" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Controller/Status/HealthRollup"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+</div>
+<div id="HpiLOEmbeddedMedia:Controller/Status/HealthRollup" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Controller/Status/State"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
+</div>
+<div id="HpiLOEmbeddedMedia:Controller/Status/State" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Offline"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"InTest"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Starting"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Absent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SDCard/HpCertified"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">True if this is an HP-certified SD card.</div>
+</div>
+<div id="HpiLOEmbeddedMedia:SDCard/HpCertified" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SDCard/LBACount"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">The LBA count.</div>
+</div>
+<div id="HpiLOEmbeddedMedia:SDCard/LBACount" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SDCard/SizeString"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">The size of the SD card present in the server, in a readable format.</div>
+</div>
+<div id="HpiLOEmbeddedMedia:SDCard/SizeString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SDCard/Status/Health"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
+</div>
+<div id="HpiLOEmbeddedMedia:SDCard/Status/Health" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SDCard/Status/HealthRollUp"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+</div>
+<div id="HpiLOEmbeddedMedia:SDCard/Status/HealthRollUp" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SDCard/Status/HealthRollup"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+</div>
+<div id="HpiLOEmbeddedMedia:SDCard/Status/HealthRollup" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SDCard/Status/State"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
+</div>
+<div id="HpiLOEmbeddedMedia:SDCard/Status/State" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Offline"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"InTest"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Starting"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Absent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SDCard/WriteCount"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+<div class="PropertyDescription">The number of writes on the SD card. Rendered only if this is an HP-certified SD card. </div>
+</div>
+<div id="HpiLOEmbeddedMedia:SDCard/WriteCount" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h2 class="ResourceTypeName" id="HpiLOFederatedGroupCapping">
+"HpiLOFederatedGroupCapping" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Chassis/{item}/Power/FederatedGroupCapping">/rest/v1/Chassis/{item}/Power/FederatedGroupCapping</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p></p>
+<div id="HpiLOFederatedGroupCapping" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"HpiLOFederatedGroupCapping" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"CapWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederatedGroupCapping">HpiLOFederatedGroupCapping</a></p>
+<div class="PropertyDescription">The configured power cap for all servers in a group. This value is 0 if the power cap is not configured.</div>
+</div>
+<div id="HpiLOFederatedGroupCapping:CapWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"CapacityWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederatedGroupCapping">HpiLOFederatedGroupCapping</a></p>
+<div class="PropertyDescription">The total power supply capacity for all servers in a group.</div>
+</div>
+<div id="HpiLOFederatedGroupCapping:CapacityWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Throttle"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederatedGroupCapping">HpiLOFederatedGroupCapping</a></p>
+<div class="PropertyDescription">High, Med, or Low based on the percentage of power usage.</div>
+</div>
+<div id="HpiLOFederatedGroupCapping:Throttle" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h2 class="ResourceTypeName" id="HpiLOFederationGroup">
+"HpiLOFederationGroup" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Managers/{item}/FederationGroups/{item}">/rest/v1/Managers/{item}/FederationGroups/{item}</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p></p>
+<div id="HpiLOFederationGroup" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"HpiLOFederationGroup" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"Key"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+<div class="PropertyDescription">The password used by the Federation Group.</div>
+</div>
+<div id="HpiLOFederationGroup:Key" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Key": "&lt;string-value&gt;"}</div>
+<p>
+The property "Key" on resource type <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Privileges/LoginPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+<div class="PropertyDescription">Login privileges.</div>
+</div>
+<div id="HpiLOFederationGroup:Privileges/LoginPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Privileges": {"LoginPriv": true}}</div>
+<p>
+The property "Privileges/LoginPriv" on resource type <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Privileges/RemoteConsolePriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+<div class="PropertyDescription">Remote console privileges.</div>
+</div>
+<div id="HpiLOFederationGroup:Privileges/RemoteConsolePriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Privileges": {"RemoteConsolePriv": true}}</div>
+<p>
+The property "Privileges/RemoteConsolePriv" on resource type <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Privileges/UserConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+<div class="PropertyDescription">User configuration privileges.</div>
+</div>
+<div id="HpiLOFederationGroup:Privileges/UserConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Privileges": {"UserConfigPriv": true}}</div>
+<p>
+The property "Privileges/UserConfigPriv" on resource type <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Privileges/VirtualMediaPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+<div class="PropertyDescription">Virtual media privileges.</div>
+</div>
+<div id="HpiLOFederationGroup:Privileges/VirtualMediaPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Privileges": {"VirtualMediaPriv": true}}</div>
+<p>
+The property "Privileges/VirtualMediaPriv" on resource type <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Privileges/VirtualPowerAndResetPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+<div class="PropertyDescription">Virtual power and reset privileges.</div>
+</div>
+<div id="HpiLOFederationGroup:Privileges/VirtualPowerAndResetPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Privileges": {"VirtualPowerAndResetPriv": true}}</div>
+<p>
+The property "Privileges/VirtualPowerAndResetPriv" on resource type <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Privileges/iLOConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+<div class="PropertyDescription">The management processor configuration privileges.</div>
+</div>
+<div id="HpiLOFederationGroup:Privileges/iLOConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Privileges": {"iLOConfigPriv": true}}</div>
+<p>
+The property "Privileges/iLOConfigPriv" on resource type <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<div></div>
+<h2 class="ResourceTypeName" id="HpiLOFederationPeers">
+"HpiLOFederationPeers" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Managers/{item}/FederationPeers/{item}">/rest/v1/Managers/{item}/FederationPeers/{item}</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p></p>
+<div id="HpiLOFederationPeers" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"HpiLOFederationPeers" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"Peers[]/HttpErrorCode"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationPeers">HpiLOFederationPeers</a></p>
+<div class="PropertyDescription">Error code for success or failure.</div>
+</div>
+<div id="HpiLOFederationPeers:Peers[]/HttpErrorCode" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Peers[]/ManagerIPAddress"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationPeers">HpiLOFederationPeers</a></p>
+<div class="PropertyDescription">Manager IP address of the federation peer.</div>
+</div>
+<div id="HpiLOFederationPeers:Peers[]/ManagerIPAddress" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Peers[]/Time"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationPeers">HpiLOFederationPeers</a></p>
+<div class="PropertyDescription">Time when the federation peer was added.</div>
+</div>
+<div id="HpiLOFederationPeers:Peers[]/Time" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Peers[]/URL"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationPeers">HpiLOFederationPeers</a></p>
+<div class="PropertyDescription">URL of the federation peer.</div>
+</div>
+<div id="HpiLOFederationPeers:Peers[]/URL" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Peers[]/UUID"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFederationPeers">HpiLOFederationPeers</a></p>
+<div class="PropertyDescription">UUID peers that are part of the federation group.</div>
+</div>
+<div id="HpiLOFederationPeers:Peers[]/UUID" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h2 class="ResourceTypeName" id="HpiLOFirmwareUpdate">
+"HpiLOFirmwareUpdate" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Managers/{item}/UpdateService">/rest/v1/Managers/{item}/UpdateService</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p></p>
+<div id="HpiLOFirmwareUpdate" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"HpiLOFirmwareUpdate" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"Bootleg"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+<div class="PropertyDescription">Supplied bootleg text, if any, otherwise blank.</div>
+</div>
+<div id="HpiLOFirmwareUpdate:Bootleg" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div></p>
+<h3 class="PropertyName">
+"Copyright"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+<div class="PropertyDescription">The copyright date of the firmware image.</div>
+</div>
+
+<div id="HpiLOFirmwareUpdate:Copyright" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Details"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+<div class="PropertyDescription">Details about the current firmware flash status.</div>
+</div>
+
+<div id="HpiLOFirmwareUpdate:Details" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Flags"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+<div class="PropertyDescription">Other flags.</div>
+</div>
+
+<div id="HpiLOFirmwareUpdate:Flags" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"NONE"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"RESET_ILO"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"REQUEST_SYSTEM_COLD_BOOT"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"REQUEST_SYSTEM_WARM_BOOT"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"DEFERRED_AUX_PWR_CYCLE"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ImageSizeInBytes"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+<div class="PropertyDescription">The size of the firmware image (including any signatures) in bytes.</div>
+</div>
+<div id="HpiLOFirmwareUpdate:ImageSizeInBytes" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="HpiLOFirmwareUpdate:ImageSizeInBytes">
+<p>
+<em>Compatibility Note: "ImageSizeInBytes" is being removed from a future version of iLO firmware.</em>
+</p>
+</div>
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ImageType"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+<div class="PropertyDescription">Firmware flash image type.</div>
+</div>
+<div id="HpiLOFirmwareUpdate:ImageType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NO_DEVICE"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ILO_DEVICE"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ILO_DEVICE_FIRMWARE"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ILO_DEVICE_LANGPK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ILO_DEVICE_DEBUGGER"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"BIOS_DEVICE"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"SCD_DEVICE"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"CPLD_DEVICE"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"CARB_DEVICE"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PM_DEVICE"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UNKNOWN"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ProgressPercent"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+<div class="PropertyDescription">Firmware flash progress.</div>
+</div>
+<div id="HpiLOFirmwareUpdate:ProgressPercent" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"State"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+<div class="PropertyDescription">Current state of the firmware flash.</div>
+</div>
+<div id="HpiLOFirmwareUpdate:State" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"IDLE"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UPLOADING"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PROGRESSING"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"COMPLETED"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ERROR"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"links/UpdateUri/extref"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+<div class="PropertyDescription">The URI of an external resource.</div>
+</div>
+<div id="HpiLOFirmwareUpdate:links/UpdateUri/extref" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h3 id="HpiLOFirmwareUpdate:InstallFromURI" class="PropertyName">
+POST Action "InstallFromURI"
+</h3>
+<div class="PropertyDescription"/>
+<div id="HpiLOFirmwareUpdate:InstallFromURI" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="HpiLOFirmwareUpdate:InstallFromURI">
+<p class="style1">
+Causes iLO 4 to GET and flash the firmware image indicated by FirmwareURI.
+</p>
+</div></p>
+<pre><code>&lt;/div&gt;
+</code></pre>
+<p><h4 class="PropertyName">
+Parameter "FirmwareURI"
+</h4>
+<p>
+"FirmwareURI" must be one of the following value(s):
+</p>
+<table>
+<tr>
+<td class="EnumValue">
+"&lt;uri&gt;"
+</td>
+</tr>
+</table>
+<h4 class="PropertyName">
+Parameter "TPMOverrideFlag"
+</h4>
+<p>
+"TPMOverrideFlag" must be one of the following value(s):
+</p>
+<table>
+<tr>
+<td class="EnumValue">true</td>
+</tr>
+<tr>
+<td class="EnumValue">false</td>
+</tr>
+</table>
+<h4>Example</h4>
+<p>HTTP POST to resource with request JSON:</p>
+<div class="Code">
+{
+"Action": "InstallFromURI", 
+"FirmwareURI": "&lt;uri&gt;", 
+"TPMOverrideFlag": true}
+</div>
+<h2 class="ResourceTypeName" id="HpiLOLicense">
+"HpiLOLicense" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Managers/{item}/LicenseService/{item}">/rest/v1/Managers/{item}/LicenseService/{item}</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p></p>
+<div id="HpiLOLicense" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="HpiLOLicense">
+<p>
+You may install an iLO license by POSTing a JSON object containing {"LicenseKey": "key-string"}
+to the license service collection. PATCHing an existing LicenseKey property does not alter
+the license.
+</p>
+<p>
+</p></div></p>
+<pre><code>&lt;/div&gt;
+</code></pre>
+<p><p>
+"HpiLOLicense" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"License"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOLicense">HpiLOLicense</a></p>
+<div class="PropertyDescription">The name of the license installed on this management processor.</div>
+</div>
+<div id="HpiLOLicense:License" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"LicenseExpire"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOLicense">HpiLOLicense</a></p>
+<div class="PropertyDescription">The expiration information of the installed management processor license.</div>
+</div>
+<div id="HpiLOLicense:LicenseExpire" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"LicenseKey"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOLicense">HpiLOLicense</a></p>
+<div class="PropertyDescription">The license key installed on this management processor. License keys are 25 characters in length and contain both letters and numbers.Use POST method to collection of membertype HpiLOLicense to install / update the license</div>
+</div>
+<div id="HpiLOLicense:LicenseKey" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"LicenseType"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOLicense">HpiLOLicense</a></p>
+<div class="PropertyDescription">The type of license installed on this management processor.</div>
+</div>
+<div id="HpiLOLicense:LicenseType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Unlicensed"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Evaluation"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Perpetual"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Subscription"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Internal"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Duration"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Expired"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h2 class="ResourceTypeName" id="HpiLOResourceDirectory">
+"HpiLOResourceDirectory" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/ResourceDirectory">/rest/v1/ResourceDirectory</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p></p>
+<div id="HpiLOResourceDirectory" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"HpiLOResourceDirectory" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"Instances[]/ETag"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOResourceDirectory">HpiLOResourceDirectory</a></p>
+<div class="PropertyDescription">This is the last known etag of the resource. The property is omitted if not known.</div>
+</div>
+<div id="HpiLOResourceDirectory:Instances[]/ETag" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Instances[]/MemberType"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOResourceDirectory">HpiLOResourceDirectory</a></p>
+<div class="PropertyDescription">This property has the type of members for collection resources.</div>
+</div>
+<div id="HpiLOResourceDirectory:Instances[]/MemberType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h2 class="ResourceTypeName" id="HpiLOSSO">
+"HpiLOSSO" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Managers/{item}/SecurityService/SSO">/rest/v1/Managers/{item}/SecurityService/SSO</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p>This is the schema definition for the HP SSO Trusted Server.</p>
+<div id="HpiLOSSO" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"HpiLOSSO" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"ManagerTrustedCertificates[]/Certificate"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Contains PEM formatted X509 certificate (Base64 encoded).</div>
+</div>
+<div id="HpiLOSSO:ManagerTrustedCertificates[]/Certificate" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ManagerTrustedCertificates[]/SerialNumber"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Contains the Serial number for the SSO records.</div>
+</div>
+<div id="HpiLOSSO:ManagerTrustedCertificates[]/SerialNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ManagerTrustedCertificates[]/ServerName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">The Server name (or certificate subject).</div>
+</div>
+<div id="HpiLOSSO:ManagerTrustedCertificates[]/ServerName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ManagerTrustedCertificates[]/Status"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription"/>
+</div>
+<div id="HpiLOSSO:ManagerTrustedCertificates[]/Status" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Degraded"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Failed"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/AdminPrivilege/LoginPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Login Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/AdminPrivilege/LoginPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"AdminPrivilege": {"LoginPriv": true}}}</div>
+<p>
+The property "SSOsettings/AdminPrivilege/LoginPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/AdminPrivilege/PowerandResetPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Power and Reset Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/AdminPrivilege/PowerandResetPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"AdminPrivilege": {"PowerandResetPriv": true}}}</div>
+<p>
+The property "SSOsettings/AdminPrivilege/PowerandResetPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/AdminPrivilege/RemoteConsolePriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Remote Console Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/AdminPrivilege/RemoteConsolePriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"AdminPrivilege": {"RemoteConsolePriv": true}}}</div>
+<p>
+The property "SSOsettings/AdminPrivilege/RemoteConsolePriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/AdminPrivilege/UserConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">User Configuration Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/AdminPrivilege/UserConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"AdminPrivilege": {"UserConfigPriv": true}}}</div>
+<p>
+The property "SSOsettings/AdminPrivilege/UserConfigPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/AdminPrivilege/VirtualMediaPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Power and Reset Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/AdminPrivilege/VirtualMediaPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"AdminPrivilege": {"VirtualMediaPriv": true}}}</div>
+<p>
+The property "SSOsettings/AdminPrivilege/VirtualMediaPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/AdminPrivilege/iLOConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">iLO Configuration Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/AdminPrivilege/iLOConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"AdminPrivilege": {"iLOConfigPriv": true}}}</div>
+<p>
+The property "SSOsettings/AdminPrivilege/iLOConfigPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/OperatorPrivilege/LoginPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Login Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/OperatorPrivilege/LoginPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"OperatorPrivilege": {"LoginPriv": true}}}</div>
+<p>
+The property "SSOsettings/OperatorPrivilege/LoginPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/OperatorPrivilege/PowerandResetPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Power and Reset Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/OperatorPrivilege/PowerandResetPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"OperatorPrivilege": {"PowerandResetPriv": true}}}</div>
+<p>
+The property "SSOsettings/OperatorPrivilege/PowerandResetPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/OperatorPrivilege/RemoteConsolePriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Remote Console Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/OperatorPrivilege/RemoteConsolePriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"OperatorPrivilege": {"RemoteConsolePriv": true}}}</div>
+<p>
+The property "SSOsettings/OperatorPrivilege/RemoteConsolePriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/OperatorPrivilege/UserConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">User Configuration Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/OperatorPrivilege/UserConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"OperatorPrivilege": {"UserConfigPriv": true}}}</div>
+<p>
+The property "SSOsettings/OperatorPrivilege/UserConfigPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/OperatorPrivilege/VirtualMediaPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Virtual Media Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/OperatorPrivilege/VirtualMediaPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"OperatorPrivilege": {"VirtualMediaPriv": true}}}</div>
+<p>
+The property "SSOsettings/OperatorPrivilege/VirtualMediaPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/OperatorPrivilege/iLOConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">iLO Configuration Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/OperatorPrivilege/iLOConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"OperatorPrivilege": {"iLOConfigPriv": true}}}</div>
+<p>
+The property "SSOsettings/OperatorPrivilege/iLOConfigPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/SSOTrustMode"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Represents the SSO Trust Mode.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/SSOTrustMode" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"TrustNone"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"TrustAll"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"TrustbyName"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"TrustbyCert"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"SSOTrustMode": "TrustbyName"}}</div>
+<p>
+The property "SSOsettings/SSOTrustMode" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/UserPrivilege/LoginPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Login Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/UserPrivilege/LoginPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"UserPrivilege": {"LoginPriv": true}}}</div>
+<p>
+The property "SSOsettings/UserPrivilege/LoginPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/UserPrivilege/PowerandResetPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Power and Reset Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/UserPrivilege/PowerandResetPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"UserPrivilege": {"PowerandResetPriv": true}}}</div>
+<p>
+The property "SSOsettings/UserPrivilege/PowerandResetPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/UserPrivilege/RemoteConsolePriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Remote Console Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/UserPrivilege/RemoteConsolePriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"UserPrivilege": {"RemoteConsolePriv": true}}}</div>
+<p>
+The property "SSOsettings/UserPrivilege/RemoteConsolePriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/UserPrivilege/UserConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">User Configuration Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/UserPrivilege/UserConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"UserPrivilege": {"UserConfigPriv": true}}}</div>
+<p>
+The property "SSOsettings/UserPrivilege/UserConfigPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/UserPrivilege/VirtualMediaPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">Virtual Media Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/UserPrivilege/VirtualMediaPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"UserPrivilege": {"VirtualMediaPriv": true}}}</div>
+<p>
+The property "SSOsettings/UserPrivilege/VirtualMediaPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSOsettings/UserPrivilege/iLOConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+<div class="PropertyDescription">iLO Configuration Privileges.</div>
+</div>
+<div id="HpiLOSSO:SSOsettings/UserPrivilege/iLOConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSOsettings": {"UserPrivilege": {"iLOConfigPriv": true}}}</div>
+<p>
+The property "SSOsettings/UserPrivilege/iLOConfigPriv" on resource type <a href="#HpiLOSSO">HpiLOSSO</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<div></div>
+<h3 id="HpiLOSSO:ImportCertificate" class="PropertyName">
+POST Action "ImportCertificate"
+</h3>
+<div class="PropertyDescription">Import the HP SSO Certificate.</div>
+<div id="HpiLOSSO:ImportCertificate" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<h4 class="PropertyName">
+Parameter "CertType"
+</h4>
+<p>
+"CertType" must be one of the following value(s):
+</p>
+<table>
+<tr>
+<td class="EnumValue">
+"DirectImportCert"
+</td>
+</tr>
+<tr>
+<td class="EnumValue">
+"ImportCertUri"
+</td>
+</tr>
+<tr>
+<td class="EnumValue">iLO directly imports the Certificate.</td>
+</tr>
+<tr>
+<td class="EnumValue">iLO imports the certificate from the HP SSO compliant application over the network.</td>
+</tr>
+</table>
+<h4 class="PropertyName">
+Parameter "CertInput"
+</h4>
+<p>
+"CertInput" must be one of the following value(s):
+</p>
+<table>
+<tr>
+<td class="EnumValue">
+"&lt;text&gt;"
+</td>
+</tr>
+</table>
+<h4>Example</h4>
+<p>HTTP POST to resource with request JSON:</p>
+<div class="Code">
+{
+"Action": "ImportCertificate", 
+"CertType": "DirectImportCert", 
+"CertInput": "&lt;text&gt;"}
+</div>
+<h3 id="HpiLOSSO:ImportDNSName" class="PropertyName">
+POST Action "ImportDNSName"
+</h3>
+<div class="PropertyDescription">Add DNS Name to the record list.</div>
+<div id="HpiLOSSO:ImportDNSName" class="ExternalDoc">
+<!-- tag3 -->
+</div></p>
+<h4 class="PropertyName">
+Parameter "DNSName"
+</h4>
+
+<p>
+"DNSName" must be one of the following value(s):
+</p>
+
+<table>
+<tr>
+<td class="EnumValue">
+"&lt;string&gt;"
+</td>
+</tr>
+</table>
+
+<h4>Example</h4>
+
+<p>HTTP POST to resource with request JSON:</p>
+
+<div class="Code">
+{
+"Action": "ImportDNSName", 
+"DNSName": "&lt;string&gt;"}
+</div>
+
+<h3 id="HpiLOSSO:DeleteAllSSORecords" class="PropertyName">
+POST Action "DeleteAllSSORecords"
+</h3>
+
+<div class="PropertyDescription">Delete all the SSO records.</div>
+
+<div id="HpiLOSSO:DeleteAllSSORecords" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<h4>Example</h4>
+
+<p>HTTP POST to resource with request JSON:</p>
+
+<div class="Code">
+{
+"Action": "DeleteAllSSORecords"}
+</div>
+
+<h3 id="HpiLOSSO:DeleteSSORecordbyNumber" class="PropertyName">
+POST Action "DeleteSSORecordbyNumber"
+</h3>
+
+<div class="PropertyDescription">Delete SSO record by record number.</div>
+
+<div id="HpiLOSSO:DeleteSSORecordbyNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<h4 class="PropertyName">
+Parameter "RecordNumber"
+</h4>
+
+<p>
+"RecordNumber" must be one of the following value(s):
+</p>
+
+<table>
+<tr>
+<td class="EnumValue">&lt;integer&gt;</td>
+</tr>
+</table>
+
+<h4>Example</h4>
+
+<p>HTTP POST to resource with request JSON:</p>
+
+<div class="Code">
+{
+"Action": "DeleteSSORecordbyNumber", 
+"RecordNumber": &lt;integer&gt;}
+</div>
+
+<h2 class="ResourceTypeName" id="HpiSCSISoftwareInitiator">
+"HpiSCSISoftwareInitiator" Resource Type
+</h2>
+
+<h4>
+Resource Instances
+</h4>
+
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Systems/{item}/Bios/iScsi">/rest/v1/Systems/{item}/Bios/iScsi</a>
+</p>
+
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Systems/{item}/Bios/iScsi/Settings">/rest/v1/Systems/{item}/Bios/iScsi/Settings</a>
+</p>
+
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+
+<p>The schema definition of UEFI iSCSI Software Initiator boot configuration.</p>
+
+<div id="HpiSCSISoftwareInitiator" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+
+<p>
+"HpiSCSISoftwareInitiator" defines the following properties:
+</p>
+
+<h3 class="PropertyName">
+"AttributeRegistry"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">This object represents the type property. It represents the schema used for the resource and indicates the version of the schema in the format &lt;schema&gt;.&lt;majorversion&gt;.&lt;minorversion&gt;.&lt;errataversion&gt;.</div>
+</div>
+
+<div id="HpiSCSISoftwareInitiator:AttributeRegistry" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"SettingsResult/definitions/SettingsResult/ETag"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">ETag of this resource after the settings have been applied.</div>
+</div>
+
+<div id="HpiSCSISoftwareInitiator:SettingsResult/definitions/SettingsResult/ETag" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"SettingsResult/definitions/SettingsResult/Messages[]/Message"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">Human-readable message.</div>
+</div>
+
+<div id="HpiSCSISoftwareInitiator:SettingsResult/definitions/SettingsResult/Messages[]/Message" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"SettingsResult/definitions/SettingsResult/Messages[]/MessageID"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">Key for this message, which is used to look up the message in a message registry. The key is in the format &lt;registry&gt;.&lt;majorver&gt;.&lt;minorver&gt;:&lt;messagekey&gt;.</div>
+</div>
+
+<div id="HpiSCSISoftwareInitiator:SettingsResult/definitions/SettingsResult/Messages[]/MessageID" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"SettingsResult/definitions/SettingsResult/Messages[]/Resolution"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">Instructions for resolving the issue that caused the error.</div>
+</div>
+
+<div id="HpiSCSISoftwareInitiator:SettingsResult/definitions/SettingsResult/Messages[]/Resolution" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"SettingsResult/definitions/SettingsResult/Messages[]/Severity"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">This is the severity of the errors.</div>
+</div>
+
+<div id="HpiSCSISoftwareInitiator:SettingsResult/definitions/SettingsResult/Messages[]/Severity" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"OK"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Warning"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"Critical"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SettingsResult/definitions/SettingsResult/Operation"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">Details about the results of applying the settings.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:SettingsResult/definitions/SettingsResult/Operation" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"SettingsApply"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SettingsResult/definitions/SettingsResult/Time"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">Time at which the settings were applied.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:SettingsResult/definitions/SettingsResult/Time" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/StructuredBootString"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">Identifies this iSCSI UEFI boot option within the server.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/StructuredBootString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/UEFIDevicePath"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">Standardized text representation of the UEFI device path for this boot option, in UTF-8 format.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/UEFIDevicePath" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIAuthenticationMethod"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The iSCSI connection authentication method.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIAuthenticationMethod" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"None"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"CHAP"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIBootAttemptInstance"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">Uniquely identifies this iSCSI boot attempt within iSCSIBootSources array. If set to zero, all other properties in the boot option object are ignored (which will delete an existing boot attempt).</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIBootAttemptInstance" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 0 to 4.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIBootAttemptName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">Human readable descriptive name for this iSCSI boot attempt configuration</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIBootAttemptName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIBootEnable"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">Enables or Disables iSCSI Boot for a selected iSCSI boot attempt.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIBootEnable" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"EnabledMpio"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIBootLUN"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The iSCSI boot target Logical Unit Number (LUN), if not obtained from DHCP. This value must follow the SAM-2 spec. E.g. 0001-1234-5678-9ABC. If the digit number is less then 5 characters, a dash character is not required. E.g. 0001. If the lun number is 12345, input 1234-5</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIBootLUN" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIChapSecret"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The password needed for CHAP authentication. This is applicable only when the Authentication Method is set to CHAP, and the CHAP Type is set to Mutual.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIChapSecret" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIChapType"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The CHAP authentication type. This is applicable only when the Authentication Method is set to CHAP.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIChapType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OneWay"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Mutual"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIChapUsername"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The password needed for CHAP authentication. This is applicable only when the Authentication Method is set to CHAP.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIChapUsername" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIConnectRetry"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The number of times to retry the iSCSI connection. Zero means no retries.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIConnectRetry" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 0 to 16.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIConnectTimeoutMS"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The iSCSI connection timeout value in milliseconds.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIConnectTimeoutMS" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 100 to 20000.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIInitiatorGateway"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The gateway address of the iSCSI Initiator, if not configured via DHCP. The address must be an IPv4 or IPv6 address, depending on the IP Address Type.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIInitiatorGateway" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIInitiatorInfoViaDHCP"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">If enabled, the iSCSI Initiator information is configured from DHCP. Otherwise, the iSCSI initiator information must be statically configured.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIInitiatorInfoViaDHCP" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIInitiatorIpAddress"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The IP Address of the iSCSI Initiator, if not configured via DHCP. The Initiator IP Address is always auto-assigned if IP address type is IPv6. The address must be an IPv4 or IPv6 address, depending on the IP Address Type.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIInitiatorIpAddress" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIInitiatorNetmask"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The subnet mask of the iSCSI Initiator, if not configured via DHCP. The address must be an IPv4.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIInitiatorNetmask" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIIpAddressType"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The iSCSI IP Address type. If set to Auto, IPv4 will be attempted first, followed by IPv6.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIIpAddressType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"IPv4"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"IPv6"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Auto"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSINicSource"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">A BIOS Attribute that describes this selected NIC instance. This must match one of the possible values listed in the iSCSINicSources array.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSINicSource" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIReverseChapSecret"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The password needed for reverse CHAP authentication (from the target to the initiator). This is applicable only when the Authentication Method is set to CHAP, and the CHAP Type is set to Mutual.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIReverseChapSecret" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSIReverseChapUsername"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">User Name for reverse CHAP authentication (from the target to the initiator). This is applicable only when the Authentication Method is set to CHAP, and the CHAP Type is set to Mutual.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSIReverseChapUsername" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSITargetInfoViaDHCP"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">If enabled, the iSCSI target information are configured from DHCP. Otherwise, the iSCSI target information must be statically configured.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSITargetInfoViaDHCP" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSITargetIpAddress"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The IP Address of the iSCSI Target, if not obtained from DHCP. The address must be an IPv4 or IPv6 address, depending on the IP Address Type.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSITargetIpAddress" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSITargetName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The worldwide unique iSCSI Qualified Name (IQN) of this iSCSI target. Only the IQN format is accepted. EUI format is not supported (for example, 'iqn.1991-05.com.microsoft:iscsitarget-iscsidisk-target').</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSITargetName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIBootSources[]/iSCSITargetTcpPort"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The iSCSI Target TCP Port number, if not obtained from DHCP.</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIBootSources[]/iSCSITargetTcpPort" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 0 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"iSCSIInitiatorName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiSCSISoftwareInitiator">HpiSCSISoftwareInitiator</a></p>
+<div class="PropertyDescription">The worldwide unique iSCSI Qualified Name (IQN) of this iSCSI Initiator. Only IQN format is accepted. EUI format is not supported (for example, 'iqn.1986-03.com.hp:init.sn-123456').</div>
+</div>
+<div id="HpiSCSISoftwareInitiator:iSCSIInitiatorName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h2 class="ResourceTypeName" id="LogEntry">
+"LogEntry" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Managers/{item}/LogServices/IEL/Entries/{item}">/rest/v1/Managers/{item}/LogServices/IEL/Entries/{item}</a>
+</p>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Systems/{item}/LogServices/IML/Entries/{item}">/rest/v1/Systems/{item}/LogServices/IML/Entries/{item}</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p></p>
+<div id="LogEntry" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="LogEntry">
+Resources of type "LogEntry" are members of a log entry parent collection. For the Integrated Management Log (IML) a client may create a Maintenance Note log entry by performing a POST of a JSON object to the parent log entry collection with the following format: {"EntryCode": "Maintenance", "Message":"text message here"}
+</div></p>
+<pre><code>&lt;/div&gt;
+</code></pre>
+<p><p>
+"LogEntry" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"Created"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogEntry">LogEntry</a></p>
+<div class="PropertyDescription">The date and time when the log entry was created, for example, 2014-04-15T00:38:00Z.</div>
+</div>
+<div id="LogEntry:Created" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"EntryType"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogEntry">LogEntry</a></p>
+<div class="PropertyDescription">The log entry type.</div>
+</div>
+<div id="LogEntry:EntryType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Oem"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Message"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogEntry">LogEntry</a></p>
+<div class="PropertyDescription">The log entry details.</div>
+</div>
+<div id="LogEntry:Message" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Number"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogEntry">LogEntry</a></p>
+<div class="PropertyDescription">The number of duplicate log entries, with the possible exception of timestamps, that are not in the collection.</div>
+</div>
+<div id="LogEntry:Number" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Class"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogEntry">LogEntry</a></p>
+<div class="PropertyDescription">The IML event class.</div>
+</div>
+<div id="LogEntry:Oem/Hp/Class" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Code"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogEntry">LogEntry</a></p>
+<div class="PropertyDescription">The IML event code.</div>
+</div>
+<div id="LogEntry:Oem/Hp/Code" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Repaired"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogEntry">LogEntry</a></p>
+<div class="PropertyDescription">The repaired status of the IML event.</div>
+</div>
+<div id="LogEntry:Oem/Hp/Repaired" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"Repaired": true}}}</div>
+<p>
+The property "Oem/Hp/Repaired" on resource type <a href="#LogEntry">LogEntry</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Updated"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogEntry">LogEntry</a></p>
+<div class="PropertyDescription">The date and time of the latest log entry update, for example, 2014-04-15T00:38:00Z.</div>
+</div>
+<div id="LogEntry:Oem/Hp/Updated" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"OemRecordFormat"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogEntry">LogEntry</a></p>
+<div class="PropertyDescription">The format of an OEM record.</div>
+</div>
+<div id="LogEntry:OemRecordFormat" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Hp-IML"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Hp-iLOEventLog"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"RecordId"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogEntry">LogEntry</a></p>
+<div class="PropertyDescription">The log entry ID.</div>
+</div>
+<div id="LogEntry:RecordId" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Severity"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogEntry">LogEntry</a></p>
+<div class="PropertyDescription">The log entry severity.</div>
+</div>
+<div id="LogEntry:Severity" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h2 class="ResourceTypeName" id="LogService">
+"LogService" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Managers/{item}/LogServices/IEL">/rest/v1/Managers/{item}/LogServices/IEL</a>
+</p>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Systems/{item}/LogServices/IML">/rest/v1/Systems/{item}/LogServices/IML</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p></p>
+<div id="LogService" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"LogService" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"MaxNumberOfRecords"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogService">LogService</a></p>
+<div class="PropertyDescription">The maximum number of log entries.</div>
+</div>
+<div id="LogService:MaxNumberOfRecords" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"OverWritePolicy"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#LogService">LogService</a></p>
+<div class="PropertyDescription">When the log is full, the overwrite policy is enforced.</div>
+</div>
+<div id="LogService:OverWritePolicy" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Unknown"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WrapsWhenFull"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NeverOverwrites"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h3 id="LogService:ClearLog" class="PropertyName">
+POST Action "ClearLog"
+</h3>
+<div class="PropertyDescription"/>
+<div id="LogService:ClearLog" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="LogService:ClearLog">
+<p class="style1">
+Clears the Integrated Management Log or iLO Event Log.
+</p>
+</div></p>
+<pre><code>&lt;/div&gt;
+</code></pre>
+<p><h4>Example</h4>
+<p>HTTP POST to resource with request JSON:</p>
+<div class="Code">
+{
+"Action": "ClearLog"}
+</div>
+<h2 class="ResourceTypeName" id="Manager">
+"Manager" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Managers/{item}">/rest/v1/Managers/{item}</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p>This is the schema definition for a manager. Examples of managers are BMCs, Enclosure Managers, Management Controllers and other subsystems assigned manageability functions.</p>
+<div id="Manager" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"Manager" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"CommandShell/Enabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Indicates if the Command Shell service is enabled for this manager.</div>
+</div>
+<div id="Manager:CommandShell/Enabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"CommandShell": {"Enabled": true}}</div>
+<p>
+The property "CommandShell/Enabled" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"CommandShell/MaxConcurrentSessions"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This is the maximum number of Command Shell sessions, regardless of protocol, that this manager supports.</div>
+</div>
+<div id="Manager:CommandShell/MaxConcurrentSessions" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"CommandShell/ServiceEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Indicates if the Command Shell service is enabled for this manager.</div>
+</div>
+<div id="Manager:CommandShell/ServiceEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"CommandShell": {"ServiceEnabled": true}}</div>
+<p>
+The property "CommandShell/ServiceEnabled" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Firmware/Current/VersionString"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This string represents the version of the firmware image.</div>
+</div>
+<div id="Manager:Firmware/Current/VersionString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"FirmwareVersion"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The firmware version of this Manager</div>
+</div>
+<div id="Manager:FirmwareVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"GraphicalConsole/Enabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Indicates if the Graphical Console service is enabled for this manager.</div>
+</div>
+<div id="Manager:GraphicalConsole/Enabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"GraphicalConsole": {"Enabled": true}}</div>
+<p>
+The property "GraphicalConsole/Enabled" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"GraphicalConsole/MaxConcurrentSessions"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Indicates the maximum number of Graphical Console sessions, regardless of protocol, this manager supports.</div>
+</div>
+<div id="Manager:GraphicalConsole/MaxConcurrentSessions" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"GraphicalConsole/ServiceEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Indicates if the Command Shell service is enabled for this manager.</div>
+</div>
+<div id="Manager:GraphicalConsole/ServiceEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"GraphicalConsole": {"ServiceEnabled": true}}</div>
+<p>
+The property "GraphicalConsole/ServiceEnabled" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"ManagerType"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This property is the manager type for this resource.</div>
+</div>
+<div id="Manager:ManagerType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ManagementController"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"EnclosureManager"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"BMC"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Model"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Model name of the manager.</div>
+</div>
+<div id="Manager:Model" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/ClearRestApiStatus"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Status of external provider data in NVRAM.</div>
+</div>
+<div id="Manager:Oem/Hp/ClearRestApiStatus" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"DataPresent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"DataCleared"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/FederationConfig/IPv6MulticastScope"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The IPv6 network scope of multicast announcements.</div>
+</div>
+<div id="Manager:Oem/Hp/FederationConfig/IPv6MulticastScope" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Link"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Site"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Organization"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"FederationConfig": {"IPv6MulticastScope": "Site"}}}}</div>
+<p>
+The property "Oem/Hp/FederationConfig/IPv6MulticastScope" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/FederationConfig/MulticastAnnouncementInterval"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The frequency in Seconds at which the iLO system announces itself on the network. A value of 0 disables multicast announcments.</div>
+</div>
+<div id="Manager:Oem/Hp/FederationConfig/MulticastAnnouncementInterval" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 0 to 1800.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"FederationConfig": {"MulticastAnnouncementInterval": &lt;integer-value&gt;}}}}</div>
+<p>
+The property "Oem/Hp/FederationConfig/MulticastAnnouncementInterval" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/FederationConfig/MulticastDiscovery"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Enables or Disables Multicast Discovery for the local iLO system.</div>
+</div>
+<div id="Manager:Oem/Hp/FederationConfig/MulticastDiscovery" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"FederationConfig": {"MulticastDiscovery": "Disabled"}}}}</div>
+<p>
+The property "Oem/Hp/FederationConfig/MulticastDiscovery" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/FederationConfig/MulticastTimeToLive"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The maximum number of switches a multicast announcement will traverse before being discarded.</div>
+</div>
+<div id="Manager:Oem/Hp/FederationConfig/MulticastTimeToLive" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"FederationConfig": {"MulticastTimeToLive": &lt;integer-value&gt;}}}}</div>
+<p>
+The property "Oem/Hp/FederationConfig/MulticastTimeToLive" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/FederationConfig/iLOFederationManagement"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Enables or Disables iLO Federation features for the local iLO system.</div>
+</div>
+<div id="Manager:Oem/Hp/FederationConfig/iLOFederationManagement" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"FederationConfig": {"iLOFederationManagement": "Disabled"}}}}</div>
+<p>
+The property "Oem/Hp/FederationConfig/iLOFederationManagement" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Backup/BuildNumber"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build number of the firmware.</div>
+</div>
+<div id="Manager:Oem/Hp/Firmware/Backup/BuildNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Backup/BuildNumberString"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The string version of the build number of the firmware.</div>
+</div>
+<div id="Manager:Oem/Hp/Firmware/Backup/BuildNumberString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Backup/Date"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build date of the firmware.</div>
+</div>
+<div id="Manager:Oem/Hp/Firmware/Backup/Date" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Backup/DebugBuild"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">True if the firmware is a debug build; False if it is not.</div>
+</div>
+<div id="Manager:Oem/Hp/Firmware/Backup/DebugBuild" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Backup/Family"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The family of the firmware.</div>
+</div>
+<div id="Manager:Oem/Hp/Firmware/Backup/Family" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Backup/MajorVersion"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The major version of the firmware.</div>
+</div>
+<div id="Manager:Oem/Hp/Firmware/Backup/MajorVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Backup/MinorVersion"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The minor version of the firmware.</div>
+</div>
+<div id="Manager:Oem/Hp/Firmware/Backup/MinorVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Backup/Time"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build time of the firmware.</div>
+</div>
+<div id="Manager:Oem/Hp/Firmware/Backup/Time" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Backup/VersionString"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The version string of the firmware. This value might be null if VersionString is unavailable.</div>
+</div>
+<div id="Manager:Oem/Hp/Firmware/Backup/VersionString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Bootblock/BuildNumber"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build number of the firmware.</div>
+</div>
+<div id="Manager:Oem/Hp/Firmware/Bootblock/BuildNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Bootblock/BuildNumberString"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The string version of the build number of the firmware.</div>
+</div>
+<div id="Manager:Oem/Hp/Firmware/Bootblock/BuildNumberString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div></p>
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Bootblock/Date"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build date of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Bootblock/Date" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Bootblock/DebugBuild"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">True if the firmware is a debug build; False if it is not.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Bootblock/DebugBuild" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Bootblock/Family"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The family of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Bootblock/Family" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Bootblock/MajorVersion"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The major version of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Bootblock/MajorVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Bootblock/MinorVersion"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The minor version of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Bootblock/MinorVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Bootblock/Time"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build time of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Bootblock/Time" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Bootblock/VersionString"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The version string of the firmware. This value might be null if VersionString is unavailable.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Bootblock/VersionString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Current/BuildNumber"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build number of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Current/BuildNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Current/BuildNumberString"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The string version of the build number of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Current/BuildNumberString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Current/Date"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build date of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Current/Date" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Current/DebugBuild"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">True if the firmware is a debug build; False if it is not.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Current/DebugBuild" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Current/Family"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The family of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Current/Family" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Current/MajorVersion"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The major version of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Current/MajorVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Current/MinorVersion"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The minor version of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Current/MinorVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Current/Time"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build time of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Current/Time" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Current/VersionString"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The version string of the firmware. This value might be null if VersionString is unavailable.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Current/VersionString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Pending/BuildNumber"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build number of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Pending/BuildNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Pending/BuildNumberString"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The string version of the build number of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Pending/BuildNumberString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Pending/Date"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build date of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Pending/Date" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Pending/DebugBuild"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">True if the firmware is a debug build; False if it is not.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Pending/DebugBuild" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Pending/Family"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The family of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Pending/Family" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Pending/MajorVersion"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The major version of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Pending/MajorVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Pending/MinorVersion"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The minor version of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Pending/MinorVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Pending/Time"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build time of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Pending/Time" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/Pending/VersionString"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The version string of the firmware. This value might be null if VersionString is unavailable.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/Pending/VersionString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/definitions/HpFWVersion/BuildNumber"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build number of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/definitions/HpFWVersion/BuildNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/definitions/HpFWVersion/BuildNumberString"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The string version of the build number of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/definitions/HpFWVersion/BuildNumberString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/definitions/HpFWVersion/Date"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build date of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/definitions/HpFWVersion/Date" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/definitions/HpFWVersion/DebugBuild"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">True if the firmware is a debug build; False if it is not.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/definitions/HpFWVersion/DebugBuild" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/definitions/HpFWVersion/Family"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The family of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/definitions/HpFWVersion/Family" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/definitions/HpFWVersion/MajorVersion"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The major version of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/definitions/HpFWVersion/MajorVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/definitions/HpFWVersion/MinorVersion"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The minor version of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/definitions/HpFWVersion/MinorVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/definitions/HpFWVersion/Time"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The build time of the firmware.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/definitions/HpFWVersion/Time" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/Firmware/definitions/HpFWVersion/VersionString"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The version string of the firmware. This value might be null if VersionString is unavailable.</div>
+</div>
+
+<div id="Manager:Oem/Hp/Firmware/definitions/HpFWVersion/VersionString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/License/LicenseKey"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The installed license key.</div>
+</div>
+
+<div id="Manager:Oem/Hp/License/LicenseKey" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/License/LicenseString"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Describes the type of license installed on management processor.</div>
+</div>
+
+<div id="Manager:Oem/Hp/License/LicenseString" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/License/LicenseType"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Indicates whether the license is Perpetual or Evaluation.</div>
+</div>
+
+<div id="Manager:Oem/Hp/License/LicenseType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/RequiredLoginForiLORBSU"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Determines whether a user-credential prompt is displayed when a user accesses the iLO RBSU or the iLO 4 Configuration Utility. The following settings are valid: Enabled-A login dialog box opens when a user accesses the iLO RBSU or the iLO 4 Configuration Utility. Disabled (default)-No login is required when a user accesses the iLO RBSU or the iLO 4 Configuration Utility.</div>
+</div>
+
+<div id="Manager:Oem/Hp/RequiredLoginForiLORBSU" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"RequiredLoginForiLORBSU": true}}}</div>
+<p>
+The property "Oem/Hp/RequiredLoginForiLORBSU" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/SerialCLISpeed"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Serial command line interface speed in bits/second.</div>
+</div>
+
+<div id="Manager:Oem/Hp/SerialCLISpeed" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"SerialCLISpeed": &lt;integer-value&gt;}}}</div>
+<p>
+The property "Oem/Hp/SerialCLISpeed" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+
+<h3 class="PropertyName">
+"Oem/Hp/SerialCLIStatus"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Status of serial command line interface.</div>
+</div>
+
+<div id="Manager:Oem/Hp/SerialCLIStatus" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"Disabled"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"EnabledNoAuth"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"EnabledAuthReq"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"SerialCLIStatus": "EnabledNoAuth"}}}</div>
+<p>
+The property "Oem/Hp/SerialCLIStatus" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/VSPLogDownloadEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This property enables or disables download of Virtual Serial Port (VSP) log.</div>
+</div>
+<div id="Manager:Oem/Hp/VSPLogDownloadEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 --></p>
