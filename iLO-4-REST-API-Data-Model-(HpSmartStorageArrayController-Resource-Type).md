@@ -8890,3 +8890,5988 @@ Boolean ('true' or 'false')
 </div>
 <div>
 <!-- tag5 --></p>
+<h4>HTTP Operations</h4>
+
+<p><table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"VSPLogDownloadEnabled": true}}}</div>
+<p>
+The property "Oem/Hp/VSPLogDownloadEnabled" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/iLOFunctionalityRequired"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">iLO is required and can't be disabled on this platform (usually blades).</div>
+</div>
+<div id="Manager:Oem/Hp/iLOFunctionalityRequired" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/iLORBSUEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Enables or disables the iLO RBSU or the iLO 4 Configuration Utility. The following settings are valid: Enabled (default)-On servers that support the iLO RBSU, pressing F8 during POST starts the iLO RBSU. On servers that support UEFI, the iLO 4 Configuration Utility is available when you access the UEFI System Utilities. Disabled-On servers that support the iLO RBSU, pressing F8 during POST will not start the iLO RBSU. On servers that support UEFI, the iLO 4 Configuration Utility is not available when you access the UEFI System Utilities.</div>
+</div>
+<div id="Manager:Oem/Hp/iLORBSUEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"iLORBSUEnabled": true}}}</div>
+<p>
+The property "Oem/Hp/iLORBSUEnabled" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/iLOSelfTestResults[]/Notes"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Additional Information (if any) about the Self Test.</div>
+</div>
+<div id="Manager:Oem/Hp/iLOSelfTestResults[]/Notes" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/iLOSelfTestResults[]/SelfTestName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">iLO Self Test Name.</div>
+</div>
+<div id="Manager:Oem/Hp/iLOSelfTestResults[]/SelfTestName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"CryptographicHardware"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Memory"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WebServerCryptography"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"MiscCryptography"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"UART"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NVRAMInterface"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NVRAMData"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NIC"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"EmbeddedFlash/SDCard"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"StaticRAM"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"EEPROM"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"I2C"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"BootBlock"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ThreadInit"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Infrastructure"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"HostRom"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"SupportedHost"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"EEPROMContent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PowerManagementController"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"CPLDPAL0"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"CPLDPAL1"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"CPLDPAL2"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"CPLDPAL3"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"CPLDPAL4"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"CPLDPAL5"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/iLOSelfTestResults[]/Status"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Status of the Self Test.</div>
+</div>
+<div id="Manager:Oem/Hp/iLOSelfTestResults[]/Status" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NA"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Informational"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Degraded"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/links/FederationDispatch/extref"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The URI of an external resource.</div>
+</div>
+<div id="Manager:Oem/Hp/links/FederationDispatch/extref" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/links/VSPLogLocation/extref"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">The URI of an external resource.</div>
+</div>
+<div id="Manager:Oem/Hp/links/VSPLogLocation/extref" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Redundancy/MaxNumSupported"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This is the maximum number of members allowable for this particular managers redundancy, including this manager.</div>
+</div>
+<div id="Manager:Redundancy/MaxNumSupported" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Redundancy/MemberId"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This is the identifier for the member within the collection.</div>
+</div>
+<div id="Manager:Redundancy/MemberId" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Redundancy/MinNumNeeded"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This is the minumum number of managers needed for this manager to be redundant.</div>
+</div>
+<div id="Manager:Redundancy/MinNumNeeded" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Redundancy/Mode"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This is the redundancy mode of the group.</div>
+</div>
+<div id="Manager:Redundancy/Mode" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Failover"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"N+1"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"LoadBalanced"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Sparing"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"LimitedSparing"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Redundancy/Status/Health"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
+</div>
+<div id="Manager:Redundancy/Status/Health" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Redundancy/Status/HealthRollUp"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+</div>
+<div id="Manager:Redundancy/Status/HealthRollUp" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Redundancy/Status/HealthRollup"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+</div>
+<div id="Manager:Redundancy/Status/HealthRollup" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Redundancy/Status/State"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
+</div>
+<div id="Manager:Redundancy/Status/State" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Offline"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"InTest"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Starting"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Absent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SerialConsole/Enabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Indicates if the Serial Console service is enabled for this manager.</div>
+</div>
+<div id="Manager:SerialConsole/Enabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SerialConsole": {"Enabled": true}}</div>
+<p>
+The property "SerialConsole/Enabled" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SerialConsole/MaxConcurrentSessions"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This is the maximum number of Serial Console sessions, regardless of protocol, that this manager supports.</div>
+</div>
+<div id="Manager:SerialConsole/MaxConcurrentSessions" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SerialConsole/ServiceEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">Indicates if the Command Shell service is enabled for this manager.</div>
+</div>
+<div id="Manager:SerialConsole/ServiceEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SerialConsole": {"ServiceEnabled": true}}</div>
+<p>
+The property "SerialConsole/ServiceEnabled" on resource type <a href="#Manager">Manager</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Status/Health"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
+</div>
+<div id="Manager:Status/Health" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Status/HealthRollUp"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+</div>
+<div id="Manager:Status/HealthRollUp" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Status/HealthRollup"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+</div>
+<div id="Manager:Status/HealthRollup" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Status/State"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
+</div>
+<div id="Manager:Status/State" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Offline"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"InTest"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Starting"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Absent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UUID"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Manager">Manager</a></p>
+<div class="PropertyDescription">This is a universally unique identifier that software (for example, HP SIM) uses to uniquely identify this manager. The UUID is assigned when the system is manufactured.</div>
+</div>
+<div id="Manager:UUID" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h3 id="Manager:Reset" class="PropertyName">
+POST Action "Reset"
+</h3>
+<div class="PropertyDescription"/>
+<div id="Manager:Reset" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Manager:Reset">
+<p class="style1">
+Resets iLO 4. iLO 4 will be unresponsive during the reset process and the client should expect to wait for up to a minute for functionality to be restored.
+</p>
+</div>
+</div>
+<h4>Example</h4>
+<p>HTTP POST to resource with request JSON:</p>
+<div class="Code">
+{
+"Action": "Reset"}
+</div>
+<h3 id="Manager:ClearRestApiState" class="PropertyName">
+POST Action "ClearRestApiState"
+</h3>
+<div class="PropertyDescription">Clears the persistent state of the REST API. Some portions of the API may not be available until after the server reboots.</div>
+<div id="Manager:ClearRestApiState" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<h4 class="PropertyName">
+Parameter "Target"
+</h4>
+<p>
+"Target" must be one of the following value(s):
+</p>
+<table>
+<tr>
+<td class="EnumValue">
+"/Oem/Hp"
+</td>
+</tr>
+</table>
+<h4>Example</h4>
+<p>HTTP POST to resource with request JSON:</p>
+<div class="Code">
+{
+"Action": "ClearRestApiState", 
+"Target": "/Oem/Hp"}
+</div>
+<h3 id="Manager:iLOFunctionality" class="PropertyName">
+POST Action "iLOFunctionality"
+</h3>
+<div class="PropertyDescription">Specifies whether iLO functionality is available. The following settings are valid: Enabled (default)-The iLO network is available and communications with operating system drivers are active. Disabled-The iLO network and communications with operating system drivers are terminated when iLO Functionality is disabled. For ProLiant Gen8 servers only: To re-enable iLO functionality, disable iLO security with the system maintenance switch, and then use the iLO RBSU to set iLO Functionality to Enabled. For more information about using the system maintenance switch, see the Maintenance and Service Guide for your server model. For ProLiant Gen9 servers only: To re-enable iLO functionality, use the iLO 4 Configuration Utility (in the UEFI System Utilities) to set iLO Functionality to Enabled. For more information see the HP UEFI System Utilities User Guide. The action resets/reboots the manager. iLO functionality cannot be disabled on server blades.</div>
+<div id="Manager:iLOFunctionality" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Manager:iLOFunctionality">
+<p class="style1">
+<em>The "iLOFunctionality" action disables iLO 4's accessibility via the network and resets iLO 4. This should be used with caution as it will render iLO unable to respond to further network operations (including REST operations) until iLO 4 is re-enabled using the RBSU menu.</em>
+</p>
+</div>
+</div>
+<h4 class="PropertyName">
+Parameter "Target"
+</h4>
+<p>
+"Target" must be one of the following value(s):
+</p>
+<table>
+<tr>
+<td class="EnumValue">
+"/Oem/Hp"
+</td>
+</tr>
+</table>
+<h4>Example</h4>
+<p>HTTP POST to resource with request JSON:</p>
+<div class="Code">
+{
+"Action": "iLOFunctionality", 
+"Target": "/Oem/Hp"}
+</div>
+<h3 id="Manager:ResetToFactoryDefaults" class="PropertyName">
+POST Action "ResetToFactoryDefaults"
+</h3>
+<div class="PropertyDescription">Resets the iLO to Factory Defaults.</div>
+<div id="Manager:ResetToFactoryDefaults" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Manager:ResetToFactoryDefaults">
+<p class="style1">
+ResetToFactoryDefaults performs the following:
+</p><ul>
+<li>Removes Language Packs</li>
+<li>Erases all customized settings</li>
+<li>Removes user accounts and restores iLO 4's default username and password</li>
+<li>Removes all certificates and user licenses</li>
+<li>Restores iLO 4 network settings to defaults</li>
+<li>Clears event logs</li>
+<li>Resets iLO 4 upon completion</li>
+</ul></p>
+<pre><code>&lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+<p><h4 class="PropertyName">
+Parameter "Target"
+</h4>
+<p>
+"Target" must be one of the following value(s):
+</p>
+<table>
+<tr>
+<td class="EnumValue">
+"/Oem/Hp"
+</td>
+</tr>
+</table>
+<h4 class="PropertyName">
+Parameter "ResetType"
+</h4>
+<p>
+"ResetType" must be one of the following value(s):
+</p>
+<table>
+<tr>
+<td class="EnumValue">
+"Default"
+</td>
+</tr>
+<tr>
+<td class="EnumValue">Reset iLO to defaults, clear logs and reboot iLO.</td>
+</tr>
+</table>
+<h4>Example</h4>
+<p>HTTP POST to resource with request JSON:</p>
+<div class="Code">
+{
+"Action": "ResetToFactoryDefaults", 
+"Target": "/Oem/Hp", 
+"ResetType": "Default"}
+</div>
+<h2 class="ResourceTypeName" id="ManagerAccount">
+"ManagerAccount" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/AccountService/Accounts/{item}">/rest/v1/AccountService/Accounts/{item}</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p></p>
+<div id="ManagerAccount" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"ManagerAccount" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"Oem/Hp/LoginName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+<div class="PropertyDescription">Descriptive login name that helps to easily identify the owner of each user name. The login name does not have to be the same as the user name and must use printable characters. The maximum length for a user name is 39 characters.</div>
+</div>
+<div id="ManagerAccount:Oem/Hp/LoginName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"LoginName": "&lt;string-value&gt;"}}}</div>
+<p>
+The property "Oem/Hp/LoginName" on resource type <a href="#ManagerAccount">ManagerAccount</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/LoginPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+<div class="PropertyDescription">This privilege enables a user to log in to management processor. All local accounts have the login privilege. This privilege is added automatically if it is not specified.</div>
+</div>
+<div id="ManagerAccount:Oem/Hp/Privileges/LoginPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"Privileges": {"LoginPriv": true}}}}</div>
+<p>
+The property "Oem/Hp/Privileges/LoginPriv" on resource type <a href="#ManagerAccount">ManagerAccount</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/RemoteConsolePriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+<div class="PropertyDescription">This privilege enables a user to remotely access the host system Remote Console, including video, keyboard, and mouse control.</div>
+</div>
+<div id="ManagerAccount:Oem/Hp/Privileges/RemoteConsolePriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"Privileges": {"RemoteConsolePriv": true}}}}</div>
+<p>
+The property "Oem/Hp/Privileges/RemoteConsolePriv" on resource type <a href="#ManagerAccount">ManagerAccount</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/UserConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+<div class="PropertyDescription">This privilege enables a user to add, edit, and delete local management processor user accounts. A user with this privilege can change privileges for all users.</div>
+</div>
+<div id="ManagerAccount:Oem/Hp/Privileges/UserConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"Privileges": {"UserConfigPriv": true}}}}</div>
+<p>
+The property "Oem/Hp/Privileges/UserConfigPriv" on resource type <a href="#ManagerAccount">ManagerAccount</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/VirtualMediaPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+<div class="PropertyDescription">This privilege enables a user to use the Virtual Media feature on the host system.</div>
+</div>
+<div id="ManagerAccount:Oem/Hp/Privileges/VirtualMediaPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"Privileges": {"VirtualMediaPriv": true}}}}</div>
+<p>
+The property "Oem/Hp/Privileges/VirtualMediaPriv" on resource type <a href="#ManagerAccount">ManagerAccount</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/VirtualPowerAndResetPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+<div class="PropertyDescription">This privilege enables a user to power-cycle or reset the host system. These activities interrupt system availability. A user with this privilege can diagnose the system by using the Generate NMI to System button.</div>
+</div>
+<div id="ManagerAccount:Oem/Hp/Privileges/VirtualPowerAndResetPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"Privileges": {"VirtualPowerAndResetPriv": true}}}}</div>
+<p>
+The property "Oem/Hp/Privileges/VirtualPowerAndResetPriv" on resource type <a href="#ManagerAccount">ManagerAccount</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/iLOConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+<div class="PropertyDescription">This privilege enables a user to configure most management processor settings, including security settings, and to remotely update the management processor firmware. This privilege does not enable local user account administration.</div>
+</div>
+<div id="ManagerAccount:Oem/Hp/Privileges/iLOConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"Privileges": {"iLOConfigPriv": true}}}}</div>
+<p>
+The property "Oem/Hp/Privileges/iLOConfigPriv" on resource type <a href="#ManagerAccount">ManagerAccount</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Password"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+<div class="PropertyDescription">The password used to log in to the management processor. The maximum length for a password is 39 characters. The minimum length for a password is specified in the MinPasswordLength property of the AccountService schema.</div>
+</div>
+<div id="ManagerAccount:Password" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Password": "&lt;string-value&gt;"}</div>
+<p>
+The property "Password" on resource type <a href="#ManagerAccount">ManagerAccount</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"UserName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+<div class="PropertyDescription">The name used to log in to the management processor. The user name does not have to be the same as the login name. The maximum length for the user name is 39 characters. The user name must use printable characters.</div>
+</div>
+<div id="ManagerAccount:UserName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"UserName": "&lt;string-value&gt;"}</div>
+<p>
+The property "UserName" on resource type <a href="#ManagerAccount">ManagerAccount</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<div></div>
+<h2 class="ResourceTypeName" id="ManagerNetworkService">
+"ManagerNetworkService" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Managers/{item}/NetworkService">/rest/v1/Managers/{item}/NetworkService</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p>This resource is used to obtain or modify the network services managed by this manager.</p>
+<div id="ManagerNetworkService" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="ManagerNetworkService">
+<p class="style1">
+<em><i>iLO 4 automatically resets when the following properties are PATCHed:</i></em>
+</p>
+<ul>
+<li>"HTTP/Port"</li>
+<li>"HTTPS/Port"</li>
+<li>"SSH/Enabled"</li>
+<li>"SSH/Port"</li>
+</ul>
+<p>
+Client software should PATCH these properties together in one PATCH operation at
+a time where an iLO reset is best accomodated.
+</p>
+<p class="style1">
+<em><i>iLO 4 responds with "ResetRequired" when the following properties are PATCHed:</i></em>
+</p>
+<ul>
+<li>"VirtualMedia/Port"</li>
+<li>"KVMIP/Port"</li>
+<li>"SNMP/Enabled"</li>
+<li>"SNMP/Port"</li>
+<li>"Oem/Hp/SNMPTrapPort"</li>
+<li>"HostName"</li>
+</ul>
+<p>
+Client software must reset iLO 4 for these changes to take effect.
+</p>
+</div>
+</div>
+<p>
+"ManagerNetworkService" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"FQDN"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The fully-qualified domain name of the manager that is obtained by DNS and includes the host name and top-level domain name.</div>
+</div>
+<div id="ManagerNetworkService:FQDN" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"HTTP/Enabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether HTTP is enabled or disabled.</div>
+</div>
+<div id="ManagerNetworkService:HTTP/Enabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"HTTP/Port"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The HTTP port number. NOTE: When this field is modified, the Manager will reset automatically.</div>
+</div>
+<div id="ManagerNetworkService:HTTP/Port" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="ManagerNetworkService:HTTP/Port">
+<p class="style1">
+<em><i>iLO 4 automatically resets when this property is PATCHed.</i></em>&#160;&#160;
+Client software should PATCH this property together with other properties that cause
+an iLO reset as the last operation before iLO becomes unavailable for a few seconds
+as it reboots. A new session must be created after iLO resets.
+</p>
+</div>
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 1 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"HTTP": {"Port": &lt;integer-value&gt;}}</div>
+<p>
+The property "HTTP/Port" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"HTTPS/Enabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether HTTPS/SSL is enabled or disabled.</div>
+</div>
+<div id="ManagerNetworkService:HTTPS/Enabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"HTTPS/Port"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The HTTPS/SSL port number. NOTE: When this field is modified, the Manager will reset automatically.</div>
+</div>
+<div id="ManagerNetworkService:HTTPS/Port" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="ManagerNetworkService:HTTPS/Port">
+<p class="style1">
+<em><i>iLO 4 automatically resets when this property is PATCHed.</i></em>&#160;&#160;
+Client software should PATCH this property together with other properties that cause
+an iLO reset as the last operation before iLO becomes unavailable for a few seconds
+as it reboots. A new session must be created after iLO resets.
+</p>
+</div>
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 1 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 --></p>
+<h4>HTTP Operations</h4>
+
+<p><table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"HTTPS": {"Port": &lt;integer-value&gt;}}</div>
+<p>
+The property "HTTPS/Port" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"HostName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The host name of the manager that is obtained by DNS and does not include any domain information.</div>
+</div>
+<div id="ManagerNetworkService:HostName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"HostName": "&lt;string-value&gt;"}</div>
+<p>
+The property "HostName" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"IPMI/Enabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether IPMI over LAN is enabled for the manager.</div>
+</div>
+<div id="ManagerNetworkService:IPMI/Enabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"IPMI": {"Enabled": true}}</div>
+<p>
+The property "IPMI/Enabled" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"IPMI/Port"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The IPMI over LAN port number.</div>
+</div>
+<div id="ManagerNetworkService:IPMI/Port" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 1 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"KVMIP/Enabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether KVM-IP is enabled for the manager.</div>
+</div>
+<div id="ManagerNetworkService:KVMIP/Enabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"KVMIP/Port"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The KVM-IP port number.</div>
+</div>
+<div id="ManagerNetworkService:KVMIP/Port" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 1 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"KVMIP": {"Port": &lt;integer-value&gt;}}</div>
+<p>
+The property "KVMIP/Port" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/AlertMailEmail"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The destination email address for email alerts.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/AlertMailEmail" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"AlertMailEmail": "&lt;string-value&gt;"}}}</div>
+<p>
+The property "Oem/Hp/AlertMailEmail" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/AlertMailEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether AlertMail is enabled. This can be enabled only when the properties AlertMailEmail, AlertMailSenderDomain and AlertMailSMTPServer are set or not empty.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/AlertMailEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"AlertMailEnabled": true}}}</div>
+<p>
+The property "Oem/Hp/AlertMailEnabled" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/AlertMailSMTPPort"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The SMTP server port number.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/AlertMailSMTPPort" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 1 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"AlertMailSMTPPort": &lt;integer-value&gt;}}}</div>
+<p>
+The property "Oem/Hp/AlertMailSMTPPort" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/AlertMailSMTPServer"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The IP address or DNS name of the SMTP server or the Mail Submission Agent (MSA).</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/AlertMailSMTPServer" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"AlertMailSMTPServer": "&lt;string-value&gt;"}}}</div>
+<p>
+The property "Oem/Hp/AlertMailSMTPServer" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/AlertMailSenderDomain"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The domain name for the sender email address.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/AlertMailSenderDomain" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"AlertMailSenderDomain": "&lt;string-value&gt;"}}}</div>
+<p>
+The property "Oem/Hp/AlertMailSenderDomain" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/ConfigurationSettings"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">State of the currently displayed configuration settings.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/ConfigurationSettings" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Current"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"SomePendingReset"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/EnforceAES3DESEncryption"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether AES/3DES encryption is enforced for the management processor. When enabled, the management processor accepts only those connections that use AES or 3DES ciphers. The management processor will automatically reset when this field is modified.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/EnforceAES3DESEncryption" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"EnforceAES3DESEncryption": true}}}</div>
+<p>
+The property "Oem/Hp/EnforceAES3DESEncryption" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/FederationEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether management processor federation management is enabled or disabled.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/FederationEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"FederationEnabled": true}}}</div>
+<p>
+The property "Oem/Hp/FederationEnabled" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/FederationSupported"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether management processor federation is supported.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/FederationSupported" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/HPSystemManagementHomepageAddress"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The IP address or FQDN of the HP System Management Homepage (HP SMH) server.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/HPSystemManagementHomepageAddress" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"HPSystemManagementHomepageAddress": "&lt;string-value&gt;"}}}</div>
+<p>
+The property "Oem/Hp/HPSystemManagementHomepageAddress" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/RemoteSyslogEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether Remote Syslog is enabled. When enabled, management processor sends notification messages to the specified Syslog server. This can be enabled only when the property RemoteSyslogServer is set or not empty.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/RemoteSyslogEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"RemoteSyslogEnabled": true}}}</div>
+<p>
+The property "Oem/Hp/RemoteSyslogEnabled" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/RemoteSyslogPort"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The port number through which the Syslog server is listening.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/RemoteSyslogPort" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 1 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"RemoteSyslogPort": &lt;integer-value&gt;}}}</div>
+<p>
+The property "Oem/Hp/RemoteSyslogPort" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/RemoteSyslogServer"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The IP address, FQDN, IPv6 name, or short name of the server running the Syslog service.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/RemoteSyslogServer" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"RemoteSyslogServer": "&lt;string-value&gt;"}}}</div>
+<p>
+The property "Oem/Hp/RemoteSyslogServer" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/SNMPTrapPort"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The SNMP trap port number.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/SNMPTrapPort" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 1 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"SNMPTrapPort": &lt;integer-value&gt;}}}</div>
+<p>
+The property "Oem/Hp/SNMPTrapPort" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/SerialOverLanLogging"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether Serial Over LAN (SOL) or Virtual Serial Port (VSP) logging is enabled.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/SerialOverLanLogging" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"SerialOverLanLogging": true}}}</div>
+<p>
+The property "Oem/Hp/SerialOverLanLogging" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/XMLResponseEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Determines whether management processor responds to anonymous XML discovery requests.</div>
+</div>
+<div id="ManagerNetworkService:Oem/Hp/XMLResponseEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"XMLResponseEnabled": true}}}</div>
+<p>
+The property "Oem/Hp/XMLResponseEnabled" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SNMP/Enabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether SNMP is enabled for the manager.</div>
+</div>
+<div id="ManagerNetworkService:SNMP/Enabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SNMP": {"Enabled": true}}</div>
+<p>
+The property "SNMP/Enabled" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SNMP/Port"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The SNMP port number.</div>
+</div>
+<div id="ManagerNetworkService:SNMP/Port" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 1 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SNMP": {"Port": &lt;integer-value&gt;}}</div>
+<p>
+The property "SNMP/Port" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSDP/Enabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether SSDP is enabled for the manager.</div>
+</div>
+<div id="ManagerNetworkService:SSDP/Enabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSDP": {"Enabled": true}}</div>
+<p>
+The property "SSDP/Enabled" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSDP/NotifyIPv6Scope"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The scope for IPv6 Notify messages for SSDP.</div>
+</div>
+<div id="ManagerNetworkService:SSDP/NotifyIPv6Scope" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Link"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Site"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Organization"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSDP": {"NotifyIPv6Scope": "Site"}}</div>
+<p>
+The property "SSDP/NotifyIPv6Scope" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSDP/NotifyMulticastIntervalSeconds"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates how often multicast is performed for SSDP.</div>
+</div>
+<div id="ManagerNetworkService:SSDP/NotifyMulticastIntervalSeconds" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSDP": {"NotifyMulticastIntervalSeconds": &lt;integer-value&gt;}}</div>
+<p>
+The property "SSDP/NotifyMulticastIntervalSeconds" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSDP/NotifyTTL"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The Time to Live (TTL) hop count for SSDP Notify messages.</div>
+</div>
+<div id="ManagerNetworkService:SSDP/NotifyTTL" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 1.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSDP": {"NotifyTTL": &lt;integer-value&gt;}}</div>
+<p>
+The property "SSDP/NotifyTTL" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSDP/Port"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The SSDP port number.</div>
+</div>
+<div id="ManagerNetworkService:SSDP/Port" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 1 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"SSH/Enabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether SSH is enabled for the manager. NOTE: When this field is modified, the Manager will reset automatically.</div>
+</div>
+<div id="ManagerNetworkService:SSH/Enabled" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="ManagerNetworkService:SSH/Enabled">
+<p class="style1">
+<em><i>iLO 4 automatically resets when this property is PATCHed.</i></em>&#160;&#160;
+Client software should PATCH this property together with other properties that cause
+an iLO reset as the last operation before iLO becomes unavailable for a few seconds
+as it reboots. A new session must be created after iLO resets.
+</p>
+</div>
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSH": {"Enabled": true}}</div>
+<p>
+The property "SSH/Enabled" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SSH/Port"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The SSH port number. NOTE: When this field is modified, the Manager will reset automatically.</div>
+</div>
+<div id="ManagerNetworkService:SSH/Port" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="ManagerNetworkService:SSH/Port">
+<p class="style1">
+<em><i>iLO 4 automatically resets when this property is PATCHed.</i></em>&#160;&#160;
+Client software should PATCH this property together with other properties that cause
+an iLO reset as the last operation before iLO becomes unavailable for a few seconds
+as it reboots. A new session must be created after iLO resets.
+</p>
+</div></p>
+<pre><code>&lt;/div&gt;
+</code></pre>
+<p><p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 1 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SSH": {"Port": &lt;integer-value&gt;}}</div>
+<p>
+The property "SSH/Port" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"SessionTimeoutMinutes"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The session timeout (minutes). A zero value indicates infinite timeout.</div>
+</div>
+<div id="ManagerNetworkService:SessionTimeoutMinutes" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"SessionTimeoutMinutes": &lt;integer-value&gt;}</div>
+<p>
+The property "SessionTimeoutMinutes" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Status/Health"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates the health state of this resource without considering its dependent resources.</div>
+</div>
+<div id="ManagerNetworkService:Status/Health" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Status/HealthRollUp"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates the overall health state of this resource and its dependent resources.</div>
+</div>
+<div id="ManagerNetworkService:Status/HealthRollUp" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Status/State"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates the known state of this resource (for example, if the resource is enabled). Enabled indicates that the resource is available. Disabled indicates that the resource has been made unavailable intentionally, but it can be enabled. Offline indicates that the resource is unavailable intentionally and requires action to be made available. InTest indicates that the component is undergoing testing. Starting indicates that the resource is on its way to becoming available. Absent indicates that the resource is physically unavailable.</div>
+</div>
+<div id="ManagerNetworkService:Status/State" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Offline"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"InTest"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Starting"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Absent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"VirtualMedia/Enabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">Indicates whether Virtual Media is enabled for the manager.</div>
+</div>
+<div id="ManagerNetworkService:VirtualMedia/Enabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"VirtualMedia/Port"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+<div class="PropertyDescription">The Virtual Media port number.</div>
+</div>
+<div id="ManagerNetworkService:VirtualMedia/Port" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 1 to 65535.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"VirtualMedia": {"Port": &lt;integer-value&gt;}}</div>
+<p>
+The property "VirtualMedia/Port" on resource type <a href="#ManagerNetworkService">ManagerNetworkService</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<div></div>
+<h3 id="ManagerNetworkService:SendTestSyslog" class="PropertyName">
+POST Action "SendTestSyslog"
+</h3>
+<div class="PropertyDescription"/>
+<div id="ManagerNetworkService:SendTestSyslog" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<h4 class="PropertyName">
+Parameter "Target"
+</h4>
+<p>
+"Target" must be one of the following value(s):
+</p>
+<table>
+<tr>
+<td class="EnumValue">
+"/Oem/Hp"
+</td>
+</tr>
+</table>
+<h4>Example</h4>
+<p>HTTP POST to resource with request JSON:</p>
+<div class="Code">
+{
+"Action": "SendTestSyslog", 
+"Target": "/Oem/Hp"}
+</div>
+<h3 id="ManagerNetworkService:SendTestAlertMail" class="PropertyName">
+POST Action "SendTestAlertMail"
+</h3>
+<div class="PropertyDescription">Sends test alert mail to configured AlertMail email address.</div>
+<div id="ManagerNetworkService:SendTestAlertMail" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<h4 class="PropertyName">
+Parameter "Target"
+</h4>
+<p>
+"Target" must be one of the following value(s):
+</p>
+<table>
+<tr>
+<td class="EnumValue">
+"/Oem/Hp"
+</td>
+</tr>
+</table>
+<h4>Example</h4>
+<p>HTTP POST to resource with request JSON:</p>
+<div class="Code">
+{
+"Action": "SendTestAlertMail", 
+"Target": "/Oem/Hp"}
+</div>
+<h2 class="ResourceTypeName" id="PowerMetrics">
+"PowerMetrics" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/Chassis/{item}/Power">/rest/v1/Chassis/{item}/Power</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p></p>
+<div id="PowerMetrics" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"PowerMetrics" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"Oem/Hp/SNMPPowerThresholdAlert/DurationInMin"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Sets the length of time, in minutes, that power consumption must remain above the warning threshold before an SNMP alert is triggered. The maximum duration is 240 minutes, and the duration must be a multiple of 5.</div>
+</div>
+<div id="PowerMetrics:Oem/Hp/SNMPPowerThresholdAlert/DurationInMin" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+from 0 to 240.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"SNMPPowerThresholdAlert": {"DurationInMin": &lt;integer-value&gt;}}}}</div>
+<p>
+The property "Oem/Hp/SNMPPowerThresholdAlert/DurationInMin" on resource type <a href="#PowerMetrics">PowerMetrics</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/SNMPPowerThresholdAlert/ThresholdWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Sets the power consumption threshold (watts). If power consumption exceeds this value for the specified time duration, an SNMP alert is triggered.</div>
+</div>
+<div id="PowerMetrics:Oem/Hp/SNMPPowerThresholdAlert/ThresholdWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"SNMPPowerThresholdAlert": {"ThresholdWatts": &lt;integer-value&gt;}}}}</div>
+<p>
+The property "Oem/Hp/SNMPPowerThresholdAlert/ThresholdWatts" on resource type <a href="#PowerMetrics">PowerMetrics</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/SNMPPowerThresholdAlert/Trigger"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Trigger determines whether alerts are based on peak power consumption, average power consumption, or if they are disabled. Trigger property can only be enabled if the ThresholdWatts and DurationInMin values are specified/configured.</div>
+</div>
+<div id="PowerMetrics:Oem/Hp/SNMPPowerThresholdAlert/Trigger" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"AveragePowerConsumption"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PeakPowerConsumption"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"Oem": {"Hp": {"SNMPPowerThresholdAlert": {"Trigger": "AveragePowerConsumption"}}}}</div>
+<p>
+The property "Oem/Hp/SNMPPowerThresholdAlert/Trigger" on resource type <a href="#PowerMetrics">PowerMetrics</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"PowerAllocatedWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The total power (Watts) allocated to the chassis.</div>
+</div>
+<div id="PowerMetrics:PowerAllocatedWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerAvailableWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Amount of power (Watts) not already budgeted and therefore available for additional allocation. (PowerCapacity - PowerAllocated). This indicates how much reserve power capacity is left.</div>
+</div>
+<div id="PowerMetrics:PowerAvailableWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerCapacityWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The total power (Watts) available to the chassis from all power supplies (adjusting for redundancy settings).</div>
+</div>
+<div id="PowerMetrics:PowerCapacityWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerConsumedWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The latest observed power (Watts) being drawn by this chassis. The update interval may vary depending upon implementation but is usually measured in seconds.</div>
+</div>
+<div id="PowerMetrics:PowerConsumedWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerLimit/CorrectionInMs"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Time in milliseconds that it takes for the limiting process to react and correct the power consumption below the limit.</div>
+</div>
+<div id="PowerMetrics:PowerLimit/CorrectionInMs" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerLimit/CorrelatableID"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The value of this property shall represent a reference to the resource that is being limited.</div>
+</div>
+<div id="PowerMetrics:PowerLimit/CorrelatableID" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerLimit/LimitException"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Action that is taken if the power cannot be maintained below the LimitInWatts.</div>
+</div>
+<div id="PowerMetrics:PowerLimit/LimitException" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"NoAction"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"HardPowerOff"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"LogEventOnly"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Oem"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"PowerLimit": {"LimitException": "LogEventOnly"}}</div>
+<p>
+The property "PowerLimit/LimitException" on resource type <a href="#PowerMetrics">PowerMetrics</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"PowerLimit/LimitInWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The Power (Watts) limit (also known as 'Power Cap'). Set to null to disable the power cap.</div>
+</div>
+<div id="PowerMetrics:PowerLimit/LimitInWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
+</tr>
+</table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"PowerLimit": {"LimitInWatts": &lt;integer-value&gt;}}</div>
+<p>
+The property "PowerLimit/LimitInWatts" on resource type <a href="#PowerMetrics">PowerMetrics</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
+</div>
+<h3 class="PropertyName">
+"PowerMetrics/AverageConsumedWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The average power consumed during the interval specified by 'IntervalInMin'.</div>
+</div>
+<div id="PowerMetrics:PowerMetrics/AverageConsumedWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerMetrics/IntervalInMin"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The interval between power metric evaluation in minutes.</div>
+</div>
+<div id="PowerMetrics:PowerMetrics/IntervalInMin" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerMetrics/MaxConsumedWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The maximum power consumed during the interval specified by 'IntervalInMin'.</div>
+</div>
+<div id="PowerMetrics:PowerMetrics/MaxConsumedWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerMetrics/MinConsumedWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The minimum power consumed during the interval specified by 'IntervalInMin'.</div>
+</div>
+<div id="PowerMetrics:PowerMetrics/MinConsumedWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerRequestedWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Potential power (Watts) that the chassis is requesting that might be higher than the current level being consumed. This is because the requested power includes budget that the chassis has reserved for future use.</div>
+</div>
+<div id="PowerMetrics:PowerRequestedWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/CorrelatableID"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">CorrelatableID for this power supply.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/CorrelatableID" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/FirmwareVersion"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The power supply firmware version.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/FirmwareVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/LastPowerOutputWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The average power (Watts) consumed.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/LastPowerOutputWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/LineInputVoltage"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Line input voltage at which the power supply is operating at this moment (in Volts).</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/LineInputVoltage" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div></p>
+<h3 class="PropertyName">
+"PowerSupplies[]/LineInputVoltageType"
+</h3>
+
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Line voltage type: ACLowLine, ACMidLine, ACHighLine, DCNeg48V, DC420V, or Unknown.</div>
+</div>
+
+<div id="PowerMetrics:PowerSupplies[]/LineInputVoltageType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+
+<p></p>
+
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:
+
+<table><tr><td class="EnumValue">
+"Unknown"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"ACLowLine"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"ACMidLine"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"ACHighLine"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"DCNeg48V"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+"HighVoltageDC"
+</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
+
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Model"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The power supply model name.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Model" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/AveragePowerOutputWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The latest observed average power being drawn by the power supply (Watts). This is usually updated every 10 seconds but the period can vary in some circumstances.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/AveragePowerOutputWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/BayNumber"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The power supply bay number.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/BayNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/HotplugCapable"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">If true, this power supply (and power supply bay) is capable of being hot-plugged.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/HotplugCapable" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/MaxPowerOutputWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The latest observed maximum output power being drawn by the power supply (Watts). This is usually updated every 10 seconds but the period can vary in some circumstances.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/MaxPowerOutputWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/Mismatched"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">If true, this power supply is mismatched with others in the system.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/Mismatched" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/PowerSupplyStatus/State"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Indicates the known state of the resource.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/PowerSupplyStatus/State" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Unknown"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Ok"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Degraded"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Failed"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OverVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OverCurrent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OverTemperature"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ACPowerLost"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"FanFailure"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningHighInputVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningLowInputVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningHighOutputVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningLowOutputVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningInletTemperature"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningInternalTemperature"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningHighAuxiliaryVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningLowAuxiliaryVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PowerSupplyMismatch"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/iPDU/IPAddress"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The IP address of the iPDU connected to this power supply.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDU/IPAddress" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/iPDU/MacAddress"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The Ethernet MAC address of the iPDU connected to this power supply.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDU/MacAddress" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/iPDU/Model"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The model number of the iPDU connected to this power supply.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDU/Model" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/iPDU/SerialNumber"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The serial number of the iPDU connected to this power supply.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDU/SerialNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/iPDU/iPDUStatus/State"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Indicates the known state of the resource.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDU/iPDUStatus/State" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Unknown"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Ok"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Degraded"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Failed"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OverVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OverCurrent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OverTemperature"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"ACPowerLost"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"FanFailure"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningHighInputVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningLowInputVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningHighOutputVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningLowOutputVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningInletTemperature"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningInternalTemperature"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningHighAuxiliaryVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"WarningLowAuxiliaryVoltage"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"PowerSupplyMismatch"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Oem/Hp/iPDUCapable"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">If true, this power supply is capable of being connected to an iPDUs.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDUCapable" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/PartNumber"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The power supply part number.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/PartNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/PowerCapacityWatts"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The power capacity of the power supply, in Watts.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/PowerCapacityWatts" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/PowerSupplyType"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The power supply type: AC, DC, or Unknown.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/PowerSupplyType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Unknown"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"AC"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"DC"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/SerialNumber"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The power supply serial number.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/SerialNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/SparePartNumber"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">The power supply spare part number.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/SparePartNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Status/Health"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Indicates the health state of this resource without considering its dependent resources.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Status/Health" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Status/HealthRollUp"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Indicates the overall health state of this resource and its dependent resources.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Status/HealthRollUp" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"PowerSupplies[]/Status/State"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Indicates the known state of this resource (for example, if the resource is enabled). Enabled indicates that the resource is available. Disabled indicates that the resource has been made unavailable intentionally, but it can be enabled. Offline indicates that the resource is unavailable intentionally and requires action to be made available. InTest indicates that the component is undergoing testing. Starting indicates that the resource is on its way to becoming available. Absent indicates that the resource is physically unavailable.</div>
+</div>
+<div id="PowerMetrics:PowerSupplies[]/Status/State" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Offline"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"InTest"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Starting"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Absent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Status/Health"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Indicates the health state of this resource without considering its dependent resources.</div>
+</div>
+<div id="PowerMetrics:Status/Health" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Status/HealthRollUp"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Indicates the overall health state of this resource and its dependent resources.</div>
+</div>
+<div id="PowerMetrics:Status/HealthRollUp" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"OK"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Warning"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Critical"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Status/State"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+<div class="PropertyDescription">Indicates the known state of this resource (for example, if the resource is enabled). Enabled indicates that the resource is available. Disabled indicates that the resource has been made unavailable intentionally, but it can be enabled. Offline indicates that the resource is unavailable intentionally and requires action to be made available. InTest indicates that the component is undergoing testing. Starting indicates that the resource is on its way to becoming available. Absent indicates that the resource is physically unavailable.</div>
+</div>
+<div id="PowerMetrics:Status/State" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+String containing one of the following supported values:</p>
+<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Enabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Disabled"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Offline"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"InTest"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Starting"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+"Absent"
+&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
+</code></pre>
+<p></div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h2 class="ResourceTypeName" id="ServiceRoot">
+"ServiceRoot" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1">/rest/v1</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p>This object represents the HP RESTful API root service.</p>
+<div id="ServiceRoot" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"ServiceRoot" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/Blade/BayNumber"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Specifies the location of the blade in the enclosure.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/Blade/BayNumber" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/Blade/EnclosureName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Specifies the name of the enclosure in which the blade is present.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/Blade/EnclosureName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/Blade/RackName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Specifies the name of the rack in which the enclosure is present.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/Blade/RackName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/DefaultLanguage"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Default language used for the Web interface.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/DefaultLanguage" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/FQDN"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Fully qualified domain name of the management processor.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/FQDN" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/HostName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The name of management processor.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/HostName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/IPManager"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription"/>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/IPManager" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Object</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/Languages[]/Language"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Specifies one of the languages supported by the management processor.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/Languages[]/Language" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/Languages[]/TranslationName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Specifies one of the languages supported by the management processor.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/Languages[]/TranslationName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/Languages[]/Version"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Specifies the version of the management processor in the respective language.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/Languages[]/Version" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/ManagerFirmwareVersion"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The major and minor management processor version numbers.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/ManagerFirmwareVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/ManagerFirmwareVersionPass"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The build or pass number of the management processor version.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/ManagerFirmwareVersionPass" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Manager[]/ManagerType"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The type of the service manager.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Manager[]/ManagerType" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/CertCommonName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The name of the management processor as it appears in the digital certificate when a secure web GUI session is established to the management processor.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/CertCommonName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/KerberosEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Specifies whether Kerberos login is enabled.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/KerberosEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/LDAPAuthLicenced"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Specifies whether a valid license is installed for LDAP use.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/LDAPAuthLicenced" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/LDAPEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Specifies whether LDAP login is enabled.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/LDAPEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/LocalLoginEnabled"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Specifies whether local users can log in.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/LocalLoginEnabled" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/LoginFailureDelay"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The delay (seconds) when a management processor login attempt has failed.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/LoginFailureDelay" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer
+greater than or equal to 0.
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/LoginHint/Hint"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The information on how to log in to the management processor.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/LoginHint/Hint" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/LoginHint/HintPOSTData/Password"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The password for logging in to the management processor.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/LoginHint/HintPOSTData/Password" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/LoginHint/HintPOSTData/UserName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The user name for logging in to the management processor.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/LoginHint/HintPOSTData/UserName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/SecurityMessage"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The login security banner message that is displayed on the management processor Login page.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/SecurityMessage" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/SecurityOverride"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Specifies whether the security override switch is enabled.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/SecurityOverride" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Sessions/ServerName"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The name of the server that this management processor is managing.</div>
+</div>
+<div id="ServiceRoot:Oem/Hp/Sessions/ServerName" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"RedfishVersion"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The version of the Redfish service</div>
+</div>
+<div id="ServiceRoot:RedfishVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"ServiceVersion"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The web service version. This is different from the version of the data model.</div>
+</div>
+<div id="ServiceRoot:ServiceVersion" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Time"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">The current web service time.</div>
+</div>
+<div id="ServiceRoot:Time" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"UUID"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#ServiceRoot">ServiceRoot</a></p>
+<div class="PropertyDescription">Unique identifier for a service instance. This value should be an exact match of the UUID value returned in a 200OK from an SSDP M-SEARCH request during discovery.</div>
+</div>
+<div id="ServiceRoot:UUID" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+The value of this property may also be null if it is unavailable at the time of the request.</td>
+</tr>
+</table>
+</div>
+<div></div>
+<h2 class="ResourceTypeName" id="Session">
+"Session" Resource Type
+</h2>
+<h4>
+Resource Instances
+</h4>
+<p class="TypeInstanceLink">
+<a href="#/rest/v1/SessionService/Sessions/{item}">/rest/v1/SessionService/Sessions/{item}</a>
+</p>
+<p>
+See <a href="#ResourceMap">Resource Map</a> for more details.
+</p>
+<p></p>
+<div id="Session" class="ExternalDoc">
+<!-- tag1 -->
+</div>
+<p>
+"Session" defines the following properties:
+</p>
+<h3 class="PropertyName">
+"Oem/Hp/AccessTime"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Session">Session</a></p>
+<div class="PropertyDescription">User session last-access time</div>
+</div>
+<div id="Session:Oem/Hp/AccessTime" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/LoginTime"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Session">Session</a></p>
+<div class="PropertyDescription">User session login time</div>
+</div>
+<div id="Session:Oem/Hp/LoginTime" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/MySession"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Session">Session</a></p>
+<div class="PropertyDescription">Indicates whether this is a session I own.</div>
+</div>
+<div id="Session:Oem/Hp/MySession" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/LoginPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Session">Session</a></p>
+<div class="PropertyDescription">This privilege enables a user to log in to the management processor. All local accounts have the login privilege. This privilege is added automatically if it is not specified.</div>
+</div>
+<div id="Session:Oem/Hp/Privileges/LoginPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/RemoteConsolePriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Session">Session</a></p>
+<div class="PropertyDescription">This privilege enables a user to remotely access the host system Remote Console, including video, keyboard, and mouse control.</div>
+</div>
+<div id="Session:Oem/Hp/Privileges/RemoteConsolePriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/UserConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Session">Session</a></p>
+<div class="PropertyDescription">This privilege enables a user to add, edit, and delete local management processor user accounts. A user with this privilege can change privileges for all users.</div>
+</div>
+<div id="Session:Oem/Hp/Privileges/UserConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/VirtualMediaPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Session">Session</a></p>
+<div class="PropertyDescription">This privilege enables a user to use the Virtual Media feature on the host system.</div>
+</div>
+<div id="Session:Oem/Hp/Privileges/VirtualMediaPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/VirtualPowerAndResetPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Session">Session</a></p>
+<div class="PropertyDescription">This privilege enables a user to power-cycle or reset the host system. These activities interrupt system availability. A user with this privilege can diagnose the system by using the Generate NMI to System button.</div>
+</div>
+<div id="Session:Oem/Hp/Privileges/VirtualPowerAndResetPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/Privileges/iLOConfigPriv"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Session">Session</a></p>
+<div class="PropertyDescription">This privilege enables a user to configure most management processor settings, including security settings, and to remotely update the management processor firmware. This privilege does not enable local user account administration.</div>
+</div>
+<div id="Session:Oem/Hp/Privileges/iLOConfigPriv" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">
+Boolean ('true' or 'false')
+</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"Oem/Hp/UserAccount"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#Session">Session</a></p>
+<div class="PropertyDescription">Login details of the user</div>
+</div>
+<div id="Session:Oem/Hp/UserAccount" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 --></p>
