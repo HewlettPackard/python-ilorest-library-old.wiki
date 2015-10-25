@@ -1,7 +1,7 @@
 
 
-<h2 class="ResourceTypeName" id="HpSmartStorageStorageEnclosure">
-"HpSmartStorageStorageEnclosure" Resource Type
+<h2 class="ResourceTypeName" id="HpiLODateTime">
+"HpiLODateTime" Resource Type
 </h2>
 
 <h4>
@@ -9,170 +9,38 @@ Resource Instances
 </h4>
 
 <p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/StorageEnclosures/{item}">/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/StorageEnclosures/{item}</a>
+<a href="#/rest/v1/Managers/{item}/DateTime">/rest/v1/Managers/{item}/DateTime</a>
 </p>
 
 <p>
 See <a href="#ResourceMap">Resource Map</a> for more details.
 </p>
 
-<p>HpSmartStorageStorageEnclosure</p>
+<p>The management processor date and time.</p>
 
-<div id="HpSmartStorageStorageEnclosure" class="ExternalDoc">
-<!-- tag1 -->
+<div id="HpiLODateTime" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="HpiLODateTime">
+<p>
+<em>iLO 4 will respond with "ResetRequired" for some data-time and SNTP configuration changes, and iLO 4 must be reset for the settings to take effect. Specifically, changing the SNTP servers and the time zone will cause iLO 4 to indicate a reset is required.</em>
+</p>
+</div>
+
 </div>
 
 <p>
-"HpSmartStorageStorageEnclosure" defines the following properties:
+"HpiLODateTime" defines the following properties:
 </p>
 
 <h3 class="PropertyName">
-"DriveBayCount"
+"ConfigurationSettings"
 </h3>
 
 <div>
 <p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">Number of drive bays supported within the storage enclosure</div>
+This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+<div class="PropertyDescription">The state of the currently displayed configuration settings.</div>
 </div>
 
-<div id="HpSmartStorageStorageEnclosure:DriveBayCount" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-
-<p></p>
-
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">Integer</div>
-</div>
-
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-
-<h3 class="PropertyName">
-"EnclosureLogicalID"
-</h3>
-
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">Unique ID for the storage enclosure</div>
-</div>
-
-<div id="HpSmartStorageStorageEnclosure:EnclosureLogicalID" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-
-<p></p>
-
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-
-<h3 class="PropertyName">
-"FirmwareVersion/Current/VersionString"
-</h3>
-
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">This string represents the version of the firmware image.</div>
-</div>
-
-<div id="HpSmartStorageStorageEnclosure:FirmwareVersion/Current/VersionString" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-
-<p></p>
-
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-The value of this property may also be null if it is unavailable at the time of the request.</td>
-</tr>
-</table>
-</div>
-
-<h3 class="PropertyName">
-"Location"
-</h3>
-
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">Location identifier</div>
-</div>
-
-<div id="HpSmartStorageStorageEnclosure:Location" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-
-<p></p>
-
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-
-<h3 class="PropertyName">
-"LocationFormat"
-</h3>
-
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">Format for Location Identifier</div>
-</div>
-
-<div id="HpSmartStorageStorageEnclosure:LocationFormat" class="ExternalDoc">
+<div id="HpiLODateTime:ConfigurationSettings" class="ExternalDoc">
 <!-- tag3 -->
 </div>
 
@@ -184,11 +52,9 @@ This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartSt
 String containing one of the following supported values:
 
 <table><tr><td class="EnumValue">
-"Controller:Box"
+"Current"
 </td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"SwitchPort:Box"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"SwitchPort:SwitchBay"
+"SomePendingReset"
 </td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
 
 <p></div>
@@ -205,14 +71,14 @@ Rendered if supported by the implementation or omitted if not.
 </table>
 </div>
 <h3 class="PropertyName">
-"Manufacturer"
+"DateTime"
 </h3>
 <div>
 <p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">The manufacturer of the storage enclosure</div>
+This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+<div class="PropertyDescription">The date and time used by management processor.</div>
 </div>
-<div id="HpSmartStorageStorageEnclosure:Manufacturer" class="ExternalDoc">
+<div id="HpiLODateTime:DateTime" class="ExternalDoc">
 <!-- tag3 -->
 </div>
 <p></p>
@@ -233,142 +99,23 @@ Rendered if supported by the implementation or omitted if not.
 </table>
 </div>
 <h3 class="PropertyName">
-"Model"
+"PropagateTimeToHost"
 </h3>
 <div>
 <p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">The model string for the storage enclosure</div>
+This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+<div class="PropertyDescription">Determines whether the server time is synchronized with the management processor time during the first POST after AC power is applied.</div>
 </div>
-<div id="HpSmartStorageStorageEnclosure:Model" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"PartNumber"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">Part number of this storage enclosure</div>
-</div>
-<div id="HpSmartStorageStorageEnclosure:PartNumber" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"SKU"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">SKU for the storage enclosure</div>
-</div>
-<div id="HpSmartStorageStorageEnclosure:SKU" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"SerialNumber"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">The serial number for this storage enclosure</div>
-</div>
-<div id="HpSmartStorageStorageEnclosure:SerialNumber" class="ExternalDoc">
-<!-- tag3 -->
-</div>
-<p></p>
-<div>
-<div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">String</div>
-</div>
-<div>
-<!-- tag5 -->
-<h4>HTTP Operations</h4>
-<table>
-<tr>
-<td class="HTTPOperation">GET</td>
-<td class="HTTPSupport">
-Rendered if supported by the implementation or omitted if not.
-</td>
-</tr>
-</table>
-</div>
-<h3 class="PropertyName">
-"Status/Health"
-</h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
-</div>
-<div id="HpSmartStorageStorageEnclosure:Status/Health" class="ExternalDoc">
+<div id="HpiLODateTime:PropagateTimeToHost" class="ExternalDoc">
 <!-- tag3 -->
 </div>
 <p></p>
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
+Boolean ('true' or 'false')
+</div>
+</div>
 <div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
@@ -377,35 +124,41 @@ String containing one of the following supported values:</p>
 <td class="HTTPOperation">GET</td>
 <td class="HTTPSupport">
 Rendered if supported by the implementation or omitted if not.
-The value of this property may also be null if it is unavailable at the time of the request.</td>
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
 </tr>
 </table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"PropagateTimeToHost": true}</div>
+<p>
+The property "PropagateTimeToHost" on resource type <a href="#HpiLODateTime">HpiLODateTime</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
 </div>
 <h3 class="PropertyName">
-"Status/HealthRollUp"
+"TimeZone/Index"
 </h3>
 <div>
 <p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+<div class="PropertyDescription">The index of the current time zone. To set a new time zone, specify a different time zone index. This property can be set only when DHCPv4 or DHCPv6 supplied time settings are disabled. Since the time zone list might vary from one firmware version to another (which often leads to differences in time zone indices), setting the time zone by name is recommended over setting by index, for better compatibility.</div>
 </div>
-<div id="HpSmartStorageStorageEnclosure:Status/HealthRollUp" class="ExternalDoc">
+<div id="HpiLODateTime:TimeZone/Index" class="ExternalDoc">
 <!-- tag3 -->
 </div>
 <p></p>
 <div>
 <div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
+<div class="TypeValue">Integer</div>
+</div>
 <div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
@@ -414,35 +167,41 @@ String containing one of the following supported values:</p>
 <td class="HTTPOperation">GET</td>
 <td class="HTTPSupport">
 Rendered if supported by the implementation or omitted if not.
-The value of this property may also be null if it is unavailable at the time of the request.</td>
+</td>
+</tr>
+<tr>
+<td class="HTTPOperation">PATCH</td>
+<td class="HTTPSupport">
+This property may be PATCHed if the resource instance of this type supports PATCH in the HTTP Allow headers.
+</td>
 </tr>
 </table>
+<h4>PATCH Example</h4>
+<p>HTTP PATCH to resource with request JSON:</p>
+<div class="Code">{"TimeZone": {"Index": &lt;integer-value&gt;}}</div>
+<p>
+The property "TimeZone/Index" on resource type <a href="#HpiLODateTime">HpiLODateTime</a> may
+not support PATCH of all values and may result in an HTTP 400 error with response of Type <a href="#ExtendedError">ExtendedError</a>.
+Multiple properties may be included in a single HTTP PATCH operation as long as the request is properly formatted JSON. To address an array entry other than the first, insert nulls as placeholders
+on skipped array entries.
+</p>
 </div>
 <h3 class="PropertyName">
-"Status/HealthRollup"
+"TimeZone/UtcOffset"
 </h3>
 <div>
 <p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
+This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+<div class="PropertyDescription">The UTC offset of the current time zone, in the format {+/-}hh:mm</div>
 </div>
-<div id="HpSmartStorageStorageEnclosure:Status/HealthRollup" class="ExternalDoc">
+<div id="HpiLODateTime:TimeZone/UtcOffset" class="ExternalDoc">
 <!-- tag3 -->
 </div>
 <p></p>
 <div>
 <div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
+<div class="TypeValue">String</div>
+</div>
 <div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
@@ -451,41 +210,26 @@ String containing one of the following supported values:</p>
 <td class="HTTPOperation">GET</td>
 <td class="HTTPSupport">
 Rendered if supported by the implementation or omitted if not.
-The value of this property may also be null if it is unavailable at the time of the request.</td>
+</td>
 </tr>
 </table>
 </div>
 <h3 class="PropertyName">
-"Status/State"
+"TimeZone/Value"
 </h3>
 <div>
 <p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
+This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+<div class="PropertyDescription">The environment variable value.</div>
 </div>
-<div id="HpSmartStorageStorageEnclosure:Status/State" class="ExternalDoc">
+<div id="HpiLODateTime:TimeZone/Value" class="ExternalDoc">
 <!-- tag3 -->
 </div>
 <p></p>
 <div>
 <div class="TypeLabel">JSON type:</div>
-<div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Enabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Disabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Offline"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"InTest"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Starting"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
-"Absent"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
+<div class="TypeValue">String</div>
+</div>
 <div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
@@ -494,19 +238,75 @@ String containing one of the following supported values:</p>
 <td class="HTTPOperation">GET</td>
 <td class="HTTPSupport">
 Rendered if supported by the implementation or omitted if not.
-The value of this property may also be null if it is unavailable at the time of the request.</td>
+</td>
 </tr>
 </table>
 </div>
 <h3 class="PropertyName">
-"SubEnclosureLocation"
+"TimeZoneList[]/Index"
 </h3>
 <div>
 <p>
-This property is a member of <a href="#HpSmartStorageStorageEnclosure">HpSmartStorageStorageEnclosure</a></p>
-<div class="PropertyDescription">Location within the chassis if this storage enclosure is part of a larger chassis hosting multiple storage enclosures</div>
+This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+<div class="PropertyDescription">The time zone index.</div>
 </div>
-<div id="HpSmartStorageStorageEnclosure:SubEnclosureLocation" class="ExternalDoc">
+<div id="HpiLODateTime:TimeZoneList[]/Index" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">Integer</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TimeZoneList[]/UtcOffset"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+<div class="PropertyDescription">The UTC offset of the time zone, in the format {+/-}hh:mm</div>
+</div>
+<div id="HpiLODateTime:TimeZoneList[]/UtcOffset" class="ExternalDoc">
+<!-- tag3 -->
+</div>
+<p></p>
+<div>
+<div class="TypeLabel">JSON type:</div>
+<div class="TypeValue">String</div>
+</div>
+<div>
+<!-- tag5 -->
+<h4>HTTP Operations</h4>
+<table>
+<tr>
+<td class="HTTPOperation">GET</td>
+<td class="HTTPSupport">
+Rendered if supported by the implementation or omitted if not.
+</td>
+</tr>
+</table>
+</div>
+<h3 class="PropertyName">
+"TimeZoneList[]/Value"
+</h3>
+<div>
+<p>
+This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+<div class="PropertyDescription">The environment variable value.</div>
+</div>
+<div id="HpiLODateTime:TimeZoneList[]/Value" class="ExternalDoc">
 <!-- tag3 -->
 </div>
 <p></p>
