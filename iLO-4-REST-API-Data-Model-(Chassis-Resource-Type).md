@@ -97,22 +97,20 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
-String containing one of the following supported values:
-
-
-"**Rack**"
-"**Blade**"
-"**Enclosure**"
-"**StandAlone**"
-"**RackMount**"
-"**Card**"
-"**Cartridge**"
-"**Row**"
-"**Pod**"
-"**Expansion**"
-"**Sidecar**"
-"**Zone**"
-"**Sled**"
+String containing one of the following supported values:  
+"Rack"
+"Blade"
+"Enclosure"
+"StandAlone"
+"RackMount"
+"Card"
+"Cartridge"
+"Row"
+"Pod"
+"Expansion"
+"Sidecar"
+"Zone"
+"Sled"
 "Shelf"
 "Other"
 
@@ -144,17 +142,12 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
-String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+String containing one of the following supported values:
+
 "Unknown"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Lit"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Blinking"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Off"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
 <p></div>
 <div>
 <!-- tag5 -->
@@ -597,16 +590,9 @@ Rendered if supported by the implementation or omitted if not.
 <p>
 This property is a member of <a href="#Chassis">Chassis</a></p>
 <div class="PropertyDescription">The name of the chassis enclosure.</div>
-</div>
 <div id="Chassis:Oem/Hp/Location/GeographicLocation/RackName" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/GeographicLocation/RackName">
 <p>
 <em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">String</div>
 </div>
@@ -633,12 +619,6 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div id="Chassis:Oem/Hp/Location/LocationInRack/RackLdsPartNumber" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/RackLdsPartNumber">
 <p>
 <em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">String</div>
 </div>
@@ -665,12 +645,6 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div id="Chassis:Oem/Hp/Location/LocationInRack/RackLdsProductDescription" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/RackLdsProductDescription">
 <p>
 <em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">String</div>
 </div>
@@ -697,12 +671,6 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div id="Chassis:Oem/Hp/Location/LocationInRack/RackUHeight" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/RackUHeight">
 <p>
 <em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">Integer
 greater than or equal to 0.
@@ -731,12 +699,6 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div id="Chassis:Oem/Hp/Location/LocationInRack/RackUUID" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/RackUUID">
 <p>
 <em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">String</div>
 </div>
@@ -763,12 +725,6 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div id="Chassis:Oem/Hp/Location/LocationInRack/TagVersion" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/TagVersion">
 <p>
 <em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">Integer
 greater than or equal to 0.
@@ -797,12 +753,6 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div id="Chassis:Oem/Hp/Location/LocationInRack/ULocation" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/ULocation">
 <p>
 <em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">String</div>
 </div>
@@ -829,12 +779,6 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div id="Chassis:Oem/Hp/Location/LocationInRack/UPosition" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="Chassis:Oem/Hp/Location/LocationInRack/UPosition">
 <p>
 <em>This property is only available on blade servers.</em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">Integer
 greater than or equal to 0.
@@ -1046,13 +990,9 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
 </code></pre>
 <p></div>
 <div>
@@ -1083,13 +1023,9 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
 </code></pre>
 <p></div>
 <div>
@@ -1120,13 +1056,9 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
 </code></pre>
 <p></div>
 <div>
@@ -1157,19 +1089,12 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Enabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Disabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Offline"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "InTest"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Starting"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Absent"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
 </code></pre>
 <p></div>
 <div>
