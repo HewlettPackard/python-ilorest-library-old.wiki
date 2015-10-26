@@ -23,8 +23,6 @@ The FwSwVersionInventory resource publishes an inventory of current firmware ver
 </ul>
 The "Name" property contains the user-readable firmware item name.
 &#160;
-</div></p>
-<pre><code>&lt;/div&gt;
 </code></pre>
 <p><p>
 "FwSwVersionInventory" defines the following properties:
