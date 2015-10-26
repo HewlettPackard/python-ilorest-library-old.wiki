@@ -718,14 +718,9 @@ This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a
 <div class="TypeValue">
 String containing one of the following supported values:
 
-<table><tr><td class="EnumValue">
 "OK"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Warning"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Critical"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
-
 <p></div>
 <div>
 <!-- tag5 -->
@@ -761,13 +756,9 @@ This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a
 <div class="TypeValue">
 String containing one of the following supported values:
 
-<table><tr><td class="EnumValue">
 "OK"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Warning"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Critical"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
 
 <p></div>
 <div>
@@ -804,14 +795,9 @@ This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a
 <div class="TypeValue">
 String containing one of the following supported values:
 
-<table><tr><td class="EnumValue">
 "OK"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Warning"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Critical"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
-
 <p></div>
 <div>
 <!-- tag5 -->
@@ -848,19 +834,12 @@ String containing one of the following supported values:
 <div class="TypeValue">
 String containing one of the following supported values:
 
-<table><tr><td class="EnumValue">
 "Enabled"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Disabled"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Offline"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "InTest"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Starting"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Absent"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
 
 </div>
 
@@ -965,13 +944,9 @@ This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a
 <div class="TypeValue">
 String containing one of the following supported values:
 
-<table><tr><td class="EnumValue">
 "OK"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Warning"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Critical"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
 
 </div>
 
@@ -1009,13 +984,9 @@ This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a
 <div class="TypeValue">
 String containing one of the following supported values:
 
-<table><tr><td class="EnumValue">
 "OK"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Warning"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Critical"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
 
 </div>
 
@@ -1053,13 +1024,9 @@ This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a
 <div class="TypeValue">
 String containing one of the following supported values:
 
-<table><tr><td class="EnumValue">
 "OK"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Warning"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Critical"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
 
 </div>
 
@@ -1097,19 +1064,12 @@ This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a
 <div class="TypeValue">
 String containing one of the following supported values:
 
-<table><tr><td class="EnumValue">
 "Enabled"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Disabled"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Offline"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "InTest"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Starting"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Absent"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
 
 </div>
 
