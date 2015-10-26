@@ -99,37 +99,22 @@ This property is a member of <a href="#Chassis">Chassis</a></p>
 <div class="TypeValue">
 String containing one of the following supported values:
 
-<table><tr><td class="EnumValue">
-"Rack"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Blade"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Enclosure"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"StandAlone"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"RackMount"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Card"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Cartridge"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Row"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Pod"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Expansion"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Sidecar"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Zone"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
-"Sled"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
+
+"**Rack**"
+"**Blade**"
+"**Enclosure**"
+"**StandAlone**"
+"**RackMount**"
+"**Card**"
+"**Cartridge**"
+"**Row**"
+"**Pod**"
+"**Expansion**"
+"**Sidecar**"
+"**Zone**"
+"**Sled**"
 "Shelf"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Other"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
 
 <p></div>
 <div>
