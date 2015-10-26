@@ -35,10 +35,7 @@ PUT {"BaseConfig": "default", "Slot3NicBoot7": "PxeBoot"}
 <p>
 To cause the BIOS to revert to defaults and also set Slot 3 NIC to boot to PXE.
 </p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p>
+
 "HpBios" defines the following properties:
 </p>
 <h3 class="PropertyName">
