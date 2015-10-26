@@ -136,21 +136,12 @@ This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate<
 <div class="TypeValue">
 String containing one of the following supported values:
 
-<table><tr><td class="EnumValue">
 "NONE"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "RESET_ILO"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "REQUEST_SYSTEM_COLD_BOOT"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "REQUEST_SYSTEM_WARM_BOOT"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "DEFERRED_AUX_PWR_CYCLE"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
 
-<p></div>
-<div>
-<!-- tag5 -->
 <h4>HTTP Operations</h4>
 <table>
 <tr>
@@ -208,33 +199,18 @@ This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate<
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "NO_DEVICE"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "ILO_DEVICE"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "ILO_DEVICE_FIRMWARE"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "ILO_DEVICE_LANGPK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "ILO_DEVICE_DEBUGGER"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "BIOS_DEVICE"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "SCD_DEVICE"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "CPLD_DEVICE"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "CARB_DEVICE"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "PM_DEVICE"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "UNKNOWN"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
+
 <h4>HTTP Operations</h4>
 <table>
 <tr>
@@ -291,21 +267,12 @@ This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate<
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "IDLE"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "UPLOADING"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "PROGRESSING"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "COMPLETED"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "ERROR"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
+
 <h4>HTTP Operations</h4>
 <table>
 <tr>
