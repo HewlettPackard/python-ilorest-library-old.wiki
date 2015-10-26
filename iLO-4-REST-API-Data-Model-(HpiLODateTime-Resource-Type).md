@@ -51,15 +51,9 @@ This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
 <div class="TypeValue">
 String containing one of the following supported values:
 
-<table><tr><td class="EnumValue">
 "Current"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "SomePendingReset"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
 
-<p></div>
-<div>
-<!-- tag5 -->
 <h4>HTTP Operations</h4>
 <table>
 <tr>
