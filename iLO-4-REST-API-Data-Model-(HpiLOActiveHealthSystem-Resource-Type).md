@@ -328,10 +328,7 @@
         <p class="style1">
             Clears the Active Health System Log.
             <em>When this action is invoked, iLO 4 will respond with "ResetRequired" and iLO 4 must be reset for the setting to take effect.</em>
-        </p>
-    </div>
-
-    </div>
+    
 <h4>Example</h4>
 <p>HTTP POST to resource with request JSON:</p>
 <div class="Code">
