@@ -479,9 +479,6 @@ POST Action "SubmitTestEvent"
 <div id="EventService:SubmitTestEvent" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="EventService:SubmitTestEvent">
 <p class="style1">
 Causes iLO 4 to submit a test event to any subscribed event recievers.
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
 </code></pre>
 <p><h4 class="PropertyName">
 Parameter "EventType"
