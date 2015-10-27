@@ -3,10 +3,10 @@
 <h2 class="ResourceTypeName" id="Collection">
 "Collection" Resource Type
 </h2>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
+
 <div id="Collection" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -16,9 +16,9 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "MemberType"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">This property has the type of members in this collection. All of the members of a collection have the same value for their Type property, thus they are all the same kind of resource.</div>
 </div>
 <div id="Collection:MemberType" class="ExternalDoc">
@@ -44,9 +44,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Members@odata.count"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The total number of collection members.</div>
 </div>
 <div id="Collection:Members@odata.count" class="ExternalDoc">
@@ -74,9 +73,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Total"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The total number of collection members.</div>
 </div>
 <div id="Collection:Total" class="ExternalDoc">
@@ -104,9 +102,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/FirstPage/0/count"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of resources represented on the referenced page.</div>
 </div>
 <div id="Collection:links/FirstPage/0/count" class="ExternalDoc">
@@ -134,9 +131,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/FirstPage/0/page"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of the first page.</div>
 </div>
 <div id="Collection:links/FirstPage/0/page" class="ExternalDoc">
@@ -164,9 +160,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/FirstPage/1/count"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of resources represented on the referenced page.</div>
 </div>
 <div id="Collection:links/FirstPage/1/count" class="ExternalDoc">
@@ -194,9 +189,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/FirstPage/1/start"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The start item index of the first page.</div>
 </div>
 <div id="Collection:links/FirstPage/1/start" class="ExternalDoc">
@@ -224,9 +218,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/LastPage/0/count"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of resources represented on the referenced page.</div>
 </div>
 <div id="Collection:links/LastPage/0/count" class="ExternalDoc">
@@ -254,9 +247,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/LastPage/0/page"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of the last page.</div>
 </div>
 <div id="Collection:links/LastPage/0/page" class="ExternalDoc">
@@ -284,9 +276,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/LastPage/1/count"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of resources represented on the referenced page.</div>
 </div>
 <div id="Collection:links/LastPage/1/count" class="ExternalDoc">
@@ -314,9 +305,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/LastPage/1/start"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The start item index of the last page.</div>
 </div>
 <div id="Collection:links/LastPage/1/start" class="ExternalDoc">
@@ -344,9 +334,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/Member[]/frag"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">A JSON path fragment to a member of the items array.</div>
 </div>
 <div id="Collection:links/Member[]/frag" class="ExternalDoc">
@@ -372,9 +361,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/Member[]/id"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The identifier value of the linked resource.</div>
 </div>
 <div id="Collection:links/Member[]/id" class="ExternalDoc">
@@ -400,9 +388,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/NextPage/0/count"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of resources represented on the referenced page.</div>
 </div>
 <div id="Collection:links/NextPage/0/count" class="ExternalDoc">
@@ -430,9 +417,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/NextPage/0/page"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of the next page.</div>
 </div>
 <div id="Collection:links/NextPage/0/page" class="ExternalDoc">
@@ -460,9 +446,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/NextPage/1/count"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of items on the next page.</div>
 </div>
 <div id="Collection:links/NextPage/1/count" class="ExternalDoc">
@@ -490,9 +475,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/NextPage/1/start"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The start value can be used in a query on the URI to get the next page.</div>
 </div>
 <div id="Collection:links/NextPage/1/start" class="ExternalDoc">
@@ -520,9 +504,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/PrevPage/0/count"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of resources represented on the referenced page.</div>
 </div>
 <div id="Collection:links/PrevPage/0/count" class="ExternalDoc">
@@ -550,9 +533,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/PrevPage/0/page"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of the previous page.</div>
 </div>
 <div id="Collection:links/PrevPage/0/page" class="ExternalDoc">
@@ -580,9 +562,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/PrevPage/1/count"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The number of resources represented on the referenced page.</div>
 </div>
 <div id="Collection:links/PrevPage/1/count" class="ExternalDoc">
@@ -610,9 +591,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/PrevPage/1/start"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Collection">Collection</a></p>
+This property is a member of [Collection](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type)
+
 <div class="PropertyDescription">The start item index of the previous page.</div>
 </div>
 <div id="Collection:links/PrevPage/1/start" class="ExternalDoc">
