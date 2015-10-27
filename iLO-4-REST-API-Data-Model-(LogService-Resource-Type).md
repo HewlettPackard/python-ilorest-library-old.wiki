@@ -86,9 +86,7 @@ POST Action "ClearLog"
 <div id="LogService:ClearLog" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="LogService:ClearLog">
 <p class="style1">
 Clears the Integrated Management Log or iLO Event Log.
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
+
 </code></pre>
 <p><h4>Example</h4>
 <p>HTTP POST to resource with request JSON:</p>
