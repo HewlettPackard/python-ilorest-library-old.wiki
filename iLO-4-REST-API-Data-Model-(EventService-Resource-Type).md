@@ -469,33 +469,12 @@ Parameter "EventType"
 <p>
 "EventType" must be one of the following value(s):
 </p>
-<table>
-<tr>
-<td class="EnumValue">
 "StatusChange"
-</td>
-</tr>
-<tr>
-<td class="EnumValue">
 "ResourceUpdated"
-</td>
-</tr>
-<tr>
-<td class="EnumValue">
 "ResourceAdded"
-</td>
-</tr>
-<tr>
-<td class="EnumValue">
 "ResourceRemoved"
-</td>
-</tr>
-<tr>
-<td class="EnumValue">
 "Alert"
-</td>
-</tr>
-</table>
+
 <h4 class="PropertyName">
 Parameter "EventID"
 </h4>
