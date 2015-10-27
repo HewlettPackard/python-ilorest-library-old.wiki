@@ -3273,9 +3273,6 @@ ResetToFactoryDefaults performs the following:
 <li>Clears event logs</li>
 <li>Resets iLO 4 upon completion</li>
 </ul></p>
-<pre><code>&lt;/div&gt;
-&lt;/div&gt;
-</code></pre>
 <p><h4 class="PropertyName">
 Parameter "Target"
 </h4>
