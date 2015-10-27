@@ -356,546 +356,546 @@ iLO.0.10.EmptyDNSName
 <p>Severity: Warning</p>
 <p>Resolution: Check if Account Group, Local CA Certificate Name, Login Name and Password are correct and try again.</p>
 
-<p>iLO.0.10.EventLogCleared</p>
+**iLO.0.10.EventLogCleared**
 <p>Event log cleared successfully.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.EventSubscriptionModified</p>
+**iLO.0.10.EventSubscriptionModified**
 <p>The event subscription was modified successfully.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.EventSubscriptionRemoved</p>
+**iLO.0.10.EventSubscriptionRemoved**
 <p>The event subscription was removed successfully.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.ExtendedInfo</p>
+**iLO.0.10.ExtendedInfo**
 <p>Indicates that extended information is available.</p>
 <p>Severity: OK</p>
 <p>Resolution: See @Message.ExtendedInfo for more information.</p>
 
-<p>iLO.0.10.FWFlashSuccessTPMOverrideEnabled</p>
+**iLO.0.10.FWFlashSuccessTPMOverrideEnabled**
 <p>A Trusted Platform Module is installed in the system and TPMOverrideFlag is enabled. Firmware flash initiated.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.FWFlashSuccessTrustedModuleOverrideEnabled</p>
+**iLO.0.10.FWFlashSuccessTrustedModuleOverrideEnabled**
 <p>A Trusted Module (type unspecified) is installed in the system and TPMOverrideFlag is enabled. Firmware flash initiated.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.FWFlashTPMOverrideFlagRequired</p>
+**iLO.0.10.FWFlashTPMOverrideFlagRequired**
 <p>A Trusted Platform Module is installed in the system, TPMOverrideFlag is required for firmware flash to proceed.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Please set the TPMOverrideFlag to true and try again.</p>
 
-<p>iLO.0.10.FWFlashTrustedModuleOverrideFlagRequired</p>
+**iLO.0.10.FWFlashTrustedModuleOverrideFlagRequired**
 <p>A Trusted Module (type unspecified) is installed in the system, TPMOverrideFlag is required for firmware flash to proceed.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Please set the TPMOverrideFlag to true and try again.</p>
 
-<p>iLO.0.10.FirmwareFlashAlreadyInProgress</p>
+**iLO.0.10.FirmwareFlashAlreadyInProgress**
 <p>A firmware upgrade operation is already in progress.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Wait for the current firmware flash to complete, and then retry the operation.</p>
 
-<p>iLO.0.10.GeneratingCertificate</p>
+**iLO.0.10.GeneratingCertificate**
 <p>Generating the X509 Certificate.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.ICRUNotSupported</p>
+**iLO.0.10.ICRUNotSupported**
 <p>ICRU feature or function is not supported on the system.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.IPv6ConfigurationError</p>
+**iLO.0.10.IPv6ConfigurationError**
 <p>The specified IPv6 configuration caused an error.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Resolve the indicated error in the configuration data.</p>
 
-<p>iLO.0.10.ImportCertSuccessfuliLOResetinProgress</p>
+**iLO.0.10.ImportCertSuccessfuliLOResetinProgress**
 <p>Import Certificate was successful hence iLO needs to be reset. So automatic iLO reset is performed to enable the new certificate.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.ImportCertificateFailed</p>
+**iLO.0.10.ImportCertificateFailed**
 <p>Failed importing Certificate.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the operation with proper Certificate information.</p>
 
-<p>iLO.0.10.ImportSSOParamError</p>
+**iLO.0.10.ImportSSOParamError**
 <p>Not a valid parameter.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the request with valid parameters.</p>
 
-<p>iLO.0.10.ImportSSOUriError</p>
+**iLO.0.10.ImportSSOUriError**
 <p>Not a valid Uri to import SSO certificate.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the request with valid URI.</p>
 
-<p>iLO.0.10.IndicatorLedInvalidStateChange</p>
+**iLO.0.10.IndicatorLedInvalidStateChange**
 <p>The request to change the state of the Indicator LED cannot be granted because the current state is either Blinking or is Unknown.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Please wait until the server has completed its reserved state.</p>
 
-<p>iLO.0.10.InternalErrorWithParam</p>
+**iLO.0.10.InternalErrorWithParam**
 <p>The operation was not successful due to an internal service error (shown), but the service is still operational.</p>
 <p>Severity: Critical</p>
 <p>Resolution: Retry the operation. If the problem persists, consider resetting the service.</p>
 
-<p>iLO.0.10.InvalidConfigurationSpecified</p>
+**iLO.0.10.InvalidConfigurationSpecified**
 <p>The specified configuration is not valid.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Correct the configuration, and then retry the operation.</p>
 
-<p>iLO.0.10.InvalidConfigurationSpecifiedForFederation</p>
+**iLO.0.10.InvalidConfigurationSpecifiedForFederation**
 <p>iLO Federation Management cannot be supported in the current configuration.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Review the iLO network settings or Onboard Administrator settings and refer to the iLO User Guide.</p>
 
-<p>iLO.0.10.InvalidEngineID</p>
+**iLO.0.10.InvalidEngineID**
 <p>EngineID should be a hexadecimal number starting with 0x (for example, 0x0102030405abcdef). The string length should be an even number, greater than or equal to 6 characters (excluding the "0x"), and less than or equal to 32 characters.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the operation using an EngineID within the specified parameters.</p>
 
-<p>iLO.0.10.InvalidIndex</p>
+**iLO.0.10.InvalidIndex**
 <p>The Index is not valid.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Adhere to the indexes supported in the self links.</p>
 
-<p>iLO.0.10.InvalidLicenseKey</p>
+**iLO.0.10.InvalidLicenseKey**
 <p>The license key is not valid.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the operation using a valid license key.</p>
 
-<p>iLO.0.10.InvalidOperationForAutoPowerOnState</p>
+**iLO.0.10.InvalidOperationForAutoPowerOnState**
 <p>The operation was not successful because the current auto power on mode specifies power is to remain off.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Verify that the system auto power on mode is set to turn power on or follow the previous power setting.</p>
 
-<p>iLO.0.10.InvalidOperationForSystemState</p>
+**iLO.0.10.InvalidOperationForSystemState**
 <p>The operation was not successful due to the current power state (for example, attempting to turn the power off when it is already off).</p>
 <p>Severity: Warning</p>
 <p>Resolution: Verify that the system is in the correct power state, and then retry the operation.</p>
 
-<p>iLO.0.10.InvalidPassphraseLength</p>
+**iLO.0.10.InvalidPassphraseLength**
 <p>The passphrase must contain 8 to 49 characters.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Correct the passphrase, and then retry the operation.</p>
 
-<p>iLO.0.10.InvalidPasswordLength</p>
+**iLO.0.10.InvalidPasswordLength**
 <p>The password length is not valid.</p>
 <p>Severity: Critical</p>
 <p>Resolution: Retry the operation using a corrected password.</p>
 
-<p>iLO.0.10.LicenseKeyNotSupported</p>
+**<iLO.0.10.LicenseKeyNotSupported**
 <p>The use of a license key is not supported on this system.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.LicenseKeyRequired</p>
+**iLO.0.10.LicenseKeyRequired**
 <p>An iLO license key is required to use this operation or feature.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Install a license key (Advanced or Scale Out) to use this feature.</p>
 
-<p>iLO.0.10.LoginAttemptDelayed</p>
+**iLO.0.10.LoginAttemptDelayed**
 <p>The login was not successful, so the service enforces a delay before another login is allowed.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Wait for the delay time to expire, and then retry the login.</p>
 
-<p>iLO.0.10.LoginAttemptDelayedSeconds</p>
+**iLO.0.10.LoginAttemptDelayedSeconds**
 <p>The login was not successful, so the service enforces a delay before another login is allowed.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.MaxProviders</p>
+**iLO.0.10.MaxProviders**
 <p>The maximum number of providers are already registered.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.MaxVirtualMediaConnectionEstablished</p>
+**iLO.0.10.MaxVirtualMediaConnectionEstablished**
 <p>No more Virtual Media connections are available, because the maximum number of connections are already established.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Close an established Virtual Media connection, and then retry creating or opening another connection.</p>
 
-<p>iLO.0.10.MembistVariablesNotSupported</p>
+**iLO.0.10.MembistVariablesNotSupported**
 <p>Membist variables are not supported on the system.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.NoEventSubscriptions</p>
+**iLO.0.10.NoEventSubscriptions**
 <p>There are no event subscriptions registerd.</p>
 <p>Severity: Warning</p>
 <p>Resolution: </p>
 
-<p>iLO.0.10.NoPowerMetering</p>
+**iLO.0.10.NoPowerMetering**
 <p>No support for power metering available on platform.</p>
 <p>Severity: OK</p>
 <p>Resolution: Enable Power Metering on platform if supported.</p>
 
-<p>iLO.0.10.NoSNMPAlertDestinationsConfigured</p>
+**iLO.0.10.NoSNMPAlertDestinationsConfigured**
 <p>No SNMP alert destinations are configured.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Disable SNMP pass-thru, modify the property, and then re-enable SNMP pass-thru.</p>
 
-<p>iLO.0.10.NoSamples</p>
+**iLO.0.10.NoSamples**
 <p>No power history samples are available.</p>
 <p>Severity: OK</p>
 <p>Resolution: To accumulate power history samples, power on the server, and then wait at least 5 minutes.</p>
 
-<p>iLO.0.10.NoSpaceforDNSName</p>
+**iLO.0.10.NoSpaceforDNSName**
 <p>No space to store DNS name.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Make sure SSO database has enough space to store DNS name.</p>
 
-<p>iLO.0.10.NoVirtualMediaConnectionAvailable</p>
+**iLO.0.10.NoVirtualMediaConnectionAvailable**
 <p>No Virtual Media connections exist to perform the operation.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Create or open a Virtual Media connection, and then retry the operation.</p>
 
-<p>iLO.0.10.NotSupportedOnNIC</p>
+**iLO.0.10.NotSupportedOnNIC**
 <p>This property is not supported by the indicated network port.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Do not specify this property on the indicated network port.</p>
 
-<p>iLO.0.10.NotValidIPAddrOrDNS</p>
+**iLO.0.10.NotValidIPAddrOrDNS**
 <p>The value for the property is not a valid IPv4/v6 address or DNS name.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Correct the IPv4/v6 address or DNS name, and then retry the operation.</p>
 
-<p>iLO.0.10.NotValidIPAddress</p>
+**iLO.0.10.NotValidIPAddress**
 <p>The value for the property is not a valid IP address.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Use a valid IP address.</p>
 
-<p>iLO.0.10.NotValidSubnetMask</p>
+**iLO.0.10.NotValidSubnetMask**
 <p>The value for the property is not a valid subnet mask.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Use a valid subnet mask.</p>
 
-<p>iLO.0.10.PowerCapOACntrld</p>
+**iLO.0.10.PowerCapOACntrld**
 <p>The enclosure Onboard Administrator is currently managing the power cap.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Use Onboard Administrator to Manage the PowerCap</p>
 
-<p>iLO.0.10.PowerCapROMCntrld</p>
+**iLO.0.10.PowerCapROMCntrld**
 <p>The System ROM is currently managing the power cap.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Enable HP RESTful API management of the power cap in System ROM</p>
 
-<p>iLO.0.10.PowerValueBadParam</p>
+**iLO.0.10.PowerValueBadParam**
 <p>The power cap value is not valid.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the operation using a corrected value.</p>
 
-<p>iLO.0.10.PowerValueInvalidCalibrationData</p>
+**iLO.0.10.PowerValueInvalidCalibrationData**
 <p>The request to set the power cap failed. Invalid power cap calibration data. The Power Cap feature is currently unavailable.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Restart the server to retrieve calibration data from initial POST.</p>
 
-<p>iLO.0.10.PowerValueNotOptimal</p>
+**iLO.0.10.PowerValueNotOptimal**
 <p>Power caps set for less than 50% of the difference between maximum and minimum power may become unreachable due to changes in the server. Power caps set for less than 20% are not recommended.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Please provide an optimal value in integer considering the power cap range.</p>
 
-<p>iLO.0.10.PowerValueUnAvailable</p>
+**iLO.0.10.PowerValueUnAvailable**
 <p>Advanced power capping is not currently available due to the system configuration or state.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Change the system configuration or wait for the system to become fully initialized, and then retry the operation.</p>
 
-<p>iLO.0.10.PowerValueUnSupported</p>
+**iLO.0.10.PowerValueUnSupported**
 <p>Advanced power capping is not supported on this system.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.PrimaryESKMServerAccessible</p>
+**iLO.0.10.PrimaryESKMServerAccessible**
 <p>Only the primary ESKM server is accessible.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.PrimarySecondaryAddressesResolveToSameServer</p>
+**iLO.0.10.PrimarySecondaryAddressesResolveToSameServer**
 <p>Primary and secondary ESKM server addresses resolve to the same server.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.PrimarySecondaryESKMServersAccessible</p>
+**iLO.0.10.PrimarySecondaryESKMServersAccessible**
 <p>Both primary and secondary ESKM servers are accessible.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.PropertyValueBadParam</p>
+**iLO.0.10.PropertyValueBadParam**
 <p>The property value is not valid.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the operation using a corrected value.</p>
 
-<p>iLO.0.10.PropertyValueExceedsMaxLength</p>
+**iLO.0.10.PropertyValueExceedsMaxLength**
 <p>The value for the property exceeds the maximum length.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Correct the value for the property in the request body, and then retry the operation.</p>
 
-<p>iLO.0.10.PropertyValueIncompatible</p>
+**iLO.0.10.PropertyValueIncompatible**
 <p>The value for the property is the correct type, but this value is incompatible with the current value of another property.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Correct the value for the property in the request body, and then retry the operation.</p>
 
-<p>iLO.0.10.PropertyValueOutOfRange</p>
+**iLO.0.10.PropertyValueOutOfRange**
 <p>The value for the property is out of range.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Correct the value for the property in the request body, and then retry the operation.</p>
 
-<p>iLO.0.10.PropertyValueRequired</p>
+**iLO.0.10.PropertyValueRequired**
 <p>Indicates that a property was required but not specified.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Include the required property in the request body and then retry the operation.</p>
 
-<p>iLO.0.10.RepairNotSupported</p>
+**iLO.0.10.RepairNotSupported**
 <p>IML event with this severity is not supported to be repaired. IML events with Critical or Warning severities can marked as repaired.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Please do not try to repair IML events with severity other than Critical or Warning.</p>
 
-<p>iLO.0.10.RequiredPropertyMissing</p>
+**iLO.0.10.RequiredPropertyMissing**
 <p>Indicates that a required property is not specified.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Include the required property in the request body and then retry the operation.</p>
 <p>iLO.0.10.ResetInProgress</p>
 
-<p>An iLO reset is in progress.</p>
+**An iLO reset is in progress.**
 <p>Severity: Warning</p>
 <p>Resolution: Wait for iLO reset to complete, and then retry the operation.</p>
 
-<p>iLO.0.10.ResetRequired</p>
+**iLO.0.10.ResetRequired**
 <p>One or more properties were changed, but these changes will not take effect until the iLO is reset.</p>
 <p>Severity: Warning</p>
 <p>Resolution: To enable the changed properties, reset the iLO.</p>
 
-<p>iLO.0.10.ResourceBeingFlashed</p>
+**iLO.0.10.ResourceBeingFlashed**
 <p>The change to the requested resource failed because the resource is being flashed.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the operation when the firmware upgrade has completed.</p>
 
-<p>iLO.0.10.ResourceInUseWithDetail</p>
+**iLO.0.10.ResourceInUseWithDetail**
 <p>The change could not be made because the resource was in use or in a transitioning state.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the request.</p>
 
-<p>iLO.0.10.ResourceTemporarilyUnavailable</p>
+**iLO.0.10.ResourceTemporarilyUnavailable**
 <p>The resource is temporarily unavailable because the firmware is being flashed.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the operation when the firmware upgrade has completed.</p>
 
-<p>iLO.0.10.SMBIOSRecordNotFound</p>
+**iLO.0.10.SMBIOSRecordNotFound**
 <p>The SMBIOS record type is not found or is not supported on the system.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Reset the system to update the SMBIOS records. If the problem persists then the SMBIOS record type is not supported.</p>
 
-<p>iLO.0.10.SNMPAgentlessEnabled</p>
+**iLO.0.10.SNMPAgentlessEnabled**
 <p>Modifying SNMP properties is not possible while SNMP is configured in Agentless mode.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Disable Agentless mode, modify the properties, and then re-enable Agentless mode.</p>
 
-<p>iLO.0.10.SNMPAlertDisabled</p>
+**iLO.0.10.SNMPAlertDisabled**
 <p>The operation could not be completed because SNMP alerts are disabled.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Enable SNMP alerts and retry the operation.</p>
 
-<p>iLO.0.10.SNMPDisabled</p>
+**iLO.0.10.SNMPDisabled**
 <p>Modifying SNMP properties is not possible with SNMP disabled.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Enable SNMP, and then modify the SNMP properties.</p>
 
-<p>iLO.0.10.SNMPPassthruEnabled</p>
+**iLO.0.10.SNMPPassthruEnabled**
 <p>Modifying SNMP properties is not possible while SNMP is configured in pass-thru mode.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Configure SNMP 'Agentless' mode, modify the property, and then re-configure SNMP for 'Passthru' mode.</p>
 
-<p>iLO.0.10.SNMPTestAlertFailed</p>
+**iLO.0.10.SNMPTestAlertFailed**
 <p>The SNMP Test Alert did not send successfully.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Verify the test alert content and retry.</p>
 
-<p>iLO.0.10.SNTPConfigurationManagedByDHCPAndIsReadOnly</p>
+**iLO.0.10.SNTPConfigurationManagedByDHCPAndIsReadOnly**
 <p>SNTP configuration is currently managed by DHCP and is therefore read-only.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Disable SNTP configuration options in both DHCPv4 and DHCPv6 (see /Managers/n/NICs), and then reconfigure SNTP as desired with static settings.</p>
 
-<p>iLO.0.10.SSOCertficateEmpty</p>
+**iLO.0.10.SSOCertficateEmpty**
 <p>SSO Certificate is Empty.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.SSOCertificateReadError</p>
+**iLO.0.10.SSOCertificateReadError**
 <p>SSO Certificate Read Error.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the request with valid SSO certificate.</p>
 
-<p>iLO.0.10.SSONoSpaceError</p>
+**iLO.0.10.SSONoSpaceError**
 <p>No space to store SSO certificate.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Make sure SSO database has enough space to store SSO certificate.</p>
 
-<p>iLO.0.10.SSORecordNotFound</p>
+**iLO.0.10.SSORecordNotFound**
 <p>SSO Record Not Found.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.SecondaryESKMServerAccessible</p>
+**iLO.0.10.SecondaryESKMServerAccessible**
 <p>Only the secondary ESKM server is accessible.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.SuccessFeedback</p>
+**iLO.0.10.SuccessFeedback**
 <p>The operation completed successfully.</p>
 <p>Severity: OK</p>
 <p>Resolution: None</p>
 
-<p>iLO.0.10.SyslogFeatureDisabled</p>
+**iLO.0.10.SyslogFeatureDisabled**
 <p>Remote Syslog feature is disabled.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Enable remote syslog feature to send test syslog message.</p>
 
-<p>iLO.0.10.SystemResetRequired</p>
+**iLO.0.10.SystemResetRequired**
 <p>The system properties were correctly changed, but will not take effect until the system is reset.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Reset system for the settings to take effect.</p>
 
-<p>iLO.0.10.TokenRequired</p>
+**iLO.0.10.TokenRequired**
 <p>Proper 'X-HPRESTFULAPI-AuthToken' authorization token not provided.</p>
 <p>Severity: Critical</p>
 <p>Resolution: Create proper 'X-HPRESTFULAPI-AuthToken' authorization token. Send token in using the proper HTTP header.</p>
 
-<p>iLO.0.10.UnableModifyRights</p>
+**iLO.0.10.UnableModifyRights**
 <p>Unable to modify user rights.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.UnableToModifyDueToMissingComponent</p>
+**iLO.0.10.UnableToModifyDueToMissingComponent**
 <p>The value for the property cannot be changed because a related hardware component is not installed.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Install the hardware component and retry the operation.</p>
 
-<p>iLO.0.10.UnableToModifyDuringSystemPOST</p>
+**iLO.0.10.UnableToModifyDuringSystemPOST**
 <p>The value for the property cannot be changed while the computer system BIOS is in POST.</p>
 <p>Severity: Warning</p>
 <p>Resolution: After the computer system is either fully booted or powered off, retry the operation.</p>
 
-<p>iLO.0.10.UnauthorizedLoginAttempt</p>
+**iLO.0.10.UnauthorizedLoginAttempt**
 <p>The login was not successful, because the supplied credentials could not be authorized.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Log in with authorized user name and password credentials.</p>
 
-<p>iLO.0.10.UnsupportedOperation</p>
+**iLO.0.10.UnsupportedOperation**
 <p>This operation is not supported by RIS for the current system.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.UnsupportedOperationInLegacyBootMode</p>
+**iLO.0.10.UnsupportedOperationInLegacyBootMode**
 <p>This operation is not supported when the system Boot Mode is set to Legacy BIOS.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Change the Boot Mode to UEFI and retry the operation.</p>
 
-<p>iLO.0.10.UnsupportedOperationInSystemBIOS</p>
+**iLO.0.10.UnsupportedOperationInSystemBIOS**
 <p>This operation is not supported by the current version of the system BIOS.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLO.0.10.UserAlreadyExist</p>
+**iLO.0.10.UserAlreadyExist**
 <p>The user or login user name already exists.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Try a different user or login user name.</p>
 
-<p>iLO.0.10.UserNameAlreadyExists</p>
+**iLO.0.10.UserNameAlreadyExists**
 <p>Duplicate SNMPv3 User.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Enter a different name and try again.</p>
 
-<p>iLOEvents.0.9.AdapterConfigurationChange</p>
+**iLOEvents.0.9.AdapterConfigurationChange**
 <p>Severity: Ok</p>
 <p>Resolution: None</p>
 
-<p>iLOEvents.0.9.CorrectableOrUncorrectableMemoryErrors</p>
+**iLOEvents.0.9.CorrectableOrUncorrectableMemoryErrors**
 <p>Correctable or uncorrectable Memory Errors Detected. Correctable errors have been corrected, but the memory module should be replaced. Value 0 for CPU means memory is not Processor based.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Replace the failing memory module.</p>
 
-<p>iLOEvents.0.9.DeviceDiscoveryStatus</p>
+**iLOEvents.0.9.DeviceDiscoveryStatus**
 <p>The server device discovery status has changed.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.FanDegraded</p>
+**iLOEvents.0.9.FanDegraded**
 <p>The fault tolerant fan condition has been set to degraded for the specified chassis and fan.</p>
 <p>Severity: Critical</p>
 <p>Resolution: Replace the failing fan.</p>
 
-<p>iLOEvents.0.9.FanFailed</p>
+**iLOEvents.0.9.FanFailed**
 <p>The fault tolerant fan condition has been set to failed for the specified chassis and fan.</p>
 <p>Severity: Critical</p>
 <p>Resolution: Replace the failed fan.</p>
 
-<p>iLOEvents.0.9.FanInserted</p>
+**iLOEvents.0.9.FanInserted**
 <p>A fault tolerant fan has been inserted into the specified chassis and fan location.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.FanRedundancyLost</p>
+**iLOEvents.0.9.FanRedundancyLost**
 <p>The fault tolerant fans have lost redundancy for the specified chassis.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Check the system fans for a failure.</p>
 
-<p>iLOEvents.0.9.FanRedundancyRestored</p>
+**iLOEvents.0.9.FanRedundancyRestored**
 <p>The fault tolerant fans have returned to a redundant state for the specified chassis.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.FanRemoved</p>
+**iLOEvents.0.9.FanRemoved**
 <p>A fault tolerant fan has been removed from the specified chassis and fan location.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.FirmwareFlashStatusChanged</p>
+**iLOEvents.0.9.FirmwareFlashStatusChanged**
 <p>The firmware flash status has changed</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ILOToInsightRemoteSupportCommunicationFailure</p>
+**iLOEvents.0.9.ILOToInsightRemoteSupportCommunicationFailure**
 <p>iLO to Insight Remote Support or Insight Online communication failed.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Please check the connectivity to Insight Remote Support or Insight Online Host.</p>
 
-<p>iLOEvents.0.9.IndicatorLEDStateChanged</p>
+**iLOEvents.0.9.IndicatorLEDStateChanged**
 <p>The state of the indicator LED has changed</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.MirroredMemoryEngaged</p>
+**iLOEvents.0.9.MirroredMemoryEngaged**
 <p>Advanced Memory Protection Mirrored Memory Engaged. The Advanced Memory Protection subsystem has detected a memory fault. Mirrored Memory has been activated. </p>
 <p>Severity: Warning</p>
 <p>Resolution: Replace the faulty memory.</p>
 
-<p>iLOEvents.0.9.POSTErrorsOccurred</p>
+**iLOEvents.0.9.POSTErrorsOccurred**
 <p>One or more POST errors occurred. Power On Self-Test (POST) errors occur during the server restart process. Details of the POST error messages can be found in Integrated Management Log </p>
 <p>Severity: Warning</p>
 <p>Resolution: Refer to the Integrated Management Log for details on the Power on self-test error.</p>
 
-<p>iLOEvents.0.9.PowerRedundancyLost</p>
+**iLOEvents.0.9.PowerRedundancyLost**
 <p>The fault tolerant power supplies have lost redundancy for the specified chassis.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Check the system power supplies for a failure.</p>
 
-<p>iLOEvents.0.9.PowerRedundancyRestored</p>
+**iLOEvents.0.9.PowerRedundancyRestored**
 <p>The fault tolerant power supplies have returned to a redundant state for the specified chassis.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.PowerSupplyACPowerLoss</p>
+**iLOEvents.0.9.PowerSupplyACPowerLoss**
 <p>Power supply AC power loss for the specified chassis and bay location.</p>
 <p>Severity: Critical</p>
 <p>Resolution: Check the power source for the specified power supply.</p>
 
-<p>iLOEvents.0.9.PowerSupplyDegraded</p>
+**iLOEvents.0.9.PowerSupplyDegraded**
 <p>The fault tolerant power supply condition has been set to degraded for the specified chassis and bay location.</p>
 <p>Severity: Critical</p>
 <p>Resolution: Replace the failing power supply.</p>
@@ -905,132 +905,132 @@ iLO.0.10.EmptyDNSName
 <p>Severity: Critical</p>
 <p>Resolution: Replace the failed power supply.</p>
 
-<p>iLOEvents.0.9.PowerSupplyInserted</p>
+**iLOEvents.0.9.PowerSupplyInserted**
 <p>A fault tolerant power supply has been inserted into the specified chassis and bay location.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.PowerSupplyOK</p>
+**iLOEvents.0.9.PowerSupplyOK**
 <p>The fault tolerant power supply condition has been set back to the OK state for the specified chassis and bay location.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.PowerSupplyRemoved</p>
+**iLOEvents.0.9.PowerSupplyRemoved**
 <p>A fault tolerant power supply has been removed from the specified chassis and bay location.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ResourceAdded</p>
+**iLOEvents.0.9.ResourceAdded**
 <p>Resource added.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ResourceRemoved</p>
+**iLOEvents.0.9.ResourceRemoved**
 <p>Resource removed.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ResourceStatusChanged</p>
+**iLOEvents.0.9.ResourceStatusChanged**
 <p>Resource status changed.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ResourceUpdated</p>
+**iLOEvents.0.9.ResourceUpdated**
 <p>Resource updated.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.SNMPAuthenticationFailure</p>
+**iLOEvents.0.9.SNMPAuthenticationFailure**
 <p>An unauthorized user attempted to access the iLO via SNMP</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.SecurityOverrideDisengaged</p>
+**iLOEvents.0.9.SecurityOverrideDisengaged**
 <p>Security override disengaged. iLO firmware has detected the security override jumper has been toggled to the disengaged position.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.SecurityOverrideEngaged</p>
+**iLOEvents.0.9.SecurityOverrideEngaged**
 <p>Security override engaged. iLO firmware has detected the security override jumper has been toggled to the engaged position.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ServerHardwareSignatureChanged</p>
+**iLOEvents.0.9.ServerHardwareSignatureChanged**
 <p>The server hardware signature has changed. This can be caused by addition or removal of Mezziane cards or relocation of the server.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ServerOperational</p>
+**iLOEvents.0.9.ServerOperational**
 <p>The server is operational again. The server has previously been shutdown due to a thermal anomaly on the server and has just become operational again.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ServerPostComplete</p>
+**iLOEvents.0.9.ServerPostComplete**
 <p>The server has reached Power On Self Test complete.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ServerPowerOnFailure</p>
+**iLOEvents.0.9.ServerPowerOnFailure**
 <p>A request was made to power on the server, however the server could not be powered on due to a failure condition.</p>
 <p>Severity: Critical</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ServerPoweredOff</p>
+**iLOEvents.0.9.ServerPoweredOff**
 <p>The server has been powered off.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ServerPoweredOn</p>
+**iLOEvents.0.9.ServerPoweredOn**
 <p>The server has been powered on.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ServerResetDetected</p>
+**iLOEvents.0.9.ServerResetDetected**
 <p>Server Reset Detected. iLO firmware has detected a server reset.</p>
 <p>Severity: Critical</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.SystemBatteryFailed</p>
+**piLOEvents.0.9.SystemBatteryFailed**
 <p>The system battery condition has been set to failed for the specified chassis and index location.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Replace the failed battery.</p>
 
-<p>iLOEvents.0.9.SystemBatteryRemoved</p>
+**iLOEvents.0.9.SystemBatteryRemoved**
 <p>The system battery condition has removed for the specified chassis and index location.</p>
 <p>Severity: Warning</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.ThermalStatusDegradedSysContinue</p>
+**iLOEvents.0.9.ThermalStatusDegradedSysContinue**
 <p>The temperature status has been set to degraded in the specified chassis and location. The server's temperature is outside of the normal operating range.</p>
 <p>Severity: Critical</p>
 <p>Resolution: Check the system for hardware failures and verify the environment is properly cooled.</p>
 
-<p>iLOEvents.0.9.ThermalStatusDegradedSysShutdown</p>
+**iLOEvents.0.9.ThermalStatusDegradedSysShutdown**
 <p>The temperature status has been set to degraded in the specified chassis and location. The server's temperature is outside of the normal operating range.</p>
 <p>Severity: Critical</p>
 <p>Resolution: Check the system for hardware failures and verify the environment is properly cooled.</p>
 
-<p>iLOEvents.0.9.ThermalStatusOK</p>
+**iLOEvents.0.9.ThermalStatusOK**
 <p>The temperature status has been set to ok in the specified chassis and location. The server's temperature has returned to the normal operating range.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>iLOEvents.0.9.UnauthorizedLoginAttempts</p>
+**iLOEvents.0.9.UnauthorizedLoginAttempts**
 <p>iLO firmware has detected multiple unauthorized login attempts.</p>
 <p>Severity: OK</p>
 <p>Resolution: Check the iLO log for more information on the login failure.</p>
 
-<p>iLOEvents.0.9.iLOReset</p>
+**iLOEvents.0.9.iLOReset**
 <p>iLO reset pending</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
 
-<p>Base.0.10.AccountNotModified</p>
+**Base.0.10.AccountNotModified**
 <p>The request was unable to modify the account.</p>
 <p>Severity: Warning</p>
 <p>Resolution: If the operation did not complete, check the authorization or the request body for issues and resubmit the request.</p>
 
-<p>Base.0.10.AccountRemoved</p>
+**Base.0.10.AccountRemoved**
 <p>The account was removed successfully.</p>
 <p>Severity: OK</p>
 <p>Resolution: None.</p>
