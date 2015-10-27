@@ -68,13 +68,8 @@ This property is a member of <a href="#LogEntry">LogEntry</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Oem"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
+
 <h4>HTTP Operations</h4>
 <table>
 <tr>
@@ -286,15 +281,9 @@ This property is a member of <a href="#LogEntry">LogEntry</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Hp-IML"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Hp-iLOEventLog"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
+
 <h4>HTTP Operations</h4>
 <table>
 <tr>
@@ -351,17 +340,10 @@ This property is a member of <a href="#LogEntry">LogEntry</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
-<!-- tag5 -->
+
 <h4>HTTP Operations</h4>
 <table>
 <tr>
