@@ -933,17 +933,9 @@ This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDi
 <div id="HpSmartStorageDiskDrive:TransferSpeedGbps" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="HpSmartStorageDiskDrive:TransferSpeedGbps">
 <p class="style1">
 <em><i>This property is not implemented in iLO 4 and is reserved for future use.</i></em>
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
-<p><p></p>
-<div>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">Integer</div>
-</div>
-<div>
-<!-- tag5 -->
+
 <h4>HTTP Operations</h4>
 <table>
 <tr>
