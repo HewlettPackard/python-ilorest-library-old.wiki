@@ -9,13 +9,9 @@
 Resource Instances
 </h4>
 
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/EventService">/rest/v1/EventService</a>
-</p>
+[/rest/v1/EventService](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/EventService)
 
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
 
 <p>This is the schema definition for the Event Service. It represents the properties for the service itself and has links to the actual list of subscriptions.</p>
 
@@ -31,9 +27,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 "DeliveryRetryAttempts"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">This is the number of attempts an event posting is retried before the subscription is terminated.</div>
 </div>
 
@@ -65,9 +60,8 @@ Rendered if supported by the implementation or omitted if not.
 "DeliveryRetryIntervalInSeconds"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">This represents the number of seconds between retry attempts for sending any given Event</div>
 </div>
 
@@ -99,9 +93,8 @@ Rendered if supported by the implementation or omitted if not.
 "DeliveryRetryIntervalSeconds"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">This represents the number of seconds between retry attempts for sending any given Event</div>
 </div>
 
@@ -133,9 +126,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/RequestedMaxEventsToQueueDefault"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">This represents the default number of events the service should queue.</div>
 </div>
 
@@ -169,9 +161,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/RetireOldEventInMinutesDefault"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">This represents the default number of minutes until an event is expired.</div>
 </div>
 
@@ -205,9 +196,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/TTLCountDefault"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">The default number of TTLUnits until this listener destination subscription expires. It may be renewed prior to expire to reset the Time to Live counter. The value 999999 is reserved to mean a perpetual subscription.</div>
 </div>
 
@@ -241,9 +231,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/TTLUnitsDefault"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">The default time unit used to measure the subscription time of this listener destination. This is the units for TTLCount and is used to express the subscription lifetime of the listener destination.</div>
 </div>
 
@@ -278,9 +267,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Status/Health"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
 </div>
 <div id="EventService:Status/Health" class="ExternalDoc">
@@ -311,9 +299,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="EventService:Status/HealthRollUp" class="ExternalDoc">
@@ -344,9 +331,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/HealthRollup"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="EventService:Status/HealthRollup" class="ExternalDoc">
@@ -377,9 +363,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
 </div>
 <div id="EventService:Status/State" class="ExternalDoc">
@@ -413,9 +398,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "SubscriptionRemovalAction"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">This property indicates what the service will do to an event subscription after the number of delivery retry attempts has been exhausted.</div>
 </div>
 <div id="EventService:SubscriptionRemovalAction" class="ExternalDoc">
@@ -446,9 +430,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SubscriptionRemovalTimeIntervalInMinutes"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#EventService">EventService</a></p>
+This property is a member of [EventService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type)
+
 <div class="PropertyDescription">This is the minimum amount of time after the failed events that the service will wait before doing the SubscriptionRemovalAction.</div>
 </div>
 <div id="EventService:SubscriptionRemovalTimeIntervalInMinutes" class="ExternalDoc">
