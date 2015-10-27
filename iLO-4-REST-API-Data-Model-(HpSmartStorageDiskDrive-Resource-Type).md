@@ -358,7 +358,6 @@ This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDi
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "SAS"
 "SATA"
 "NVME"
