@@ -38,10 +38,6 @@ This property is a member of <a href="#LogService">LogService</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">Integer
 greater than or equal to 0.
-</div>
-</div>
-<div>
-<!-- tag5 -->
 <h4>HTTP Operations</h4>
 <table>
 <tr>
