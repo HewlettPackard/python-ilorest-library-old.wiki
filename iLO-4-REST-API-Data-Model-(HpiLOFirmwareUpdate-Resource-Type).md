@@ -319,10 +319,6 @@ POST Action "InstallFromURI"
 <div id="HpiLOFirmwareUpdate:InstallFromURI" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="HpiLOFirmwareUpdate:InstallFromURI">
 <p class="style1">
 Causes iLO 4 to GET and flash the firmware image indicated by FirmwareURI.
-</p>
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
 <p><h4 class="PropertyName">
 Parameter "FirmwareURI"
 </h4>
