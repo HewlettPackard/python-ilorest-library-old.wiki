@@ -34,11 +34,14 @@ To learn more about Redfish 1.0 and the HP RESTful API, see _Managing HP Servers
 
 This document has three main sections. 
 
-The **[Resource Map](#ResourceMap)** documents the resources in the data model including the URIs and types of the resources as well as the relationships between resources. Not all implementations of the API will contain all the resources in this table and the model may expand in future versions of firmware.
+The [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model/_edit#resource-map) documents the resources in the data model including the URIs and types of the resources as well as the relationships between resources. Not all implementations of the API will contain all the resources in this table and the model may expand in future versions of firmware.
 
-The **[Data Model Type Reference](#DataModelTypeReference)** contains a chapter for each resource type and a section for each property in each resource type. 
+The [Data Model Type Reference](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Data-Model-Type-Reference)#data-model-type-reference) contains a chapter for each resource type and a section for each property in each resource type. 
 
-The **[Message Reference](#MessageReference)** documents the MessageID values that may be returned in [ExtendedError](#ExtendedError) responses to HTTP operations.
+The [Message Reference](https://github.com/HewlettPackard/python-proliant-sdk/wiki/Message-Reference#message-reference) documents the MessageID values that may be returned in [ExtendedError](#ExtendedError) responses to HTTP operations.
+
+[Resource Map]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map
+[ServiceRoot]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ServiceRoot-Resource-Type)#serviceroot-resource-type
 
 # Resource Map
 
@@ -49,8 +52,7 @@ This section documents the resource map. Not all resources will be present in al
 <tr class="RrcMapEntry">
 <td class="RrcMapFromUri" id="/rest/v1">/rest/v1</td>
 <td class="RrcMapFromType">
-<a href="#ServiceRoot">ServiceRoot</a>
-</td>
+<a href= "#ServiceRoot">ServiceRoot</a> </td>
 <td class="RrcMapVerb">
 HTTP Allow: 
 GET</td>
