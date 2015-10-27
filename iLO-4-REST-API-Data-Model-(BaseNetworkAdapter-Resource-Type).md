@@ -8,13 +8,9 @@
 Resource Instances
 </h4>
 
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/NetworkAdapters/{item}">/rest/v1/Systems/{item}/NetworkAdapters/{item}</a>
-</p>
+[/rest/v1/AccountService ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/AccountService)
 
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
 
 <p></p>
 
@@ -30,11 +26,12 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 "Firmware/Current/VersionString"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+
+
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">This string represents the version of the firmware image.</div>
-</div>
+
 
 <div id="BaseNetworkAdapter:Firmware/Current/VersionString" class="ExternalDoc">
 <!-- tag3 -->
@@ -64,9 +61,9 @@ The value of this property may also be null if it is unavailable at the time of 
 "PartNumber"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">The device part number.</div>
 </div>
 
@@ -98,9 +95,9 @@ The value of this property may also be null if it is unavailable at the time of 
 "PhysicalPorts[]/FullDuplex"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">Full-duplex data transmission means that data can be transmitted in both directions on a signal carrier at the same time.</div>
 </div>
 
@@ -134,9 +131,9 @@ The value of this property may also be null if it is unavailable at the time of 
 "PhysicalPorts[]/IPv4Addresses[]/Address"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">This is the IPv4 Address.</div>
 </div>
 
@@ -168,9 +165,9 @@ The value of this property may also be null if it is unavailable at the time of 
 "PhysicalPorts[]/IPv6Addresses[]/Address"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">This is the IPv6 Address.</div>
 </div>
 
@@ -202,9 +199,9 @@ The value of this property may also be null if it is unavailable at the time of 
 "PhysicalPorts[]/MacAddress"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">The port MAC address.</div>
 </div>
 
@@ -236,9 +233,8 @@ The value of this property may also be null if it is unavailable at the time of 
 "PhysicalPorts[]/Oem/Hp/BadReceives"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">A count of frames that were received by the adapter but which had an error. This counter is the sum of mib items cpqNicIfPhysAdapterAlignmentErrors, cpqNicIfPhysAdapterFCSErrors, cpqNicIfPhysAdapterFrameTooLongs, and cpqNicIfPhysAdapterInternalMacReceiveErrors. If this counter increments frequently, check the more detailed error statistics and take appropriate action.</div>
 </div>
 
@@ -270,9 +266,8 @@ The value of this property may also be null if it is unavailable at the time of 
 "PhysicalPorts[]/Oem/Hp/BadTransmits"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">A count of frames that were not transmitted by the adapter because of an error. This counter is the sum of MIB items cpqNicIfPhysAdapterDeferredTransmissions, cpqNicIfPhysAdapterLateCollisions, cpqNicIfPhysAdapterExcessiveCollisions, cpqNicIfPhysAdapterCarrierSenseErrors, and cpqNicIfPhysAdapterInternalMacTransmitErrors. If this counter increments frequently, check the more detailed error statistics and take appropriate action.</div>
 </div>
 
@@ -304,9 +299,8 @@ The value of this property may also be null if it is unavailable at the time of 
 "PhysicalPorts[]/Oem/Hp/GoodReceives"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">A count of frames successfully received by the physical adapter.</div>
 </div>
 
@@ -338,9 +332,8 @@ The value of this property may also be null if it is unavailable at the time of 
 "PhysicalPorts[]/Oem/Hp/GoodTransmits"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">A count of frames successfully transmitted by the physical adapter.</div>
 </div>
 
@@ -406,9 +399,8 @@ The value of this property may also be null if it is unavailable at the time of 
 "PhysicalPorts[]/Oem/Hp/Team"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">If a port is configured for NIC teaming, the name of the configured link between the physical ports that form a logical network adapter. This value is displayed for system NICs only (embedded and stand-up).</div>
 </div>
 
@@ -474,9 +466,8 @@ The value of this property may also be null if it is unavailable at the time of 
 "PhysicalPorts[]/Status/Health"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
 </div>
 
@@ -511,9 +502,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PhysicalPorts[]/Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="BaseNetworkAdapter:PhysicalPorts[]/Status/HealthRollUp" class="ExternalDoc">
@@ -544,9 +534,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PhysicalPorts[]/Status/HealthRollup"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="BaseNetworkAdapter:PhysicalPorts[]/Status/HealthRollup" class="ExternalDoc">
@@ -577,9 +566,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PhysicalPorts[]/Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
 </div>
 <div id="BaseNetworkAdapter:PhysicalPorts[]/Status/State" class="ExternalDoc">
@@ -613,9 +601,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PhysicalPorts[]/UEFIDevicePath"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">UEFIDevice Path for correlation purposes</div>
 </div>
 <div id="BaseNetworkAdapter:PhysicalPorts[]/UEFIDevicePath" class="ExternalDoc">
@@ -641,9 +628,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "SerialNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">The device serial number.</div>
 </div>
 <div id="BaseNetworkAdapter:SerialNumber" class="ExternalDoc">
@@ -669,9 +655,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/Health"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
 </div>
 <div id="BaseNetworkAdapter:Status/Health" class="ExternalDoc">
@@ -701,9 +686,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="BaseNetworkAdapter:Status/HealthRollUp" class="ExternalDoc">
@@ -734,9 +718,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/HealthRollup"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="BaseNetworkAdapter:Status/HealthRollup" class="ExternalDoc">
@@ -767,9 +750,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
 </div>
 <div id="BaseNetworkAdapter:Status/State" class="ExternalDoc">
@@ -803,9 +785,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "StructuredName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">PCI device structured name in UTF-8 format (e.g. 'NIC.LOM.1.1' - see PCIDevices in /rest/v1/Systems/x/PCIDevices - this comes from SMBIOS</div>
 </div>
 <div id="BaseNetworkAdapter:StructuredName" class="ExternalDoc">
@@ -831,9 +812,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "UEFIDevicePath"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#BaseNetworkAdapter">BaseNetworkAdapter</a></p>
+This property is a member of [BaseNetworkAdapter](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type)
+
 <div class="PropertyDescription">UEFIDevice Path for correlation purposes</div>
 </div>
 <div id="BaseNetworkAdapter:UEFIDevicePath" class="ExternalDoc">
