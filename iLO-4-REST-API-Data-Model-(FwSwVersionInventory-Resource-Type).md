@@ -6,13 +6,11 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/FirmwareInventory">/rest/v1/Systems/{item}/FirmwareInventory</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/Systems/{item}/FirmwareInventory ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/FirmwareInventory)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="FwSwVersionInventory" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="FwSwVersionInventory">
 The FwSwVersionInventory resource publishes an inventory of current firmware versions on a specific ComputerSystem.&#160; The list of firmware items will vary by server model and configuration, but some common items include:<br/>
 <ul>
@@ -32,7 +30,8 @@ The "Name" property contains the user-readable firmware item name.
 </h3>
 <div>
 <p>
-This property is a member of <a href="#FwSwVersionInventory">FwSwVersionInventory</a></p>
+This property is a member of [FwSwVersionInventory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type)
+
 <div class="PropertyDescription">Determines if the item requires authentication to update.</div>
 </div>
 <div id="FwSwVersionInventory:Current/{FirmwareItem}[]/0/AuthenticationRequired" class="ExternalDoc">
@@ -60,9 +59,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Current/{FirmwareItem}[]/0/ImageSizeBytes"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#FwSwVersionInventory">FwSwVersionInventory</a></p>
+This property is a member of [FwSwVersionInventory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type)
+
 <div class="PropertyDescription">The size of the item's firmware image in bytes.</div>
 </div>
 <div id="FwSwVersionInventory:Current/{FirmwareItem}[]/0/ImageSizeBytes" class="ExternalDoc">
@@ -88,9 +86,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Current/{FirmwareItem}[]/0/InUse"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#FwSwVersionInventory">FwSwVersionInventory</a></p>
+This property is a member of [FwSwVersionInventory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type)
+
 <div class="PropertyDescription">Determines if the item is in use.</div>
 </div>
 <div id="FwSwVersionInventory:Current/{FirmwareItem}[]/0/InUse" class="ExternalDoc">
@@ -118,9 +115,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Current/{FirmwareItem}[]/0/Key"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#FwSwVersionInventory">FwSwVersionInventory</a></p>
+This property is a member of [FwSwVersionInventory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type)
+
 <div class="PropertyDescription">The family-specific key of the firmware item used for correlation to a component database.</div>
 </div>
 <div id="FwSwVersionInventory:Current/{FirmwareItem}[]/0/Key" class="ExternalDoc">
@@ -146,9 +142,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Current/{FirmwareItem}[]/0/Location"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#FwSwVersionInventory">FwSwVersionInventory</a></p>
+This property is a member of [FwSwVersionInventory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type)
+
 <div class="PropertyDescription">The location of the item.</div>
 </div>
 <div id="FwSwVersionInventory:Current/{FirmwareItem}[]/0/Location" class="ExternalDoc">
@@ -174,9 +169,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Current/{FirmwareItem}[]/0/ResetRequired"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#FwSwVersionInventory">FwSwVersionInventory</a></p>
+This property is a member of [FwSwVersionInventory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type)
+
 <div class="PropertyDescription">An update of this item requires a device reset to become active.</div>
 </div>
 <div id="FwSwVersionInventory:Current/{FirmwareItem}[]/0/ResetRequired" class="ExternalDoc">
@@ -204,9 +198,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Current/{FirmwareItem}[]/0/UEFIDevicePaths"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#FwSwVersionInventory">FwSwVersionInventory</a></p>
+This property is a member of [FwSwVersionInventory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type)
+
 <div class="PropertyDescription">The UEFI Device Path of the item.</div>
 </div>
 <div id="FwSwVersionInventory:Current/{FirmwareItem}[]/0/UEFIDevicePaths" class="ExternalDoc">
@@ -232,9 +225,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Current/{FirmwareItem}[]/0/UEFIImage"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#FwSwVersionInventory">FwSwVersionInventory</a></p>
+This property is a member of [FwSwVersionInventory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type)
+
 <div class="PropertyDescription">Determines if the item uses a UEFI firmware image.</div>
 </div>
 <div id="FwSwVersionInventory:Current/{FirmwareItem}[]/0/UEFIImage" class="ExternalDoc">
@@ -262,9 +254,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Current/{FirmwareItem}[]/0/Updateable"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#FwSwVersionInventory">FwSwVersionInventory</a></p>
+This property is a member of [FwSwVersionInventory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type)
+
 <div class="PropertyDescription">Determines if the item is updatable.</div>
 </div>
 <div id="FwSwVersionInventory:Current/{FirmwareItem}[]/0/Updateable" class="ExternalDoc">
@@ -292,9 +283,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Current/{FirmwareItem}[]/0/Version"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#FwSwVersionInventory">FwSwVersionInventory</a></p>
+This property is a member of [FwSwVersionInventory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type)
+
 <div class="PropertyDescription">A version number used for greater-than, less-than, equality comparison.</div>
 </div>
 <div id="FwSwVersionInventory:Current/{FirmwareItem}[]/0/Version" class="ExternalDoc">
@@ -320,9 +310,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Current/{FirmwareItem}[]/0/VersionString"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#FwSwVersionInventory">FwSwVersionInventory</a></p>
+This property is a member of [FwSwVersionInventory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type)
+
 <div class="PropertyDescription">The user-displayable version of the firmware item in string format</div>
 </div>
 <div id="FwSwVersionInventory:Current/{FirmwareItem}[]/0/VersionString" class="ExternalDoc">
