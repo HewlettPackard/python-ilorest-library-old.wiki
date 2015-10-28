@@ -8,13 +8,10 @@
 Resource Instances
 </h4>
 
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/DiskDrives/{item}">/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/DiskDrives/{item}</a>
-</p>
+[/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/DiskDrives/{item} ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/SmartStorage/ArrayControllers/{item}/DiskDrives/{item})
 
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
 
 <p>HpSmartStorageDiskDrive</p>
 
@@ -30,9 +27,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 "BlockSizeBytes"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Block size of the drive in bytes. This is the block size presented by the drive to clients such as the array controller or operating system.</div>
 </div>
 
@@ -64,9 +60,8 @@ Rendered if supported by the implementation or omitted if not.
 "CapacityMiB"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Total capacity of the drive in MiB</div>
 </div>
 
@@ -98,9 +93,8 @@ Rendered if supported by the implementation or omitted if not.
 "CarrierApplicationVersion"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Carrier PIC firmware version currently running</div>
 </div>
 
@@ -132,9 +126,8 @@ Rendered if supported by the implementation or omitted if not.
 "CarrierAuthenticationStatus"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Authentication status of the drive carrier</div>
 </div>
 
@@ -170,9 +163,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "CurrentTemperatureCelsius"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The current temperature of the drive</div>
 </div>
 <div id="HpSmartStorageDiskDrive:CurrentTemperatureCelsius" class="ExternalDoc">
@@ -198,9 +190,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "EncryptedDrive"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">True if encryption is currently enabled on this disk drive, false otherwise</div>
 </div>
 <div id="HpSmartStorageDiskDrive:EncryptedDrive" class="ExternalDoc">
@@ -228,9 +219,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "EraseCompletionPercentage"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The percent complete for an erase operation currently occurring on the disk drive</div>
 </div>
 <div id="HpSmartStorageDiskDrive:EraseCompletionPercentage" class="ExternalDoc">
@@ -256,9 +246,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "ErasePattern"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The pattern used for erasing the disk drive</div>
 </div>
 <div id="HpSmartStorageDiskDrive:ErasePattern" class="ExternalDoc">
@@ -284,9 +273,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "FirmwareVersion/Current/VersionString"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">This string represents the version of the firmware image.</div>
 </div>
 <div id="HpSmartStorageDiskDrive:FirmwareVersion/Current/VersionString" class="ExternalDoc">
@@ -312,9 +300,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "InterfaceSpeedGbps"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Native interface speed for the device</div>
 </div>
 <div id="HpSmartStorageDiskDrive:InterfaceSpeedGbps" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="HpSmartStorageDiskDrive:InterfaceSpeedGbps">
@@ -345,9 +332,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "InterfaceType"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The connection interface of the drive</div>
 </div>
 <div id="HpSmartStorageDiskDrive:InterfaceType" class="ExternalDoc">
@@ -376,9 +362,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Location"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The location of the drive</div>
 </div>
 <div id="HpSmartStorageDiskDrive:Location" class="ExternalDoc">
@@ -404,9 +389,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "LocationFormat"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Format for the location property</div>
 </div>
 <div id="HpSmartStorageDiskDrive:LocationFormat" class="ExternalDoc">
@@ -434,9 +418,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Manufacturer"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Manufacturer of the disk drive</div>
 </div>
 <div id="HpSmartStorageDiskDrive:Manufacturer" class="ExternalDoc">
@@ -462,9 +445,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "MaximumTemperatureCelsius"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The maximum recommended temperature for the drive</div>
 </div>
 <div id="HpSmartStorageDiskDrive:MaximumTemperatureCelsius" class="ExternalDoc">
@@ -490,9 +472,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "MediaType"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Type of disk</div>
 </div>
 <div id="HpSmartStorageDiskDrive:MediaType" class="ExternalDoc">
@@ -519,9 +500,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "MinimumGoodFirmwareVersion"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The minimum recommended firmware revision for the drive</div>
 </div>
 <div id="HpSmartStorageDiskDrive:MinimumGoodFirmwareVersion" class="ExternalDoc">
@@ -547,9 +527,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Model"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Drive model number</div>
 </div>
 <div id="HpSmartStorageDiskDrive:Model" class="ExternalDoc">
@@ -575,9 +554,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "NativeBlockSizeBytes"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Native block size of the drive in bytes. This is the underlying sector size used by the physical drive to store data. For example, an advanced format drive that uses 4K sector sizes to store data will return 4K as the NativeBlockSizeBytes but may return 512 for the BlockSizeBytes when running in 512e (emulation) mode for backward compatibility</div>
 </div>
 <div id="HpSmartStorageDiskDrive:NativeBlockSizeBytes" class="ExternalDoc">
@@ -603,9 +581,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PhyCount"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The number of phys the drive has</div>
 </div>
 <div id="HpSmartStorageDiskDrive:PhyCount" class="ExternalDoc">
@@ -631,9 +608,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PortCount"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The number of ports on the drive. Typically 1 (single-domain) or 2 (dual-domain)</div>
 </div>
 <div id="HpSmartStorageDiskDrive:PortCount" class="ExternalDoc">
@@ -661,9 +637,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerOnHours"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The number of lifetime hours that the drive has been powered on</div>
 </div>
 <div id="HpSmartStorageDiskDrive:PowerOnHours" class="ExternalDoc">
@@ -689,9 +664,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "RotationalSpeedRpm"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The rotational speed of the drive, only applicable on HDDs</div>
 </div>
 <div id="HpSmartStorageDiskDrive:RotationalSpeedRpm" class="ExternalDoc">
@@ -717,9 +691,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SSDEnduranceUtilizationPercentage"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">This is the percentage of the drive that has been worn out and can no longer be used. When this values reaches 100%, the drive has 0% usage remaining and is completely worn out</div>
 </div>
 <div id="HpSmartStorageDiskDrive:SSDEnduranceUtilizationPercentage" class="ExternalDoc">
@@ -745,9 +718,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SerialNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">The serial number of the drive</div>
 </div>
 <div id="HpSmartStorageDiskDrive:SerialNumber" class="ExternalDoc">
@@ -773,9 +745,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SpareRebuildMode"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Method to used activate this drive when another drive fails, this is only applicable if the drive is configured as a spare drive</div>
 </div>
 <div id="HpSmartStorageDiskDrive:SpareRebuildMode" class="ExternalDoc">
@@ -802,9 +773,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Status/Health"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
 </div>
 <div id="HpSmartStorageDiskDrive:Status/Health" class="ExternalDoc">
@@ -832,9 +802,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="HpSmartStorageDiskDrive:Status/HealthRollUp" class="ExternalDoc">
@@ -862,9 +831,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/HealthRollup"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="HpSmartStorageDiskDrive:Status/HealthRollup" class="ExternalDoc">
@@ -892,9 +860,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
 </div>
 <div id="HpSmartStorageDiskDrive:Status/State" class="ExternalDoc">
@@ -925,9 +892,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "TransferSpeedGbps"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Effective transfer speed to the device taking into account hardware acceleration such as edge-buffering</div>
 </div>
 <div id="HpSmartStorageDiskDrive:TransferSpeedGbps" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="HpSmartStorageDiskDrive:TransferSpeedGbps">
@@ -949,9 +915,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "WWID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSmartStorageDiskDrive">HpSmartStorageDiskDrive</a></p>
+This property is a member of [HpSmartStorageDiskDrive](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type)
+
 <div class="PropertyDescription">Unique identifier for the device</div>
 </div>
 <div id="HpSmartStorageDiskDrive:WWID" class="ExternalDoc">
