@@ -6,13 +6,11 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/FederationGroups/{item}">/rest/v1/Managers/{item}/FederationGroups/{item}</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/Managers/{item}/FederationGroups/{item} ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item}/FederationGroups/{item})
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="HpiLOFederationGroup" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -22,9 +20,9 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "Key"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">The password used by the Federation Group.</div>
 </div>
 <div id="HpiLOFederationGroup:Key" class="ExternalDoc">
@@ -65,9 +63,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Privileges/LoginPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">Login privileges.</div>
 </div>
 <div id="HpiLOFederationGroup:Privileges/LoginPriv" class="ExternalDoc">
@@ -110,9 +107,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Privileges/RemoteConsolePriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">Remote console privileges.</div>
 </div>
 <div id="HpiLOFederationGroup:Privileges/RemoteConsolePriv" class="ExternalDoc">
@@ -156,8 +152,8 @@ on skipped array entries.
 "Privileges/UserConfigPriv"
 </h3>
 <div>
-<p>
-This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">User configuration privileges.</div>
 </div>
 <div id="HpiLOFederationGroup:Privileges/UserConfigPriv" class="ExternalDoc">
@@ -200,9 +196,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Privileges/VirtualMediaPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">Virtual media privileges.</div>
 </div>
 <div id="HpiLOFederationGroup:Privileges/VirtualMediaPriv" class="ExternalDoc">
@@ -245,9 +240,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Privileges/VirtualPowerAndResetPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">Virtual power and reset privileges.</div>
 </div>
 <div id="HpiLOFederationGroup:Privileges/VirtualPowerAndResetPriv" class="ExternalDoc">
@@ -290,9 +284,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Privileges/iLOConfigPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFederationGroup">HpiLOFederationGroup</a></p>
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">The management processor configuration privileges.</div>
 </div>
 <div id="HpiLOFederationGroup:Privileges/iLOConfigPriv" class="ExternalDoc">
@@ -332,7 +325,6 @@ Multiple properties may be included in a single HTTP PATCH operation as long as 
 on skipped array entries.
 </p>
 </div>
-<div></div>
 <h2 class="ResourceTypeName" id="HpiLOFederationPeers">
 "HpiLOFederationPeers" Resource Type
 </h2>
@@ -355,9 +347,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "Peers[]/HttpErrorCode"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFederationPeers">HpiLOFederationPeers</a></p>
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">Error code for success or failure.</div>
 </div>
 <div id="HpiLOFederationPeers:Peers[]/HttpErrorCode" class="ExternalDoc">
@@ -383,9 +374,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Peers[]/ManagerIPAddress"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFederationPeers">HpiLOFederationPeers</a></p>
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">Manager IP address of the federation peer.</div>
 </div>
 <div id="HpiLOFederationPeers:Peers[]/ManagerIPAddress" class="ExternalDoc">
@@ -411,9 +401,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Peers[]/Time"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFederationPeers">HpiLOFederationPeers</a></p>
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">Time when the federation peer was added.</div>
 </div>
 <div id="HpiLOFederationPeers:Peers[]/Time" class="ExternalDoc">
@@ -439,9 +428,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Peers[]/URL"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFederationPeers">HpiLOFederationPeers</a></p>
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">URL of the federation peer.</div>
 </div>
 <div id="HpiLOFederationPeers:Peers[]/URL" class="ExternalDoc">
@@ -467,9 +455,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Peers[]/UUID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFederationPeers">HpiLOFederationPeers</a></p>
+This property is a member of [HpiLOFederationGroup](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type)
+
 <div class="PropertyDescription">UUID peers that are part of the federation group.</div>
 </div>
 <div id="HpiLOFederationPeers:Peers[]/UUID" class="ExternalDoc">
