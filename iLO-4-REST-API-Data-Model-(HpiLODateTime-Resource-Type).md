@@ -8,13 +8,9 @@
 Resource Instances
 </h4>
 
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/DateTime">/rest/v1/Managers/{item}/DateTime</a>
-</p>
+[/rest/v1/Managers/{item}/DateTime](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item}/DateTime)
 
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
 
 <p>The management processor date and time.</p>
 
@@ -34,9 +30,9 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 "ConfigurationSettings"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+
+This property is a member of [HpiLODateTime](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLODateTime-Resource-Type)#hpilodatetime-resource-type)
+
 <div class="PropertyDescription">The state of the currently displayed configuration settings.</div>
 </div>
 
@@ -67,9 +63,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "DateTime"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+This property is a member of [HpiLODateTime](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLODateTime-Resource-Type)#hpilodatetime-resource-type)
+
 <div class="PropertyDescription">The date and time used by management processor.</div>
 </div>
 <div id="HpiLODateTime:DateTime" class="ExternalDoc">
@@ -95,9 +90,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PropagateTimeToHost"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+This property is a member of [HpiLODateTime](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLODateTime-Resource-Type)#hpilodatetime-resource-type)
+
 <div class="PropertyDescription">Determines whether the server time is synchronized with the management processor time during the first POST after AC power is applied.</div>
 </div>
 <div id="HpiLODateTime:PropagateTimeToHost" class="ExternalDoc">
@@ -140,9 +134,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "TimeZone/Index"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+This property is a member of [HpiLODateTime](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLODateTime-Resource-Type)#hpilodatetime-resource-type)
+
 <div class="PropertyDescription">The index of the current time zone. To set a new time zone, specify a different time zone index. This property can be set only when DHCPv4 or DHCPv6 supplied time settings are disabled. Since the time zone list might vary from one firmware version to another (which often leads to differences in time zone indices), setting the time zone by name is recommended over setting by index, for better compatibility.</div>
 </div>
 <div id="HpiLODateTime:TimeZone/Index" class="ExternalDoc">
@@ -183,9 +176,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "TimeZone/UtcOffset"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+This property is a member of [HpiLODateTime](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLODateTime-Resource-Type)#hpilodatetime-resource-type)
+
 <div class="PropertyDescription">The UTC offset of the current time zone, in the format {+/-}hh:mm</div>
 </div>
 <div id="HpiLODateTime:TimeZone/UtcOffset" class="ExternalDoc">
@@ -211,9 +203,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "TimeZone/Value"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+This property is a member of [HpiLODateTime](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLODateTime-Resource-Type)#hpilodatetime-resource-type)
+
 <div class="PropertyDescription">The environment variable value.</div>
 </div>
 <div id="HpiLODateTime:TimeZone/Value" class="ExternalDoc">
@@ -239,9 +230,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "TimeZoneList[]/Index"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+This property is a member of [HpiLODateTime](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLODateTime-Resource-Type)#hpilodatetime-resource-type)
+
 <div class="PropertyDescription">The time zone index.</div>
 </div>
 <div id="HpiLODateTime:TimeZoneList[]/Index" class="ExternalDoc">
@@ -267,9 +257,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "TimeZoneList[]/UtcOffset"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+This property is a member of [HpiLODateTime](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLODateTime-Resource-Type)#hpilodatetime-resource-type)
+
 <div class="PropertyDescription">The UTC offset of the time zone, in the format {+/-}hh:mm</div>
 </div>
 <div id="HpiLODateTime:TimeZoneList[]/UtcOffset" class="ExternalDoc">
@@ -295,9 +284,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "TimeZoneList[]/Value"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLODateTime">HpiLODateTime</a></p>
+This property is a member of [HpiLODateTime](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLODateTime-Resource-Type)#hpilodatetime-resource-type)
+
 <div class="PropertyDescription">The environment variable value.</div>
 </div>
 <div id="HpiLODateTime:TimeZoneList[]/Value" class="ExternalDoc">
