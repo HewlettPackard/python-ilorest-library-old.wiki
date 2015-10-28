@@ -6,13 +6,12 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/SecureBoot">/rest/v1/Systems/{item}/SecureBoot</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+
+[/rest/v1/Systems/{item}/SecureBoot ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/SecureBoot)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="HpSecureBoot" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -22,9 +21,9 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "ResetAllKeys"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSecureBoot">HpSecureBoot</a></p>
+
+This property is a member of [HpSecureBoot](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSecureBoot-Resource-Type)#hpsecureboot-resource-type)
+
 <div class="PropertyDescription">If true, clear all Secure Boot keys on next boot.</div>
 </div>
 <div id="HpSecureBoot:ResetAllKeys" class="ExternalDoc">
@@ -67,9 +66,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "ResetToDefaultKeys"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSecureBoot">HpSecureBoot</a></p>
+This property is a member of [HpSecureBoot](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSecureBoot-Resource-Type)#hpsecureboot-resource-type)
 <div class="PropertyDescription">If true, reset to default Secure Boot keys on next boot.</div>
 </div>
 <div id="HpSecureBoot:ResetToDefaultKeys" class="ExternalDoc">
@@ -112,9 +109,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SecureBootCurrentState"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSecureBoot">HpSecureBoot</a></p>
+This property is a member of [HpSecureBoot](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSecureBoot-Resource-Type)#hpsecureboot-resource-type)
 <div class="PropertyDescription">Current enabled state of Secure Boot</div>
 </div>
 <div id="HpSecureBoot:SecureBootCurrentState" class="ExternalDoc">
@@ -142,9 +137,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SecureBootEnable"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpSecureBoot">HpSecureBoot</a></p>
+This property is a member of [HpSecureBoot](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSecureBoot-Resource-Type)#hpsecureboot-resource-type)
 <div class="PropertyDescription">Enable or disable UEFI Secure Boot (takes effect on next boot).</div>
 </div>
 <div id="HpSecureBoot:SecureBootEnable" class="ExternalDoc">
