@@ -6,16 +6,12 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/LogServices/IEL">/rest/v1/Managers/{item}/LogServices/IEL</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/LogServices/IML">/rest/v1/Systems/{item}/LogServices/IML</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/Managers/{item}/LogServices/IEL ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item}/LogServices/IEL)
+[/rest/v1/Systems/{item}/LogServices/IML](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/LogServices/IML)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="LogService" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -25,9 +21,9 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "MaxNumberOfRecords"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogService">LogService</a></p>
+
+This property is a member of [LogService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogService-Resource-Type)#logservice-resource-type)
+
 <div class="PropertyDescription">The maximum number of log entries.</div>
 </div>
 <div id="LogService:MaxNumberOfRecords" class="ExternalDoc">
@@ -51,9 +47,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "OverWritePolicy"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogService">LogService</a></p>
+This property is a member of [LogService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogService-Resource-Type)#logservice-resource-type)
 <div class="PropertyDescription">When the log is full, the overwrite policy is enforced.</div>
 </div>
 <div id="LogService:OverWritePolicy" class="ExternalDoc">
