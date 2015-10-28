@@ -15,9 +15,6 @@ See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iL
 
 <div id="LogEntry" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="LogEntry">
 Resources of type "LogEntry" are members of a log entry parent collection. For the Integrated Management Log (IML) a client may create a Maintenance Note log entry by performing a POST of a JSON object to the parent log entry collection with the following format: {"EntryCode": "Maintenance", "Message":"text message here"}
-</div></p>
-<pre><code>&lt;/div&gt;
-</code></pre>
 <p><p>
 "LogEntry" defines the following properties:
 </p>
