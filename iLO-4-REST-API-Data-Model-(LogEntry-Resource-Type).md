@@ -6,16 +6,13 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/LogServices/IEL/Entries/{item}">/rest/v1/Managers/{item}/LogServices/IEL/Entries/{item}</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/LogServices/IML/Entries/{item}">/rest/v1/Systems/{item}/LogServices/IML/Entries/{item}</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/Managers/{item}/LogServices/IEL/Entries/{item} ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item}/LogServices/IEL/Entries/{item})
+
+[/rest/v1/Systems/{item}/LogServices/IML/Entries/{item} ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/LogServices/IML/Entries/{item})
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="LogEntry" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="LogEntry">
 Resources of type "LogEntry" are members of a log entry parent collection. For the Integrated Management Log (IML) a client may create a Maintenance Note log entry by performing a POST of a JSON object to the parent log entry collection with the following format: {"EntryCode": "Maintenance", "Message":"text message here"}
 </div></p>
@@ -27,9 +24,9 @@ Resources of type "LogEntry" are members of a log entry parent collection. For t
 <h3 class="PropertyName">
 "Created"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogEntry">LogEntry</a></p>
+
+This property is a member of [LogEntry](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type)
+
 <div class="PropertyDescription">The date and time when the log entry was created, for example, 2014-04-15T00:38:00Z.</div>
 </div>
 <div id="LogEntry:Created" class="ExternalDoc">
@@ -55,9 +52,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "EntryType"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogEntry">LogEntry</a></p>
+This property is a member of [LogEntry](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type)
 <div class="PropertyDescription">The log entry type.</div>
 </div>
 <div id="LogEntry:EntryType" class="ExternalDoc">
@@ -83,9 +78,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Message"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogEntry">LogEntry</a></p>
+This property is a member of [LogEntry](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type)
 <div class="PropertyDescription">The log entry details.</div>
 </div>
 <div id="LogEntry:Message" class="ExternalDoc">
@@ -111,9 +104,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Number"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogEntry">LogEntry</a></p>
+This property is a member of [LogEntry](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type)
 <div class="PropertyDescription">The number of duplicate log entries, with the possible exception of timestamps, that are not in the collection.</div>
 </div>
 <div id="LogEntry:Number" class="ExternalDoc">
@@ -139,9 +130,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/Class"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogEntry">LogEntry</a></p>
+This property is a member of [LogEntry](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type)
 <div class="PropertyDescription">The IML event class.</div>
 </div>
 <div id="LogEntry:Oem/Hp/Class" class="ExternalDoc">
@@ -167,9 +156,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/Code"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogEntry">LogEntry</a></p>
+This property is a member of [LogEntry](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type)
 <div class="PropertyDescription">The IML event code.</div>
 </div>
 <div id="LogEntry:Oem/Hp/Code" class="ExternalDoc">
@@ -195,9 +182,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/Repaired"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogEntry">LogEntry</a></p>
+This property is a member of [LogEntry](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type)
 <div class="PropertyDescription">The repaired status of the IML event.</div>
 </div>
 <div id="LogEntry:Oem/Hp/Repaired" class="ExternalDoc">
@@ -240,9 +225,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/Updated"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogEntry">LogEntry</a></p>
+This property is a member of [LogEntry](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type)
 <div class="PropertyDescription">The date and time of the latest log entry update, for example, 2014-04-15T00:38:00Z.</div>
 </div>
 <div id="LogEntry:Oem/Hp/Updated" class="ExternalDoc">
@@ -268,9 +251,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "OemRecordFormat"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogEntry">LogEntry</a></p>
+This property is a member of [LogEntry](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type)
 <div class="PropertyDescription">The format of an OEM record.</div>
 </div>
 <div id="LogEntry:OemRecordFormat" class="ExternalDoc">
@@ -297,9 +278,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "RecordId"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogEntry">LogEntry</a></p>
+This property is a member of [LogEntry](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type)
 <div class="PropertyDescription">The log entry ID.</div>
 </div>
 <div id="LogEntry:RecordId" class="ExternalDoc">
@@ -327,9 +306,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Severity"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#LogEntry">LogEntry</a></p>
+This property is a member of [LogEntry](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type)
 <div class="PropertyDescription">The log entry severity.</div>
 </div>
 <div id="LogEntry:Severity" class="ExternalDoc">
