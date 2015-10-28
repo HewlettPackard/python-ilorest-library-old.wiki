@@ -8,14 +8,9 @@
 Resource Instances
 </h4>
 
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/SecurityService/HttpsCert">/rest/v1/Managers/{item}/SecurityService/HttpsCert</a>
-</p>
+[/rest/v1/Managers/{item}/SecurityService/HttpsCert](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item}/SecurityService/HttpsCert)
 
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
 <p>This is the schema definition for the X509 Certificate.</p>
 
 <div id="HpHttpsCert" class="ExternalDoc">
@@ -30,9 +25,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 "CertificateSigningRequest"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpHttpsCert">HpHttpsCert</a></p>
+This property is a member of https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpHttpsCert-Resource-Type)#hphttpscert-resource-type
+
 <div class="PropertyDescription">GenerateCSR action, wait few minutes (upto 10), perform GET operation, fills CSR. Contains a public and private key pair.</div>
 </div>
 
@@ -63,9 +57,8 @@ The value of this property may also be null if it is unavailable at the time of 
 "X509CertificateInformation/Issuer"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpHttpsCert">HpHttpsCert</a></p>
+This property is a member of https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpHttpsCert-Resource-Type)#hphttpscert-resource-type
+
 <div class="PropertyDescription">The Certificate Authority that issued the certificate.</div>
 </div>
 
@@ -97,9 +90,8 @@ Rendered if supported by the implementation or omitted if not.
 "X509CertificateInformation/SerialNumber"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpHttpsCert">HpHttpsCert</a></p>
+This property is a member of https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpHttpsCert-Resource-Type)#hphttpscert-resource-type
+
 <div class="PropertyDescription">The serial number that the Certificate Authority assigned to the certificate.</div>
 </div>
 
@@ -131,9 +123,8 @@ Rendered if supported by the implementation or omitted if not.
 "X509CertificateInformation/Subject"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpHttpsCert">HpHttpsCert</a></p>
+This property is a member of https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpHttpsCert-Resource-Type)#hphttpscert-resource-type
+
 <div class="PropertyDescription">The entity to which the certificate was issued.</div>
 </div>
 
@@ -165,9 +156,8 @@ Rendered if supported by the implementation or omitted if not.
 "X509CertificateInformation/ValidNotAfter"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpHttpsCert">HpHttpsCert</a></p>
+This property is a member of https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpHttpsCert-Resource-Type)#hphttpscert-resource-type
+
 <div class="PropertyDescription">The date on which the certificate validity period ends.</div>
 </div>
 
@@ -199,9 +189,8 @@ Rendered if supported by the implementation or omitted if not.
 "X509CertificateInformation/ValidNotBefore"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpHttpsCert">HpHttpsCert</a></p>
+This property is a member of https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpHttpsCert-Resource-Type)#hphttpscert-resource-type
+
 <div class="PropertyDescription">The date on which the certificate validity period begins.</div>
 </div>
 
