@@ -6,19 +6,13 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios/BaseConfigs">/rest/v1/Systems/{item}/Bios/BaseConfigs</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios/Boot/BaseConfigs">/rest/v1/Systems/{item}/Bios/Boot/BaseConfigs</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios/iScsi/BaseConfigs">/rest/v1/Systems/{item}/Bios/iScsi/BaseConfigs</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/Systems/{item}/Bios/BaseConfigs ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/BaseConfigs)
+[/rest/v1/Systems/{item}/Bios/Boot/BaseConfigs ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/Boot/BaseConfigs)
+[/rest/v1/Systems/{item}/Bios/iScsi/BaseConfigs](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/iScsi/BaseConfigs)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="HpBaseConfigs" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -30,7 +24,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 </h3>
 <div>
 <p>
-This property is a member of <a href="#HpBaseConfigs">HpBaseConfigs</a></p>
+This property is a member of [HpBaseConfigs](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBaseConfigs-Resource-Type)#hpbaseconfigs-resource-type)
+
 <div class="PropertyDescription">True if the provider supports PUT/PATCH of the named BaseConfig.</div>
 </div>
 <div id="HpBaseConfigs:Capabilities/BaseConfig" class="ExternalDoc">
@@ -58,9 +53,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Capabilities/BaseConfigs"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBaseConfigs">HpBaseConfigs</a></p>
+This property is a member of [HpBaseConfigs](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBaseConfigs-Resource-Type)#hpbaseconfigs-resource-type)
+
 <div class="PropertyDescription">True if the provider supports PUT/PATCH of the named BaseConfigs.</div>
 </div>
 <div id="HpBaseConfigs:Capabilities/BaseConfigs" class="ExternalDoc">
