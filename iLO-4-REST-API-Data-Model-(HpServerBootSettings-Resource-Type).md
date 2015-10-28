@@ -6,15 +6,13 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios/Boot">/rest/v1/Systems/{item}/Bios/Boot</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios/Boot/Settings">/rest/v1/Systems/{item}/Bios/Boot/Settings</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+
+[/rest/v1/Systems/{item}/Bios/Boot ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/Boot)
+
+[/rest/v1/Systems/{item}/Bios/Boot/Settings ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/Boot/Settings)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <p>The schema definition of the server UEFI Boot Order.</p>
 <div id="HpServerBootSettings" class="ExternalDoc">
 <!-- tag1 -->
@@ -25,9 +23,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "AttributeRegistry"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
+
 <div class="PropertyDescription">This object represents the type property. It represents the schema used for the resource and indicates the version of the schema in the format &lt;schema&gt;.&lt;majorversion&gt;.&lt;minorversion&gt;.&lt;errataversion&gt;.</div>
 </div>
 <div id="HpServerBootSettings:AttributeRegistry" class="ExternalDoc">
@@ -53,9 +50,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "BootSources[]/BootString"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
+
 <div class="PropertyDescription">User-readable string that describes the UEFI boot option.</div>
 </div>
 <div id="HpServerBootSettings:BootSources[]/BootString" class="ExternalDoc">
@@ -81,9 +77,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "BootSources[]/CorrelatableID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
+
 <div class="PropertyDescription">Contains any CorrelatableIDs that represent this boot option. The correlatableID values can be JSON Pointers or UEFI identifiers.</div>
 </div>
 <div id="HpServerBootSettings:BootSources[]/CorrelatableID" class="ExternalDoc">
@@ -109,9 +104,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "BootSources[]/StructuredBootString"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
+
 <div class="PropertyDescription">Uniquely identifies this boot option within the server.</div>
 </div>
 <div id="HpServerBootSettings:BootSources[]/StructuredBootString" class="ExternalDoc">
@@ -137,9 +131,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "BootSources[]/UEFIDevicePath"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
+
 <div class="PropertyDescription">Standardized text representation of the UEFI device path for this boot option, in UTF-8 format.</div>
 </div>
 <div id="HpServerBootSettings:BootSources[]/UEFIDevicePath" class="ExternalDoc">
@@ -165,9 +158,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "DesiredBootDevices[]/CorrelatableID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
+
 <div class="PropertyDescription">Standardized text representation of the UEFI device path of the desired boot device, in UTF-8 format. For example 'PciRoot(0x0)/Pci(0x2,0x2)/Pci(0x0,0x0)'</div>
 </div>
 <div id="HpServerBootSettings:DesiredBootDevices[]/CorrelatableID" class="ExternalDoc">
@@ -208,9 +200,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "DesiredBootDevices[]/Lun"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
+
 <div class="PropertyDescription">The Logical Unit Number (LUN) of the desired boot device. This value must be a hexadecimal string with an even number of 2 to 16 characters, excluding the first two characters, 0x (for example, '0x01').</div>
 </div>
 <div id="HpServerBootSettings:DesiredBootDevices[]/Lun" class="ExternalDoc">
@@ -251,9 +242,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "DesiredBootDevices[]/Wwn"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
+
 <div class="PropertyDescription">The Fibre Channel World Wide Name (WWN) of the desired boot device. This value must be a hexadecimal string with an even number of 2 to 16 characters, excluding the first two characters, 0x (for example, '0x0001020304050607').</div>
 </div>
 <div id="HpServerBootSettings:DesiredBootDevices[]/Wwn" class="ExternalDoc">
@@ -294,9 +284,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "DesiredBootDevices[]/iScsiTargetName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
+
 <div class="PropertyDescription">The iSCSI node target name of the desired boot device. The value must be a string based on IETF RFC 3270, and can be up to 223 characters in length (for example, 'iqn.1991-05.com.microsoft:iscsitarget-iscsidisk-target').</div>
 </div>
 <div id="HpServerBootSettings:DesiredBootDevices[]/iScsiTargetName" class="ExternalDoc">
@@ -339,9 +328,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SettingsResult/definitions/SettingsResult/ETag"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
+
 <div class="PropertyDescription">ETag of this resource after the settings have been applied.</div>
 </div>
 <div id="HpServerBootSettings:SettingsResult/definitions/SettingsResult/ETag" class="ExternalDoc">
@@ -395,9 +383,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SettingsResult/definitions/SettingsResult/Messages[]/MessageID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
 <div class="PropertyDescription">Key for this message, which is used to look up the message in a message registry. The key is in the format &lt;registry&gt;.&lt;majorver&gt;.&lt;minorver&gt;:&lt;messagekey&gt;.</div>
 </div>
 <div id="HpServerBootSettings:SettingsResult/definitions/SettingsResult/Messages[]/MessageID" class="ExternalDoc">
@@ -423,9 +409,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SettingsResult/definitions/SettingsResult/Messages[]/Resolution"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
 <div class="PropertyDescription">Instructions for resolving the issue that caused the error.</div>
 </div>
 <div id="HpServerBootSettings:SettingsResult/definitions/SettingsResult/Messages[]/Resolution" class="ExternalDoc">
@@ -451,9 +435,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SettingsResult/definitions/SettingsResult/Messages[]/Severity"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
 <div class="PropertyDescription">This is the severity of the errors.</div>
 </div>
 <div id="HpServerBootSettings:SettingsResult/definitions/SettingsResult/Messages[]/Severity" class="ExternalDoc">
@@ -481,9 +463,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SettingsResult/definitions/SettingsResult/Operation"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
 <div class="PropertyDescription">Details about the results of applying the settings.</div>
 </div>
 <div id="HpServerBootSettings:SettingsResult/definitions/SettingsResult/Operation" class="ExternalDoc">
@@ -509,9 +489,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SettingsResult/definitions/SettingsResult/Time"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerBootSettings">HpServerBootSettings</a></p>
+This property is a member of [HpServerBootSettings](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type)
 <div class="PropertyDescription">Time at which the settings were applied.</div>
 </div>
 <div id="HpServerBootSettings:SettingsResult/definitions/SettingsResult/Time" class="ExternalDoc">
