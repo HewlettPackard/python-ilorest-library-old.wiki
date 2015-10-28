@@ -8,15 +8,9 @@
 Resource Instances
 </h4>
 
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/EmbeddedMedia">/rest/v1/Managers/{item}/EmbeddedMedia</a>
-</p>
+[/rest/v1/Managers/{item}/EmbeddedMedia ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item}/EmbeddedMedia)
 
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-
-<p></p>
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
 
 <div id="HpiLOEmbeddedMedia" class="ExternalDoc">
 <!-- tag1 -->
@@ -30,9 +24,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 "Controller/Firmware/Current/VersionString"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">The current version of the embedded media controller.</div>
 </div>
 
@@ -64,9 +57,8 @@ Rendered if supported by the implementation or omitted if not.
 "Controller/Status/Health"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
 </div>
 
@@ -101,9 +93,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Controller/Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="HpiLOEmbeddedMedia:Controller/Status/HealthRollUp" class="ExternalDoc">
@@ -131,9 +122,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Controller/Status/HealthRollup"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="HpiLOEmbeddedMedia:Controller/Status/HealthRollup" class="ExternalDoc">
@@ -161,9 +151,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Controller/Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
 </div>
 <div id="HpiLOEmbeddedMedia:Controller/Status/State" class="ExternalDoc">
@@ -194,9 +183,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "SDCard/HpCertified"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">True if this is an HP-certified SD card.</div>
 </div>
 <div id="HpiLOEmbeddedMedia:SDCard/HpCertified" class="ExternalDoc">
@@ -224,9 +212,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SDCard/LBACount"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">The LBA count.</div>
 </div>
 <div id="HpiLOEmbeddedMedia:SDCard/LBACount" class="ExternalDoc">
@@ -254,9 +241,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SDCard/SizeString"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">The size of the SD card present in the server, in a readable format.</div>
 </div>
 <div id="HpiLOEmbeddedMedia:SDCard/SizeString" class="ExternalDoc">
@@ -282,9 +268,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SDCard/Status/Health"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
 </div>
 <div id="HpiLOEmbeddedMedia:SDCard/Status/Health" class="ExternalDoc">
@@ -312,9 +297,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "SDCard/Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="HpiLOEmbeddedMedia:SDCard/Status/HealthRollUp" class="ExternalDoc">
@@ -343,9 +327,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "SDCard/Status/HealthRollup"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="HpiLOEmbeddedMedia:SDCard/Status/HealthRollup" class="ExternalDoc">
@@ -373,9 +356,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "SDCard/Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
 </div>
 <div id="HpiLOEmbeddedMedia:SDCard/Status/State" class="ExternalDoc">
@@ -406,9 +388,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "SDCard/WriteCount"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOEmbeddedMedia">HpiLOEmbeddedMedia</a></p>
+This property is a member of [HpiLOEmbeddedMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type)
+
 <div class="PropertyDescription">The number of writes on the SD card. Rendered only if this is an HP-certified SD card. </div>
 </div>
 <div id="HpiLOEmbeddedMedia:SDCard/WriteCount" class="ExternalDoc">
