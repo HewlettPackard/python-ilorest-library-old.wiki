@@ -6,13 +6,11 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/UpdateService">/rest/v1/Managers/{item}/UpdateService</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/Managers/{item}/UpdateService](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item}/UpdateService)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="HpiLOFirmwareUpdate" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -22,9 +20,9 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "Bootleg"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+
+This property is a member of [/rest/v1/Managers/{item}/UpdateService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFirmwareUpdate-Resource-Type)#/rest/v1/Managers/%7Bitem%7D/UpdateService)
+
 <div class="PropertyDescription">Supplied bootleg text, if any, otherwise blank.</div>
 </div>
 <div id="HpiLOFirmwareUpdate:Bootleg" class="ExternalDoc">
@@ -51,9 +49,9 @@ The value of this property may also be null if it is unavailable at the time of 
 "Copyright"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+This property is a member of [/rest/v1/Managers/{item}/UpdateService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFirmwareUpdate-Resource-Type)#/rest/v1/Managers/%7Bitem%7D/UpdateService)
+
+
 <div class="PropertyDescription">The copyright date of the firmware image.</div>
 </div>
 
@@ -85,9 +83,9 @@ Rendered if supported by the implementation or omitted if not.
 "Details"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+This property is a member of [/rest/v1/Managers/{item}/UpdateService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFirmwareUpdate-Resource-Type)#/rest/v1/Managers/%7Bitem%7D/UpdateService)
+
+
 <div class="PropertyDescription">Details about the current firmware flash status.</div>
 </div>
 
@@ -119,9 +117,9 @@ Rendered if supported by the implementation or omitted if not.
 "Flags"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+This property is a member of [/rest/v1/Managers/{item}/UpdateService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFirmwareUpdate-Resource-Type)#/rest/v1/Managers/%7Bitem%7D/UpdateService)
+
+
 <div class="PropertyDescription">Other flags.</div>
 </div>
 
@@ -155,9 +153,9 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "ImageSizeInBytes"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+This property is a member of [/rest/v1/Managers/{item}/UpdateService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFirmwareUpdate-Resource-Type)#/rest/v1/Managers/%7Bitem%7D/UpdateService)
+
+
 <div class="PropertyDescription">The size of the firmware image (including any signatures) in bytes.</div>
 </div>
 <div id="HpiLOFirmwareUpdate:ImageSizeInBytes" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="HpiLOFirmwareUpdate:ImageSizeInBytes">
@@ -186,9 +184,9 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "ImageType"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+This property is a member of [/rest/v1/Managers/{item}/UpdateService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFirmwareUpdate-Resource-Type)#/rest/v1/Managers/%7Bitem%7D/UpdateService)
+
+
 <div class="PropertyDescription">Firmware flash image type.</div>
 </div>
 <div id="HpiLOFirmwareUpdate:ImageType" class="ExternalDoc">
@@ -224,9 +222,9 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "ProgressPercent"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+This property is a member of [/rest/v1/Managers/{item}/UpdateService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFirmwareUpdate-Resource-Type)#/rest/v1/Managers/%7Bitem%7D/UpdateService)
+
+
 <div class="PropertyDescription">Firmware flash progress.</div>
 </div>
 <div id="HpiLOFirmwareUpdate:ProgressPercent" class="ExternalDoc">
@@ -254,9 +252,9 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+This property is a member of [/rest/v1/Managers/{item}/UpdateService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFirmwareUpdate-Resource-Type)#/rest/v1/Managers/%7Bitem%7D/UpdateService)
+
+
 <div class="PropertyDescription">Current state of the firmware flash.</div>
 </div>
 <div id="HpiLOFirmwareUpdate:State" class="ExternalDoc">
@@ -286,9 +284,9 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "links/UpdateUri/extref"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOFirmwareUpdate">HpiLOFirmwareUpdate</a></p>
+This property is a member of [/rest/v1/Managers/{item}/UpdateService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFirmwareUpdate-Resource-Type)#/rest/v1/Managers/%7Bitem%7D/UpdateService)
+
+
 <div class="PropertyDescription">The URI of an external resource.</div>
 </div>
 <div id="HpiLOFirmwareUpdate:links/UpdateUri/extref" class="ExternalDoc">
