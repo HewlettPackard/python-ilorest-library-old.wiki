@@ -6,13 +6,11 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/PCISlots/{item}">/rest/v1/Systems/{item}/PCISlots/{item}</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/Systems/{item}/PCISlots/{item} ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/PCISlots/{item})
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="HpServerPCISlot" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -22,9 +20,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "Length"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPCISlot">HpServerPCISlot</a></p>
+This property is a member of [HpServerPCISlot](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPCISlot-Resource-Type)#hpserverpcislot-resource-type)
+
 <div class="PropertyDescription">PCI slot length</div>
 </div>
 <div id="HpServerPCISlot:Length" class="ExternalDoc">
@@ -52,9 +49,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "LinkLanes"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPCISlot">HpServerPCISlot</a></p>
+This property is a member of [HpServerPCISlot](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPCISlot-Resource-Type)#hpserverpcislot-resource-type)
 <div class="PropertyDescription">Bandwidth capacity of the slot, measured by the number of PCI Express Lanes present. Also known as the slot width.</div>
 </div>
 <div id="HpServerPCISlot:LinkLanes" class="ExternalDoc">
@@ -91,9 +86,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Status/EnabledState"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPCISlot">HpServerPCISlot</a></p>
+This property is a member of [HpServerPCISlot](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPCISlot-Resource-Type)#hpserverpcislot-resource-type)
 <div class="PropertyDescription">Specifies whether the slot is enabled or disabled.</div>
 </div>
 <div id="HpServerPCISlot:Status/EnabledState" class="ExternalDoc">
@@ -119,9 +112,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Status/OperationalStatus[]/Status"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPCISlot">HpServerPCISlot</a></p>
+This property is a member of [HpServerPCISlot](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPCISlot-Resource-Type)#hpserverpcislot-resource-type)
 <div class="PropertyDescription">Current usage status of the slot: InUse or Empty</div>
 </div>
 <div id="HpServerPCISlot:Status/OperationalStatus[]/Status" class="ExternalDoc">
@@ -147,9 +138,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SupportsHotPlug"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPCISlot">HpServerPCISlot</a></p>
+This property is a member of [HpServerPCISlot](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPCISlot-Resource-Type)#hpserverpcislot-resource-type)
 <div class="PropertyDescription">Specifies whether the slot supports hot-plug devices.</div>
 </div>
 <div id="HpServerPCISlot:SupportsHotPlug" class="ExternalDoc">
@@ -177,9 +166,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Technology"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPCISlot">HpServerPCISlot</a></p>
+This property is a member of [HpServerPCISlot](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPCISlot-Resource-Type)#hpserverpcislot-resource-type)
 <div class="PropertyDescription">PCI technology</div>
 </div>
 <div id="HpServerPCISlot:Technology" class="ExternalDoc">
@@ -207,9 +194,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "UEFIDevicePath"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPCISlot">HpServerPCISlot</a></p>
+This property is a member of [HpServerPCISlot](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPCISlot-Resource-Type)#hpserverpcislot-resource-type)
 <div class="PropertyDescription">Standardized text representation of the UEFI device path, in UTF-8 format</div>
 </div>
 <div id="HpServerPCISlot:UEFIDevicePath" class="ExternalDoc">
