@@ -6,13 +6,11 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/PCIDevices/{item}">/rest/v1/Systems/{item}/PCIDevices/{item}</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/Systems/{item}/PCIDevices/{item} ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/PCIDevices/{item})
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="HpServerPciDevice" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -24,7 +22,7 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 </h3>
 <div>
 <p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">Bay number value.</div>
 </div>
 <div id="HpServerPciDevice:BayNumber" class="ExternalDoc">
@@ -50,9 +48,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "BusNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI device bus number value.</div>
 </div>
 <div id="HpServerPciDevice:BusNumber" class="ExternalDoc">
@@ -78,9 +74,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "ClassCode"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI class code of the endpoint.</div>
 </div>
 <div id="HpServerPciDevice:ClassCode" class="ExternalDoc">
@@ -106,9 +100,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "DeviceID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI device ID of the device.</div>
 </div>
 <div id="HpServerPciDevice:DeviceID" class="ExternalDoc">
@@ -134,9 +126,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "DeviceInstance"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI device instance value.</div>
 </div>
 <div id="HpServerPciDevice:DeviceInstance" class="ExternalDoc">
@@ -162,9 +152,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "DeviceLocation"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI device location.</div>
 </div>
 <div id="HpServerPciDevice:DeviceLocation" class="ExternalDoc">
@@ -190,9 +178,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "DeviceNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI device number value.</div>
 </div>
 <div id="HpServerPciDevice:DeviceNumber" class="ExternalDoc">
@@ -218,9 +204,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "DeviceSubInstance"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI device sub-instance value.</div>
 </div>
 <div id="HpServerPciDevice:DeviceSubInstance" class="ExternalDoc">
@@ -246,9 +230,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "DeviceType"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">Device type value.</div>
 </div>
 <div id="HpServerPciDevice:DeviceType" class="ExternalDoc">
@@ -289,9 +271,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "EnclosureNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">Enclosure number value.</div>
 </div>
 <div id="HpServerPciDevice:EnclosureNumber" class="ExternalDoc">
@@ -317,9 +297,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "FunctionNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI device function number value.</div>
 </div>
 <div id="HpServerPciDevice:FunctionNumber" class="ExternalDoc">
@@ -345,9 +323,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SegmentNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI segment group number value.</div>
 </div>
 <div id="HpServerPciDevice:SegmentNumber" class="ExternalDoc">
@@ -373,9 +349,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "StructuredName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI device structured name in UTF-8 format.</div>
 </div>
 <div id="HpServerPciDevice:StructuredName" class="ExternalDoc">
@@ -401,9 +375,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SubclassCode"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI sub class code of the endpoint.</div>
 </div>
 <div id="HpServerPciDevice:SubclassCode" class="ExternalDoc">
@@ -429,9 +401,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SubsystemDeviceID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI subsystem device ID of the device.</div>
 </div>
 <div id="HpServerPciDevice:SubsystemDeviceID" class="ExternalDoc">
@@ -457,9 +427,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SubsystemVendorID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI subsystem vendor ID of the device.</div>
 </div>
 <div id="HpServerPciDevice:SubsystemVendorID" class="ExternalDoc">
@@ -485,9 +453,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "UEFIDevicePath"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">Standardized text representation of the UEFI device path, in UTF-8 format.</div>
 </div>
 <div id="HpServerPciDevice:UEFIDevicePath" class="ExternalDoc">
@@ -514,9 +480,7 @@ Rendered if supported by the implementation or omitted if not.
 "VendorID"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpServerPciDevice">HpServerPciDevice</a></p>
+This property is a member of [HpServerPciDevice](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type)
 <div class="PropertyDescription">PCI vendor ID of the device.</div>
 </div>
 
