@@ -6,13 +6,12 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/ResourceDirectory">/rest/v1/ResourceDirectory</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/ResourceDirectory ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/ResourceDirectory)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
+
 <div id="HpiLOResourceDirectory" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -22,9 +21,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "Instances[]/ETag"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOResourceDirectory">HpiLOResourceDirectory</a></p>
+This property is a member of [HpiLOResourceDirectory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOResourceDirectory-Resource-Type)#hpiloresourcedirectory-resource-type)
+
 <div class="PropertyDescription">This is the last known etag of the resource. The property is omitted if not known.</div>
 </div>
 <div id="HpiLOResourceDirectory:Instances[]/ETag" class="ExternalDoc">
@@ -50,9 +48,9 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Instances[]/MemberType"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOResourceDirectory">HpiLOResourceDirectory</a></p>
+This property is a member of [HpiLOResourceDirectory](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOResourceDirectory-Resource-Type)#hpiloresourcedirectory-resource-type)
+
+
 <div class="PropertyDescription">This property has the type of members for collection resources.</div>
 </div>
 <div id="HpiLOResourceDirectory:Instances[]/MemberType" class="ExternalDoc">
