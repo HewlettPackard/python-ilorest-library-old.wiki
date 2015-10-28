@@ -6,13 +6,12 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/LicenseService/{item}">/rest/v1/Managers/{item}/LicenseService/{item}</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/Managers/{item}/LicenseService/{item} ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item}/LicenseService/{item})
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
+
 <div id="HpiLOLicense" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="HpiLOLicense">
 <p>
 You may install an iLO license by POSTing a JSON object containing {"LicenseKey": "key-string"}
@@ -24,9 +23,9 @@ the license.
 <h3 class="PropertyName">
 "License"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOLicense">HpiLOLicense</a></p>
+
+This property is a member of [HpiLOLicense](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOLicense-Resource-Type)#hpilolicense-resource-type)
+
 <div class="PropertyDescription">The name of the license installed on this management processor.</div>
 </div>
 <div id="HpiLOLicense:License" class="ExternalDoc">
@@ -52,9 +51,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "LicenseExpire"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOLicense">HpiLOLicense</a></p>
+This property is a member of [HpiLOLicense](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOLicense-Resource-Type)#hpilolicense-resource-type)
+
 <div class="PropertyDescription">The expiration information of the installed management processor license.</div>
 </div>
 <div id="HpiLOLicense:LicenseExpire" class="ExternalDoc">
@@ -80,9 +78,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "LicenseKey"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOLicense">HpiLOLicense</a></p>
+This property is a member of [HpiLOLicense](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOLicense-Resource-Type)#hpilolicense-resource-type)
+
 <div class="PropertyDescription">The license key installed on this management processor. License keys are 25 characters in length and contain both letters and numbers.Use POST method to collection of membertype HpiLOLicense to install / update the license</div>
 </div>
 <div id="HpiLOLicense:LicenseKey" class="ExternalDoc">
@@ -108,9 +105,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "LicenseType"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOLicense">HpiLOLicense</a></p>
+This property is a member of [HpiLOLicense](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOLicense-Resource-Type)#hpilolicense-resource-type)
+
 <div class="PropertyDescription">The type of license installed on this management processor.</div>
 </div>
 <div id="HpiLOLicense:LicenseType" class="ExternalDoc">
