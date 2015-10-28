@@ -6,9 +6,9 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/SecurityService/ESKM">/rest/v1/Managers/{item}/SecurityService/ESKM</a>
-</p>
+
+[/rest/v1/Managers/{item}/SecurityService/ESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#/rest/v1/Managers/%7Bitem%7D/SecurityService/ESKM)
+
 <p>
 See <a href="#ResourceMap">Resource Map</a> for more details.
 </p>
@@ -22,9 +22,9 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "ESKMEvents[]/Event"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">ESKM event description.</div>
 </div>
 <div id="HpESKM:ESKMEvents[]/Event" class="ExternalDoc">
@@ -50,9 +50,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "ESKMEvents[]/Timestamp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">Time of ESKM event.</div>
 </div>
 <div id="HpESKM:ESKMEvents[]/Timestamp" class="ExternalDoc">
@@ -78,9 +77,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "KeyManagerConfig/AccountGroup"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">Account group on ESKM.</div>
 </div>
 <div id="HpESKM:KeyManagerConfig/AccountGroup" class="ExternalDoc">
@@ -121,9 +119,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "KeyManagerConfig/AccountName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">Account name on ESKM.</div>
 </div>
 <div id="HpESKM:KeyManagerConfig/AccountName" class="ExternalDoc">
@@ -149,9 +146,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "KeyManagerConfig/ESKMLocalCACertificateName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">This is the name of Local CA (Certificate Authority) in ESKM that is used to sign the ESKM server certificate. iLO will retrieve this certificate from the ESKM server.</div>
 </div>
 <div id="HpESKM:KeyManagerConfig/ESKMLocalCACertificateName" class="ExternalDoc">
@@ -220,9 +216,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "KeyManagerConfig/ImportedCertificateSubject"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">Imported certificate subject.</div>
 </div>
 <div id="HpESKM:KeyManagerConfig/ImportedCertificateSubject" class="ExternalDoc">
@@ -248,9 +243,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "KeyManagerConfig/LoginName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">ESKM administrator account login name. This property always returns null on GET.</div>
 </div>
 <div id="HpESKM:KeyManagerConfig/LoginName" class="ExternalDoc">
@@ -292,9 +286,8 @@ on skipped array entries.
 "KeyManagerConfig/Password"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">ESKM administrator account password. This property always returns null on GET.</div>
 </div>
 
@@ -341,9 +334,8 @@ on skipped array entries.
 "KeyServerRedundancyReq"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">If true encryption keys will be maintained on both the configured key servers. When this option is disabled, iLO will not verify that encryption keys are copied to both of the configured key servers.</div>
 </div>
 
@@ -392,9 +384,8 @@ on skipped array entries.
 "PrimaryKeyServerAddress"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">Primary key server IP address or FQDN. Set to null to clear the value.</div>
 </div>
 
@@ -441,9 +432,8 @@ on skipped array entries.
 "PrimaryKeyServerPort"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">Primary key server port number. Set to null to clear the value.</div>
 </div>
 
@@ -490,9 +480,8 @@ on skipped array entries.
 "SecondaryKeyServerAddress"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">Secondary key server IP address or FQDN. Set to null to clear the value.</div>
 </div>
 
@@ -539,9 +528,8 @@ on skipped array entries.
 "SecondaryKeyServerPort"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#HpESKM">HpESKM</a></p>
+This property is a member of [HpESKM](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type)
+
 <div class="PropertyDescription">Secondary key server port number. Set to null to clear the value.</div>
 </div>
 
