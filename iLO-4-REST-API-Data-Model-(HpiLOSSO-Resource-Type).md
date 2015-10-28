@@ -6,12 +6,11 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/SecurityService/SSO">/rest/v1/Managers/{item}/SecurityService/SSO</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+
+[/rest/v1/Managers/{item}/SecurityService/SSO ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item}/SecurityService/SSO)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <p>This is the schema definition for the HP SSO Trusted Server.</p>
 <div id="HpiLOSSO" class="ExternalDoc">
 <!-- tag1 -->
@@ -22,9 +21,9 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "ManagerTrustedCertificates[]/Certificate"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Contains PEM formatted X509 certificate (Base64 encoded).</div>
 </div>
 <div id="HpiLOSSO:ManagerTrustedCertificates[]/Certificate" class="ExternalDoc">
@@ -50,9 +49,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "ManagerTrustedCertificates[]/SerialNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Contains the Serial number for the SSO records.</div>
 </div>
 <div id="HpiLOSSO:ManagerTrustedCertificates[]/SerialNumber" class="ExternalDoc">
@@ -78,9 +76,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "ManagerTrustedCertificates[]/ServerName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">The Server name (or certificate subject).</div>
 </div>
 <div id="HpiLOSSO:ManagerTrustedCertificates[]/ServerName" class="ExternalDoc">
@@ -106,9 +103,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "ManagerTrustedCertificates[]/Status"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription"/>
 </div>
 <div id="HpiLOSSO:ManagerTrustedCertificates[]/Status" class="ExternalDoc">
@@ -136,9 +132,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "SSOsettings/AdminPrivilege/LoginPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Login Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/AdminPrivilege/LoginPriv" class="ExternalDoc">
@@ -181,9 +176,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/AdminPrivilege/PowerandResetPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Power and Reset Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/AdminPrivilege/PowerandResetPriv" class="ExternalDoc">
@@ -226,9 +220,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/AdminPrivilege/RemoteConsolePriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Remote Console Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/AdminPrivilege/RemoteConsolePriv" class="ExternalDoc">
@@ -271,9 +264,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/AdminPrivilege/UserConfigPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">User Configuration Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/AdminPrivilege/UserConfigPriv" class="ExternalDoc">
@@ -316,9 +308,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/AdminPrivilege/VirtualMediaPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Power and Reset Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/AdminPrivilege/VirtualMediaPriv" class="ExternalDoc">
@@ -361,9 +352,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/AdminPrivilege/iLOConfigPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">iLO Configuration Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/AdminPrivilege/iLOConfigPriv" class="ExternalDoc">
@@ -406,9 +396,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/OperatorPrivilege/LoginPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Login Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/OperatorPrivilege/LoginPriv" class="ExternalDoc">
@@ -451,9 +440,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/OperatorPrivilege/PowerandResetPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Power and Reset Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/OperatorPrivilege/PowerandResetPriv" class="ExternalDoc">
@@ -496,9 +484,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/OperatorPrivilege/RemoteConsolePriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Remote Console Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/OperatorPrivilege/RemoteConsolePriv" class="ExternalDoc">
@@ -541,9 +528,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/OperatorPrivilege/UserConfigPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">User Configuration Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/OperatorPrivilege/UserConfigPriv" class="ExternalDoc">
@@ -586,9 +572,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/OperatorPrivilege/VirtualMediaPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Virtual Media Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/OperatorPrivilege/VirtualMediaPriv" class="ExternalDoc">
@@ -631,9 +616,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/OperatorPrivilege/iLOConfigPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">iLO Configuration Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/OperatorPrivilege/iLOConfigPriv" class="ExternalDoc">
@@ -676,9 +660,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/SSOTrustMode"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Represents the SSO Trust Mode.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/SSOTrustMode" class="ExternalDoc">
@@ -722,9 +705,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/UserPrivilege/LoginPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Login Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/UserPrivilege/LoginPriv" class="ExternalDoc">
@@ -767,9 +749,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/UserPrivilege/PowerandResetPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Power and Reset Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/UserPrivilege/PowerandResetPriv" class="ExternalDoc">
@@ -812,9 +793,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/UserPrivilege/RemoteConsolePriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Remote Console Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/UserPrivilege/RemoteConsolePriv" class="ExternalDoc">
@@ -857,9 +837,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/UserPrivilege/UserConfigPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">User Configuration Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/UserPrivilege/UserConfigPriv" class="ExternalDoc">
@@ -902,9 +881,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/UserPrivilege/VirtualMediaPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">Virtual Media Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/UserPrivilege/VirtualMediaPriv" class="ExternalDoc">
@@ -947,9 +925,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSOsettings/UserPrivilege/iLOConfigPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpiLOSSO">HpiLOSSO</a></p>
+This property is a member of [HpiLOSSO](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type)
+
 <div class="PropertyDescription">iLO Configuration Privileges.</div>
 </div>
 <div id="HpiLOSSO:SSOsettings/UserPrivilege/iLOConfigPriv" class="ExternalDoc">
