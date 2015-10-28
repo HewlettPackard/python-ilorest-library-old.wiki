@@ -7,8 +7,10 @@
 Resource Instances
 </h4>
 
-[/rest/v1/Systems/{item}/Bios/BaseConfigs ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/BaseConfigs)
+[/rest/v1/Systems/{item}/Bios/BaseConfigs ] (http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/BaseConfigs)
+
 [/rest/v1/Systems/{item}/Bios/Boot/BaseConfigs ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/Boot/BaseConfigs)
+
 [/rest/v1/Systems/{item}/Bios/iScsi/BaseConfigs](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/iScsi/BaseConfigs)
 
 See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
