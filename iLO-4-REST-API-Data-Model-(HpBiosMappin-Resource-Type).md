@@ -6,13 +6,11 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios/Mappings">/rest/v1/Systems/{item}/Bios/Mappings</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/Systems/{item}/Bios/Mappings ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/Mappings)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="HpBiosMapping" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -22,9 +20,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "AttributeRegistry"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBiosMapping">HpBiosMapping</a></p>
+This property is a member of [HpBiosMapping](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBiosMappin-Resource-Type)#hpbiosmapping-resource-type)
+
 <div class="PropertyDescription">This object represents the type property. It represents the schema used for the resource and indicates the version of the schema in the format &lt;schema&gt;.&lt;majorversion&gt;.&lt;minorversion&gt;.&lt;errataversion&gt;.</div>
 </div>
 <div id="HpBiosMapping:AttributeRegistry" class="ExternalDoc">
@@ -50,9 +47,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "BiosPciSettingsMappings[]/CorrelatableID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBiosMapping">HpBiosMapping</a></p>
+This property is a member of [HpBiosMapping](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBiosMappin-Resource-Type)#hpbiosmapping-resource-type)
+
 <div class="PropertyDescription">Contains any CorrelatableIDs that represent this PCI device. The CorrelatableID values can be JSON Pointers or UEFI identifiers.</div>
 </div>
 <div id="HpBiosMapping:BiosPciSettingsMappings[]/CorrelatableID" class="ExternalDoc">
@@ -78,9 +74,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "BiosPciSettingsMappings[]/Instance"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBiosMapping">HpBiosMapping</a></p>
+This property is a member of [HpBiosMapping](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBiosMappin-Resource-Type)#hpbiosmapping-resource-type)
+
 <div class="PropertyDescription">The instance number of the parent PCI device for this association set.</div>
 </div>
 <div id="HpBiosMapping:BiosPciSettingsMappings[]/Instance" class="ExternalDoc">
@@ -106,9 +101,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "BiosPciSettingsMappings[]/Subinstances[]/CorrelatableID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBiosMapping">HpBiosMapping</a></p>
+This property is a member of [HpBiosMapping](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBiosMappin-Resource-Type)#hpbiosmapping-resource-type)
+
 <div class="PropertyDescription">Contains any CorrelatableIDs that represent this PCI device. The CorrelatableID values can be JSON Pointers or UEFI identifiers.</div>
 </div>
 <div id="HpBiosMapping:BiosPciSettingsMappings[]/Subinstances[]/CorrelatableID" class="ExternalDoc">
@@ -134,9 +128,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "BiosPciSettingsMappings[]/Subinstances[]/Subinstance"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBiosMapping">HpBiosMapping</a></p>
+This property is a member of [HpBiosMapping](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBiosMappin-Resource-Type)#hpbiosmapping-resource-type)
+
 <div class="PropertyDescription">The sub-instance number of the child PCI device for this association set.</div>
 </div>
 <div id="HpBiosMapping:BiosPciSettingsMappings[]/Subinstances[]/Subinstance" class="ExternalDoc">
