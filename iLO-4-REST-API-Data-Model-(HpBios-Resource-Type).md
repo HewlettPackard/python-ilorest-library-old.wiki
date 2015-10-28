@@ -6,16 +6,13 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios">/rest/v1/Systems/{item}/Bios</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios/Settings">/rest/v1/Systems/{item}/Bios/Settings</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+[/rest/v1/Systems/{item}/Bios ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios)
+
+[/rest/v1/Systems/{item}/Bios/Settings ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/Settings)
+
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="HpBios" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="HpBios">
 <p>
 BIOS configuration settings vary with the server model and firmware version. The
@@ -41,9 +38,9 @@ To cause the BIOS to revert to defaults and also set Slot 3 NIC to boot to PXE.
 <h3 class="PropertyName">
 "AutoPowerOn"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">This defines whether the system will automatically power on when power is applied.</div>
 </div>
 <div id="HpBios:AutoPowerOn" class="ExternalDoc">
@@ -86,9 +83,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "PowerOnDelay"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">This defines how long the system waits to power on after AC power is applied. Will be null if AutoPowerOn is set to AlwaysPowerOff.</div>
 </div>
 <div id="HpBios:PowerOnDelay" class="ExternalDoc">
@@ -134,9 +130,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "PowerRegulator"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">HP Power Regulator mode.</div>
 </div>
 <div id="HpBios:PowerRegulator" class="ExternalDoc">
@@ -180,9 +175,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SwapROM"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">If true, ROM Selection will change from Current to Backup on next boot.</div>
 </div>
 <div id="HpBios:SwapROM" class="ExternalDoc">
@@ -225,9 +219,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "TpmOpromMeasuring"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">This allows enabling/disabling of TPM Option ROM Measurement.</div>
 </div>
 <div id="HpBios:TpmOpromMeasuring" class="ExternalDoc">
@@ -269,9 +262,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "TpmState"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">This indicates the current TPM state.</div>
 </div>
 <div id="HpBios:TpmState" class="ExternalDoc">
@@ -311,23 +303,19 @@ Multiple properties may be included in a single HTTP PATCH operation as long as 
 on skipped array entries.
 </p>
 </div>
-<div></div>
+
 <h2 class="ResourceTypeName" id="HpBios">
 "HpBios" Resource Type
 </h2>
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios">/rest/v1/Systems/{item}/Bios</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios/Settings">/rest/v1/Systems/{item}/Bios/Settings</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+[/rest/v1/Systems/{item}/Bios ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios)
+
+[/rest/v1/Systems/{item}/Bios/Settings ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/Settings)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="HpBios" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -337,9 +325,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "AttributeRegistry"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">This object represents the type property. It represents the schema used for the resource and indicates the version of the schema in the format &lt;schema&gt;.&lt;majorversion&gt;.&lt;minorversion&gt;.&lt;errataversion&gt;.</div>
 </div>
 <div id="HpBios:AttributeRegistry" class="ExternalDoc">
@@ -365,9 +352,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SettingsResult/definitions/SettingsResult/ETag"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">ETag of this resource after the settings have been applied.</div>
 </div>
 <div id="HpBios:SettingsResult/definitions/SettingsResult/ETag" class="ExternalDoc">
@@ -421,9 +407,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SettingsResult/definitions/SettingsResult/Messages[]/MessageID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">Key for this message, which is used to look up the message in a message registry. The key is in the format &lt;registry&gt;.&lt;majorver&gt;.&lt;minorver&gt;:&lt;messagekey&gt;.</div>
 </div>
 <div id="HpBios:SettingsResult/definitions/SettingsResult/Messages[]/MessageID" class="ExternalDoc">
@@ -449,9 +434,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SettingsResult/definitions/SettingsResult/Messages[]/Resolution"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">Instructions for resolving the issue that caused the error.</div>
 </div>
 <div id="HpBios:SettingsResult/definitions/SettingsResult/Messages[]/Resolution" class="ExternalDoc">
@@ -477,9 +461,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SettingsResult/definitions/SettingsResult/Messages[]/Severity"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">This is the severity of the errors.</div>
 </div>
 <div id="HpBios:SettingsResult/definitions/SettingsResult/Messages[]/Severity" class="ExternalDoc">
@@ -535,9 +518,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SettingsResult/definitions/SettingsResult/Time"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#HpBios">HpBios</a></p>
+This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+
 <div class="PropertyDescription">Time at which the settings were applied.</div>
 </div>
 <div id="HpBios:SettingsResult/definitions/SettingsResult/Time" class="ExternalDoc">
