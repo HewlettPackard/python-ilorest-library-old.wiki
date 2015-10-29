@@ -76,9 +76,21 @@
   * [Schema vs. Implementation][schema vs. Implementation]
 * [Additional client information][additional client information]
 * [RESTful Events and the Event Service][RESTful Events and the Event Service]
-* [][]
-* [][]
-* [][]
+  * [Subscribing for Events][subscribing for Events]
+* [Troubleshooting][troubleshooting]
+  * [Resetting the HP RESTful API][resetting the HP RESTful API]
+* [HP RESTful API functionality for Gen9 servers][hP RESTful API functionality for Gen9 servers]
+* [Support and other resources][support and other resources]
+  * [Information to collect before you contact HP][information to collect before you contact HP]
+  * [How to contact HP][how to contact HP]
+  * [Software Technical Support and Update Service][software Technical Support and Update Service]
+  * [How to use Software Technical Support and Update Service][how to use Software Technical Support and Update Service]
+  * [HP Support Center][hP Support Center]
+  * [HP Authorized Resellers][hP Authorized Resellers]
+  * [Related information][related information]
+    * [Documents][documents]
+    * [Websites][websites]
+* [Documentation feedback][documentation feedback]
 * [][]
 
 
@@ -149,9 +161,19 @@
 [Schema vs. Implementation]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#schema-vs-implementation
 [Additional client information]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#additional-client-information
 [RESTful Events and the Event Service]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#restful-events-and-the-event-service
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
+[Subscribing for Events]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#subscribing-for-events
+[Troubleshooting]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#troubleshooting[]: 
+[Resetting the HP RESTful API]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#resetting-the-hp-restful-api
+[HP RESTful API functionality for Gen9 servers]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#hp-restful-api-functionality-for-gen9-servers
+[Support and other resources]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#support-and-other-resources
+[Information to collect before you contact HP]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#information-to-collect-before-you-contact-hp
+[How to contact HP]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#how-to-contact-hp
+[Software Technical Support and Update Service]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#software-technical-support-and-update-service
+[How to use Software Technical Support and Update Service]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#how-to-use-software-technical-support-and-update-service
+[HP Support Center]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#hp-support-center
+[HP Authorized Resellers]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#hp-authorized-resellers
+[Related information]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#related-information
+[Documents]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#documents
+[Websites]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#websites
+[Documentation feedback]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#documentation-feedback
 []: 
