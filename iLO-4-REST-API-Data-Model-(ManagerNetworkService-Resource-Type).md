@@ -6,12 +6,10 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/NetworkService">/rest/v1/Managers/{item}/NetworkService</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+
+[/rest/v1/Managers/{item}/NetworkService](/rest/v1/Managers/{item}/NetworkService)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
 <p>This resource is used to obtain or modify the network services managed by this manager.</p>
 <div id="ManagerNetworkService" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="ManagerNetworkService">
 <p class="style1">
@@ -49,9 +47,8 @@ Client software must reset iLO 4 for these changes to take effect.
 <h3 class="PropertyName">
 "FQDN"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
+
 <div class="PropertyDescription">The fully-qualified domain name of the manager that is obtained by DNS and includes the host name and top-level domain name.</div>
 </div>
 <div id="ManagerNetworkService:FQDN" class="ExternalDoc">
@@ -77,9 +74,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "HTTP/Enabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether HTTP is enabled or disabled.</div>
 </div>
 <div id="ManagerNetworkService:HTTP/Enabled" class="ExternalDoc">
@@ -107,9 +102,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "HTTP/Port"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The HTTP port number. NOTE: When this field is modified, the Manager will reset automatically.</div>
 </div>
 <div id="ManagerNetworkService:HTTP/Port" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="ManagerNetworkService:HTTP/Port">
@@ -158,9 +151,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "HTTPS/Enabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether HTTPS/SSL is enabled or disabled.</div>
 </div>
 <div id="ManagerNetworkService:HTTPS/Enabled" class="ExternalDoc">
@@ -188,9 +179,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "HTTPS/Port"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The HTTPS/SSL port number. NOTE: When this field is modified, the Manager will reset automatically.</div>
 </div>
 <div id="ManagerNetworkService:HTTPS/Port" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="ManagerNetworkService:HTTPS/Port">
@@ -240,9 +229,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "HostName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The host name of the manager that is obtained by DNS and does not include any domain information.</div>
 </div>
 <div id="ManagerNetworkService:HostName" class="ExternalDoc">
@@ -283,9 +270,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "IPMI/Enabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether IPMI over LAN is enabled for the manager.</div>
 </div>
 <div id="ManagerNetworkService:IPMI/Enabled" class="ExternalDoc">
@@ -328,9 +313,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "IPMI/Port"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The IPMI over LAN port number.</div>
 </div>
 <div id="ManagerNetworkService:IPMI/Port" class="ExternalDoc">
@@ -358,9 +341,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "KVMIP/Enabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether KVM-IP is enabled for the manager.</div>
 </div>
 <div id="ManagerNetworkService:KVMIP/Enabled" class="ExternalDoc">
@@ -388,9 +369,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "KVMIP/Port"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The KVM-IP port number.</div>
 </div>
 <div id="ManagerNetworkService:KVMIP/Port" class="ExternalDoc">
@@ -433,9 +412,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/AlertMailEmail"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The destination email address for email alerts.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/AlertMailEmail" class="ExternalDoc">
@@ -476,9 +453,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/AlertMailEnabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether AlertMail is enabled. This can be enabled only when the properties AlertMailEmail, AlertMailSenderDomain and AlertMailSMTPServer are set or not empty.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/AlertMailEnabled" class="ExternalDoc">
@@ -521,9 +496,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/AlertMailSMTPPort"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The SMTP server port number.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/AlertMailSMTPPort" class="ExternalDoc">
@@ -609,9 +582,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/AlertMailSenderDomain"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The domain name for the sender email address.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/AlertMailSenderDomain" class="ExternalDoc">
