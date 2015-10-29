@@ -539,9 +539,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/AlertMailSMTPServer"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The IP address or DNS name of the SMTP server or the Mail Submission Agent (MSA).</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/AlertMailSMTPServer" class="ExternalDoc">
@@ -623,9 +621,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/ConfigurationSettings"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">State of the currently displayed configuration settings.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/ConfigurationSettings" class="ExternalDoc">
@@ -652,9 +648,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/EnforceAES3DESEncryption"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether AES/3DES encryption is enforced for the management processor. When enabled, the management processor accepts only those connections that use AES or 3DES ciphers. The management processor will automatically reset when this field is modified.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/EnforceAES3DESEncryption" class="ExternalDoc">
@@ -697,9 +691,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/FederationEnabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether management processor federation management is enabled or disabled.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/FederationEnabled" class="ExternalDoc">
@@ -742,9 +734,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/FederationSupported"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether management processor federation is supported.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/FederationSupported" class="ExternalDoc">
@@ -772,9 +762,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/HPSystemManagementHomepageAddress"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The IP address or FQDN of the HP System Management Homepage (HP SMH) server.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/HPSystemManagementHomepageAddress" class="ExternalDoc">
@@ -815,9 +803,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/RemoteSyslogEnabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether Remote Syslog is enabled. When enabled, management processor sends notification messages to the specified Syslog server. This can be enabled only when the property RemoteSyslogServer is set or not empty.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/RemoteSyslogEnabled" class="ExternalDoc">
@@ -860,9 +846,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/RemoteSyslogPort"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The port number through which the Syslog server is listening.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/RemoteSyslogPort" class="ExternalDoc">
@@ -905,9 +889,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/RemoteSyslogServer"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The IP address, FQDN, IPv6 name, or short name of the server running the Syslog service.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/RemoteSyslogServer" class="ExternalDoc">
@@ -948,9 +930,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/SNMPTrapPort"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The SNMP trap port number.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/SNMPTrapPort" class="ExternalDoc">
@@ -993,9 +973,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/SerialOverLanLogging"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether Serial Over LAN (SOL) or Virtual Serial Port (VSP) logging is enabled.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/SerialOverLanLogging" class="ExternalDoc">
@@ -1038,9 +1016,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/XMLResponseEnabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Determines whether management processor responds to anonymous XML discovery requests.</div>
 </div>
 <div id="ManagerNetworkService:Oem/Hp/XMLResponseEnabled" class="ExternalDoc">
@@ -1173,10 +1149,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSDP/Enabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
-<div class="PropertyDescription">Indicates whether SSDP is enabled for the manager.</div>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 </div>
 <div id="ManagerNetworkService:SSDP/Enabled" class="ExternalDoc">
 <!-- tag3 -->
@@ -1218,9 +1191,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSDP/NotifyIPv6Scope"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The scope for IPv6 Notify messages for SSDP.</div>
 </div>
 <div id="ManagerNetworkService:SSDP/NotifyIPv6Scope" class="ExternalDoc">
@@ -1263,9 +1234,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSDP/NotifyMulticastIntervalSeconds"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates how often multicast is performed for SSDP.</div>
 </div>
 <div id="ManagerNetworkService:SSDP/NotifyMulticastIntervalSeconds" class="ExternalDoc">
@@ -1308,9 +1277,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSDP/NotifyTTL"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The Time to Live (TTL) hop count for SSDP Notify messages.</div>
 </div>
 <div id="ManagerNetworkService:SSDP/NotifyTTL" class="ExternalDoc">
@@ -1353,9 +1320,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSDP/Port"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The SSDP port number.</div>
 </div>
 <div id="ManagerNetworkService:SSDP/Port" class="ExternalDoc">
@@ -1383,9 +1348,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "SSH/Enabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether SSH is enabled for the manager. NOTE: When this field is modified, the Manager will reset automatically.</div>
 </div>
 <div id="ManagerNetworkService:SSH/Enabled" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="ManagerNetworkService:SSH/Enabled">
@@ -1434,9 +1397,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SSH/Port"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The SSH port number. NOTE: When this field is modified, the Manager will reset automatically.</div>
 </div>
 <div id="ManagerNetworkService:SSH/Port" class="ExternalDoc"><!-- tag3 --><div class="Annotation" id="ManagerNetworkService:SSH/Port">
@@ -1486,9 +1447,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SessionTimeoutMinutes"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The session timeout (minutes). A zero value indicates infinite timeout.</div>
 </div>
 <div id="ManagerNetworkService:SessionTimeoutMinutes" class="ExternalDoc">
@@ -1531,9 +1490,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Status/Health"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates the health state of this resource without considering its dependent resources.</div>
 </div>
 <div id="ManagerNetworkService:Status/Health" class="ExternalDoc">
@@ -1561,9 +1518,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates the overall health state of this resource and its dependent resources.</div>
 </div>
 <div id="ManagerNetworkService:Status/HealthRollUp" class="ExternalDoc">
@@ -1591,9 +1546,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates the known state of this resource (for example, if the resource is enabled). Enabled indicates that the resource is available. Disabled indicates that the resource has been made unavailable intentionally, but it can be enabled. Offline indicates that the resource is unavailable intentionally and requires action to be made available. InTest indicates that the component is undergoing testing. Starting indicates that the resource is on its way to becoming available. Absent indicates that the resource is physically unavailable.</div>
 </div>
 <div id="ManagerNetworkService:Status/State" class="ExternalDoc">
@@ -1623,9 +1576,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "VirtualMedia/Enabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">Indicates whether Virtual Media is enabled for the manager.</div>
 </div>
 <div id="ManagerNetworkService:VirtualMedia/Enabled" class="ExternalDoc">
@@ -1653,9 +1604,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "VirtualMedia/Port"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerNetworkService">ManagerNetworkService</a></p>
+This property is a member of [ManagerNetworkService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type)
 <div class="PropertyDescription">The Virtual Media port number.</div>
 </div>
 <div id="ManagerNetworkService:VirtualMedia/Port" class="ExternalDoc">
