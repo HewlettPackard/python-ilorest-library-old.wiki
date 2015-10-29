@@ -96,11 +96,19 @@
 
 * [Prerequisites and Audience][prerequisites and Audience]
 * [First Things][first Things]
-* [][]
-* [][]
-* [][]
-* [][]
-* [][]
+* [Key Benefits of the HP RESTful API][key Benefits of the HP RESTful API]
+* [Requirements for using the HP RESTful API][requirements for using the HP RESTful API]
+* [Redfish 1.0][redfish 1.0]
+* [How to Use This Document][how to Use This Document]
+* [Resource Map][resource Map]
+
+  **Data Model Type Reference**
+
+* [ "AccountService" Resource Type][ "accountService" Resource Type]
+* [ "BaseNetworkAdapter" Resource Type][ "baseNetworkAdapter" Resource Type]
+* ["Chassis" Resource Type ]["chassis" Resource Type ]
+* ["Collection" Resource Type ]["collection" Resource Type ]
+* ["ComputerSystem" Resource Type ]["computerSystem" Resource Type ]
 * [][]
 * [][]
 * [][]
@@ -206,16 +214,16 @@
 [Documentation feedback]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#documentation-feedback
 [Prerequisites and Audience]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#prerequisites-and-audience
 [First Things]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#first-things
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
+[Key Benefits of the HP RESTful API]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#key-benefits-of-the-hp-restful-api
+[Requirements for using the HP RESTful API]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#requirements-for-using-the-hp-restful-api
+[Redfish 1.0]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#redfish-10
+[How to Use This Document]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#how-to-use-this-document
+[Resource Map]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map
+[ "AccountService" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(AccountServiceType)#accountservice-resource-type
+[https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type]: 
+["Chassis" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Chassis-Resource-Type)#chassis-resource-type
+["Collection" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type
+["ComputerSystem" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ComputerSystem-Resource-Type)#computersystem-resource-type
 []: 
 []: 
 []: 
