@@ -105,10 +105,40 @@
   **Data Model Type Reference**
 
 * [ "AccountService" Resource Type][ "accountService" Resource Type]
-* [ "BaseNetworkAdapter" Resource Type][ "baseNetworkAdapter" Resource Type]
+* ["BaseNetworkAdapter" Resource Type]["baseNetworkAdapter" Resource Type]
 * ["Chassis" Resource Type ]["chassis" Resource Type ]
 * ["Collection" Resource Type ]["collection" Resource Type ]
 * ["ComputerSystem" Resource Type ]["computerSystem" Resource Type ]
+* ["EthernetNetworkInterface" Resource Type]["EthernetNetworkInterface" Resource Type]
+* ["EventService" Resource Type ]["EventService" Resource Type ]
+* ["ExtendedInfo" Resource Type]["ExtendedInfo" Resource Type]
+* ["FwSwVersionInventory" Resource Type]["FwSwVersionInventory" Resource Type]
+* ["HPPowerMeter" Resource Type]["HPPowerMeter" Resource Type]
+* ["HpBaseConfigs" Resource Type ]["HpBaseConfigs" Resource Type ]
+* ["HpBios" Resource Type ]["HpBios" Resource Type ]
+* ["HpBios Attributes" Resource Type]["HpBios Attributes" Resource Type]
+* ["HpBiosMapping" Resource Type]["HpBiosMapping" Resource Type]
+* ["HpESKM" Resource Type]["HpESKM" Resource Type]
+* ["HpHttpsCert" Resource Type ]["HpHttpsCert" Resource Type ]
+* ["HpMemory" Resource Type ]["HpMemory" Resource Type ]
+* ["HpSecureBoot" Resource Type ]["HpSecureBoot" Resource Type ]
+* ["HpSecurityService" Resource Type]["HpSecurityService" Resource Type]
+* ["HpServerBootSettings" Resource Type]["HpServerBootSettings" Resource Type]
+* ["HpServerPCISlot" Resource Type ]["HpServerPCISlot" Resource Type ]
+* ["HpServerPciDevice" Resource Type]["HpServerPciDevice" Resource Type]
+* ["HpSmartStorage" Resource Type ]["HpSmartStorage" Resource Type ]
+* ["HpSmartStorageArrayController" Resource Type ]["HpSmartStorageArrayController" Resource Type ]
+* ["HpSmartStorageDiskDrive" Resource Type]["HpSmartStorageDiskDrive" Resource Type]
+* ["HpSmartStorageLogicalDrive" Resource Type]["HpSmartStorageLogicalDrive" Resource Type]
+* ["HpSmartStorageStorageEnclosure" Resource Type ]["HpSmartStorageStorageEnclosure" Resource Type ]
+* ["HpiLOActiveHealthSystem" Resource Type]["HpiLOActiveHealthSystem" Resource Type]
+* ["HpiLODateTime" Resource Type ]["HpiLODateTime" Resource Type ]
+* ["HpiLOEmbeddedMedia" Resource Type ]["HpiLOEmbeddedMedia" Resource Type ]
+* ["HpiLOFederationGroup" Resource Type ]["HpiLOFederationGroup" Resource Type ]
+* ["HpiLOFederationPeers" Resource Type ]["HpiLOFederationPeers" Resource Type ]
+* ["HpiLOFirmwareUpdate" Resource Type ]["HpiLOFirmwareUpdate" Resource Type ]
+* [][]
+* [][]
 * [][]
 * [][]
 * [][]
@@ -221,16 +251,38 @@
 [Resource Map]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map
 [ "AccountService" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(AccountServiceType)#accountservice-resource-type
 [https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type]: 
+["BaseNetworkAdapter" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type
 ["Chassis" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Chassis-Resource-Type)#chassis-resource-type
 ["Collection" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type
 ["ComputerSystem" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ComputerSystem-Resource-Type)#computersystem-resource-type
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
+["EthernetNetworkInterface" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EthernetNetworkInterface-Resource-Type)#ethernetnetworkinterface-resource-type
+["EventService" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type
+["ExtendedInfo" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ExtendedInfo-Resource-Type)#extendedinfo-resource-type
+["FwSwVersionInventory" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type
+["HPPowerMeter" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HPPowerMeter-Resource-Type)#hppowermeter-resource-type
+["HpBaseConfigs" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBaseConfigs-Resource-Type)#hpbaseconfigs-resource-type
+["HpBios" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Resource-Type)#hpbios-resource-type
+["HpBios Attributes" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type
+["HpBiosMapping" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBiosMappin-Resource-Type)#hpbiosmapping-resource-type
+["HpESKM" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpESKM-Resource-Type)#hpeskm-resource-type
+["HpHttpsCert" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpHttpsCert-Resource-Type)#hphttpscert-resource-type
+["HpMemory" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpMemory-Resource-Type)#hpmemory-resource-type
+["HpSecureBoot" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSecureBoot-Resource-Type)#hpsecureboot-resource-type
+["HpSecurityService" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSecurityService-Resource-Type)#hpsecurityservice-resource-type
+["HpServerBootSettings" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerBootSettings-Resource-Type)#hpserverbootsettings-resource-type
+["HpServerPCISlot" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPCISlot-Resource-Type)#hpserverpcislot-resource-type
+["HpServerPciDevice" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpServerPciDevice-Resource-Type)#hpserverpcidevice-resource-type
+["HpSmartStorage" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorage-Resource-Type)#hpsmartstorage-resource-type
+["HpSmartStorageArrayController" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageArrayController-Resource-Type)#hpsmartstoragearraycontroller-resource-type
+["HpSmartStorageDiskDrive" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageDiskDrive-Resource-Type)#hpsmartstoragediskdrive-resource-type
+["HpSmartStorageLogicalDrive" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageLogicDrive-Resource-Type)#hpsmartstoragelogicaldrive-resource-type
+["HpSmartStorageStorageEnclosure" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpSmartStorageStorageEnclosure-Resource-Type)#hpsmartstoragestorageenclosure-resource-type
+["HpiLOActiveHealthSystem" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOActiveHealthSystem-Resource-Type)#----------hpiloactivehealthsystem-resource-type--------
+["HpiLODateTime" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLODateTime-Resource-Type)#hpilodatetime-resource-type
+["HpiLOEmbeddedMedia" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOEmbeddedMedia-Resource-Type)#hpiloembeddedmedia-resource-type
+["HpiLOFederationGroup" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type[]: 
+["HpiLOFederationPeers" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationpeers-resource-type[]: 
+["HpiLOFirmwareUpdate" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFirmwareUpdate-Resource-Type)#hpilofirmwareupdate-resource-type
 []: 
 []: 
 []: 
