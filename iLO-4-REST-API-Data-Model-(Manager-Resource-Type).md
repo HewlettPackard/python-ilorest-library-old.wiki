@@ -6,12 +6,12 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}">/rest/v1/Managers/{item}</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+
+[/rest/v1/Managers/{item}](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item})
+
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <p>This is the schema definition for a manager. Examples of managers are BMCs, Enclosure Managers, Management Controllers and other subsystems assigned manageability functions.</p>
 <div id="Manager" class="ExternalDoc">
 <!-- tag1 -->
@@ -22,9 +22,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "CommandShell/Enabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Indicates if the Command Shell service is enabled for this manager.</div>
 </div>
 <div id="Manager:CommandShell/Enabled" class="ExternalDoc">
@@ -67,9 +66,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "CommandShell/MaxConcurrentSessions"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This is the maximum number of Command Shell sessions, regardless of protocol, that this manager supports.</div>
 </div>
 <div id="Manager:CommandShell/MaxConcurrentSessions" class="ExternalDoc">
@@ -97,9 +95,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "CommandShell/ServiceEnabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Indicates if the Command Shell service is enabled for this manager.</div>
 </div>
 <div id="Manager:CommandShell/ServiceEnabled" class="ExternalDoc">
@@ -142,9 +139,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Firmware/Current/VersionString"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This string represents the version of the firmware image.</div>
 </div>
 <div id="Manager:Firmware/Current/VersionString" class="ExternalDoc">
@@ -170,9 +166,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "FirmwareVersion"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The firmware version of this Manager</div>
 </div>
 <div id="Manager:FirmwareVersion" class="ExternalDoc">
@@ -198,9 +193,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "GraphicalConsole/Enabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Indicates if the Graphical Console service is enabled for this manager.</div>
 </div>
 <div id="Manager:GraphicalConsole/Enabled" class="ExternalDoc">
@@ -243,9 +237,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "GraphicalConsole/MaxConcurrentSessions"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Indicates the maximum number of Graphical Console sessions, regardless of protocol, this manager supports.</div>
 </div>
 <div id="Manager:GraphicalConsole/MaxConcurrentSessions" class="ExternalDoc">
@@ -273,9 +266,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "GraphicalConsole/ServiceEnabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Indicates if the Command Shell service is enabled for this manager.</div>
 </div>
 <div id="Manager:GraphicalConsole/ServiceEnabled" class="ExternalDoc">
@@ -318,9 +310,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "ManagerType"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This property is the manager type for this resource.</div>
 </div>
 <div id="Manager:ManagerType" class="ExternalDoc">
@@ -348,9 +339,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Model"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Model name of the manager.</div>
 </div>
 <div id="Manager:Model" class="ExternalDoc">
@@ -376,9 +366,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Oem/Hp/ClearRestApiStatus"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Status of external provider data in NVRAM.</div>
 </div>
 <div id="Manager:Oem/Hp/ClearRestApiStatus" class="ExternalDoc">
@@ -405,9 +394,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Oem/Hp/FederationConfig/IPv6MulticastScope"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The IPv6 network scope of multicast announcements.</div>
 </div>
 <div id="Manager:Oem/Hp/FederationConfig/IPv6MulticastScope" class="ExternalDoc">
@@ -450,9 +438,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/FederationConfig/MulticastAnnouncementInterval"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The frequency in Seconds at which the iLO system announces itself on the network. A value of 0 disables multicast announcments.</div>
 </div>
 <div id="Manager:Oem/Hp/FederationConfig/MulticastAnnouncementInterval" class="ExternalDoc">
@@ -495,9 +482,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/FederationConfig/MulticastDiscovery"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Enables or Disables Multicast Discovery for the local iLO system.</div>
 </div>
 <div id="Manager:Oem/Hp/FederationConfig/MulticastDiscovery" class="ExternalDoc">
@@ -539,9 +525,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/FederationConfig/MulticastTimeToLive"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The maximum number of switches a multicast announcement will traverse before being discarded.</div>
 </div>
 <div id="Manager:Oem/Hp/FederationConfig/MulticastTimeToLive" class="ExternalDoc">
@@ -582,9 +567,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/FederationConfig/iLOFederationManagement"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Enables or Disables iLO Federation features for the local iLO system.</div>
 </div>
 <div id="Manager:Oem/Hp/FederationConfig/iLOFederationManagement" class="ExternalDoc">
@@ -656,9 +640,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/Firmware/Backup/BuildNumberString"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The string version of the build number of the firmware.</div>
 </div>
 <div id="Manager:Oem/Hp/Firmware/Backup/BuildNumberString" class="ExternalDoc">
@@ -684,9 +667,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/Firmware/Backup/Date"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build date of the firmware.</div>
 </div>
 <div id="Manager:Oem/Hp/Firmware/Backup/Date" class="ExternalDoc">
@@ -742,9 +724,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/Firmware/Backup/Family"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The family of the firmware.</div>
 </div>
 <div id="Manager:Oem/Hp/Firmware/Backup/Family" class="ExternalDoc">
@@ -770,9 +751,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/Firmware/Backup/MajorVersion"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The major version of the firmware.</div>
 </div>
 <div id="Manager:Oem/Hp/Firmware/Backup/MajorVersion" class="ExternalDoc">
@@ -800,9 +780,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/Firmware/Backup/MinorVersion"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The minor version of the firmware.</div>
 </div>
 <div id="Manager:Oem/Hp/Firmware/Backup/MinorVersion" class="ExternalDoc">
@@ -830,9 +809,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/Firmware/Backup/Time"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build time of the firmware.</div>
 </div>
 <div id="Manager:Oem/Hp/Firmware/Backup/Time" class="ExternalDoc">
@@ -858,9 +836,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/Firmware/Backup/VersionString"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The version string of the firmware. This value might be null if VersionString is unavailable.</div>
 </div>
 <div id="Manager:Oem/Hp/Firmware/Backup/VersionString" class="ExternalDoc">
@@ -886,9 +863,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Oem/Hp/Firmware/Bootblock/BuildNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build number of the firmware.</div>
 </div>
 <div id="Manager:Oem/Hp/Firmware/Bootblock/BuildNumber" class="ExternalDoc">
@@ -916,9 +892,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/Firmware/Bootblock/BuildNumberString"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The string version of the build number of the firmware.</div>
 </div>
 <div id="Manager:Oem/Hp/Firmware/Bootblock/BuildNumberString" class="ExternalDoc">
@@ -945,9 +920,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Bootblock/Date"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build date of the firmware.</div>
 </div>
 
@@ -979,9 +953,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Bootblock/DebugBuild"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">True if the firmware is a debug build; False if it is not.</div>
 </div>
 
@@ -1015,9 +988,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Bootblock/Family"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The family of the firmware.</div>
 </div>
 
@@ -1049,9 +1021,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Bootblock/MajorVersion"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The major version of the firmware.</div>
 </div>
 
@@ -1085,9 +1056,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Bootblock/MinorVersion"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The minor version of the firmware.</div>
 </div>
 
@@ -1121,9 +1091,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Bootblock/Time"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build time of the firmware.</div>
 </div>
 
@@ -1155,9 +1124,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Bootblock/VersionString"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The version string of the firmware. This value might be null if VersionString is unavailable.</div>
 </div>
 
@@ -1189,9 +1157,8 @@ The value of this property may also be null if it is unavailable at the time of 
 "Oem/Hp/Firmware/Current/BuildNumber"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build number of the firmware.</div>
 </div>
 
@@ -1225,9 +1192,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Current/BuildNumberString"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The string version of the build number of the firmware.</div>
 </div>
 
@@ -1259,9 +1225,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Current/Date"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build date of the firmware.</div>
 </div>
 
@@ -1293,9 +1258,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Current/DebugBuild"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">True if the firmware is a debug build; False if it is not.</div>
 </div>
 
@@ -1329,9 +1293,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Current/Family"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The family of the firmware.</div>
 </div>
 
@@ -1363,9 +1326,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Current/MajorVersion"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The major version of the firmware.</div>
 </div>
 
@@ -1399,9 +1361,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Current/MinorVersion"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The minor version of the firmware.</div>
 </div>
 
@@ -1435,9 +1396,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Current/Time"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build time of the firmware.</div>
 </div>
 
@@ -1469,9 +1429,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Current/VersionString"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The version string of the firmware. This value might be null if VersionString is unavailable.</div>
 </div>
 
@@ -1503,9 +1462,8 @@ The value of this property may also be null if it is unavailable at the time of 
 "Oem/Hp/Firmware/Pending/BuildNumber"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build number of the firmware.</div>
 </div>
 
@@ -1539,9 +1497,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Pending/BuildNumberString"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The string version of the build number of the firmware.</div>
 </div>
 
@@ -1607,9 +1564,9 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Pending/DebugBuild"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
+
 <div class="PropertyDescription">True if the firmware is a debug build; False if it is not.</div>
 </div>
 
@@ -1677,9 +1634,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Pending/MajorVersion"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The major version of the firmware.</div>
 </div>
 
@@ -1713,9 +1669,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Pending/MinorVersion"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The minor version of the firmware.</div>
 </div>
 
@@ -1749,9 +1704,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Pending/Time"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build time of the firmware.</div>
 </div>
 
@@ -1783,9 +1737,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/Pending/VersionString"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The version string of the firmware. This value might be null if VersionString is unavailable.</div>
 </div>
 
@@ -1817,9 +1770,8 @@ The value of this property may also be null if it is unavailable at the time of 
 "Oem/Hp/Firmware/definitions/HpFWVersion/BuildNumber"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build number of the firmware.</div>
 </div>
 
@@ -1853,9 +1805,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/definitions/HpFWVersion/BuildNumberString"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The string version of the build number of the firmware.</div>
 </div>
 
@@ -1887,9 +1838,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/definitions/HpFWVersion/Date"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build date of the firmware.</div>
 </div>
 
@@ -1921,9 +1871,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/definitions/HpFWVersion/DebugBuild"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">True if the firmware is a debug build; False if it is not.</div>
 </div>
 
@@ -1957,9 +1906,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/definitions/HpFWVersion/Family"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The family of the firmware.</div>
 </div>
 
@@ -1991,9 +1939,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/definitions/HpFWVersion/MajorVersion"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The major version of the firmware.</div>
 </div>
 
@@ -2027,9 +1974,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/definitions/HpFWVersion/MinorVersion"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The minor version of the firmware.</div>
 </div>
 
@@ -2063,9 +2009,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/definitions/HpFWVersion/Time"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The build time of the firmware.</div>
 </div>
 
@@ -2097,9 +2042,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/Firmware/definitions/HpFWVersion/VersionString"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The version string of the firmware. This value might be null if VersionString is unavailable.</div>
 </div>
 
@@ -2131,9 +2075,8 @@ The value of this property may also be null if it is unavailable at the time of 
 "Oem/Hp/License/LicenseKey"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The installed license key.</div>
 </div>
 
@@ -2165,9 +2108,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/License/LicenseString"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Describes the type of license installed on management processor.</div>
 </div>
 
@@ -2199,9 +2141,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/License/LicenseType"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Indicates whether the license is Perpetual or Evaluation.</div>
 </div>
 
@@ -2233,9 +2174,8 @@ Rendered if supported by the implementation or omitted if not.
 "Oem/Hp/RequiredLoginForiLORBSU"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Determines whether a user-credential prompt is displayed when a user accesses the iLO RBSU or the iLO 4 Configuration Utility. The following settings are valid: Enabled-A login dialog box opens when a user accesses the iLO RBSU or the iLO 4 Configuration Utility. Disabled (default)-No login is required when a user accesses the iLO RBSU or the iLO 4 Configuration Utility.</div>
 </div>
 
@@ -2284,9 +2224,8 @@ on skipped array entries.
 "Oem/Hp/SerialCLISpeed"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Serial command line interface speed in bits/second.</div>
 </div>
 
@@ -2333,9 +2272,8 @@ on skipped array entries.
 "Oem/Hp/SerialCLIStatus"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Status of serial command line interface.</div>
 </div>
 
@@ -2389,9 +2327,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/VSPLogDownloadEnabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This property enables or disables download of Virtual Serial Port (VSP) log.</div>
 </div>
 <div id="Manager:Oem/Hp/VSPLogDownloadEnabled" class="ExternalDoc">
@@ -2435,9 +2372,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/iLOFunctionalityRequired"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">iLO is required and can't be disabled on this platform (usually blades).</div>
 </div>
 <div id="Manager:Oem/Hp/iLOFunctionalityRequired" class="ExternalDoc">
@@ -2465,9 +2401,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/iLORBSUEnabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Enables or disables the iLO RBSU or the iLO 4 Configuration Utility. The following settings are valid: Enabled (default)-On servers that support the iLO RBSU, pressing F8 during POST starts the iLO RBSU. On servers that support UEFI, the iLO 4 Configuration Utility is available when you access the UEFI System Utilities. Disabled-On servers that support the iLO RBSU, pressing F8 during POST will not start the iLO RBSU. On servers that support UEFI, the iLO 4 Configuration Utility is not available when you access the UEFI System Utilities.</div>
 </div>
 <div id="Manager:Oem/Hp/iLORBSUEnabled" class="ExternalDoc">
@@ -2510,9 +2445,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/iLOSelfTestResults[]/Notes"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Additional Information (if any) about the Self Test.</div>
 </div>
 <div id="Manager:Oem/Hp/iLOSelfTestResults[]/Notes" class="ExternalDoc">
@@ -2538,9 +2472,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/iLOSelfTestResults[]/SelfTestName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">iLO Self Test Name.</div>
 </div>
 <div id="Manager:Oem/Hp/iLOSelfTestResults[]/SelfTestName" class="ExternalDoc">
@@ -2590,9 +2523,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/iLOSelfTestResults[]/Status"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Status of the Self Test.</div>
 </div>
 <div id="Manager:Oem/Hp/iLOSelfTestResults[]/Status" class="ExternalDoc">
@@ -2621,9 +2553,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/links/FederationDispatch/extref"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The URI of an external resource.</div>
 </div>
 <div id="Manager:Oem/Hp/links/FederationDispatch/extref" class="ExternalDoc">
@@ -2649,9 +2580,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Oem/Hp/links/VSPLogLocation/extref"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">The URI of an external resource.</div>
 </div>
 <div id="Manager:Oem/Hp/links/VSPLogLocation/extref" class="ExternalDoc">
@@ -2677,9 +2607,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Redundancy/MaxNumSupported"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This is the maximum number of members allowable for this particular managers redundancy, including this manager.</div>
 </div>
 <div id="Manager:Redundancy/MaxNumSupported" class="ExternalDoc">
@@ -2705,9 +2634,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Redundancy/MemberId"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This is the identifier for the member within the collection.</div>
 </div>
 <div id="Manager:Redundancy/MemberId" class="ExternalDoc">
@@ -2733,9 +2661,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Redundancy/MinNumNeeded"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This is the minumum number of managers needed for this manager to be redundant.</div>
 </div>
 <div id="Manager:Redundancy/MinNumNeeded" class="ExternalDoc">
@@ -2761,9 +2688,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Redundancy/Mode"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This is the redundancy mode of the group.</div>
 </div>
 <div id="Manager:Redundancy/Mode" class="ExternalDoc">
@@ -2793,9 +2719,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Redundancy/Status/Health"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
 </div>
 <div id="Manager:Redundancy/Status/Health" class="ExternalDoc">
@@ -2823,9 +2748,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Redundancy/Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="Manager:Redundancy/Status/HealthRollUp" class="ExternalDoc">
@@ -2853,9 +2777,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Redundancy/Status/HealthRollup"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="Manager:Redundancy/Status/HealthRollup" class="ExternalDoc">
@@ -2883,9 +2806,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Redundancy/Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
 </div>
 <div id="Manager:Redundancy/Status/State" class="ExternalDoc">
@@ -2916,9 +2838,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "SerialConsole/Enabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Indicates if the Serial Console service is enabled for this manager.</div>
 </div>
 <div id="Manager:SerialConsole/Enabled" class="ExternalDoc">
@@ -2961,9 +2882,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "SerialConsole/MaxConcurrentSessions"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This is the maximum number of Serial Console sessions, regardless of protocol, that this manager supports.</div>
 </div>
 <div id="Manager:SerialConsole/MaxConcurrentSessions" class="ExternalDoc">
@@ -2991,9 +2911,8 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "SerialConsole/ServiceEnabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">Indicates if the Command Shell service is enabled for this manager.</div>
 </div>
 <div id="Manager:SerialConsole/ServiceEnabled" class="ExternalDoc">
@@ -3036,9 +2955,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Status/Health"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
 </div>
 <div id="Manager:Status/Health" class="ExternalDoc">
@@ -3066,9 +2984,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="Manager:Status/HealthRollUp" class="ExternalDoc">
@@ -3096,9 +3013,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/HealthRollup"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="Manager:Status/HealthRollup" class="ExternalDoc">
@@ -3125,9 +3041,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
 </div>
 <div id="Manager:Status/State" class="ExternalDoc">
@@ -3158,9 +3073,8 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "UUID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#Manager">Manager</a></p>
+This property is a member of [Manager](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type)
+
 <div class="PropertyDescription">This is a universally unique identifier that software (for example, HP SIM) uses to uniquely identify this manager. The UUID is assigned when the system is manufactured.</div>
 </div>
 <div id="Manager:UUID" class="ExternalDoc">
