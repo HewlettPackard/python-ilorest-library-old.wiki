@@ -6,12 +6,13 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/SessionService">/rest/v1/SessionService</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+
+[/rest/v1/SessionService ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/SessionService)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
+
+
 <p>This is the schema definition for the Session Service. It represents the properties for the service itself and has links to the actual list of sessions.</p>
 <div id="SessionService" class="ExternalDoc">
 <!-- tag1 -->
@@ -22,9 +23,7 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "ServiceEnabled"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#SessionService">SessionService</a></p>
+This property is a member of [SessionService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(SessionService-Resource-Type)#sessionservice-resource-type)
 <div class="PropertyDescription">This indicates whether this service is enabled.</div>
 </div>
 <div id="SessionService:ServiceEnabled" class="ExternalDoc">
@@ -52,9 +51,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "SessionTimeout"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#SessionService">SessionService</a></p>
+This property is a member of [SessionService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(SessionService-Resource-Type)#sessionservice-resource-type)
 <div class="PropertyDescription">This is the number of seconds of inactivity that a session may have before the session service closes the session due to inactivity.</div>
 </div>
 <div id="SessionService:SessionTimeout" class="ExternalDoc">
@@ -97,9 +94,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Status/Health"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#SessionService">SessionService</a></p>
+This property is a member of [SessionService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(SessionService-Resource-Type)#sessionservice-resource-type)
 <div class="PropertyDescription">This represents the health state of this resource in the absence of its dependent resources.</div>
 </div>
 <div id="SessionService:Status/Health" class="ExternalDoc">
@@ -110,16 +105,9 @@ This property is a member of <a href="#SessionService">SessionService</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
 <table>
@@ -134,9 +122,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#SessionService">SessionService</a></p>
+This property is a member of [SessionService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(SessionService-Resource-Type)#sessionservice-resource-type)
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="SessionService:Status/HealthRollUp" class="ExternalDoc">
@@ -147,16 +133,9 @@ This property is a member of <a href="#SessionService">SessionService</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
 <table>
@@ -171,9 +150,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/HealthRollup"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#SessionService">SessionService</a></p>
+This property is a member of [SessionService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(SessionService-Resource-Type)#sessionservice-resource-type)
 <div class="PropertyDescription">This represents the overall health state from the view of this resource.</div>
 </div>
 <div id="SessionService:Status/HealthRollup" class="ExternalDoc">
@@ -184,16 +161,9 @@ This property is a member of <a href="#SessionService">SessionService</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "OK"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Warning"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Critical"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
 <table>
@@ -208,9 +178,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#SessionService">SessionService</a></p>
+This property is a member of [SessionService](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(SessionService-Resource-Type)#sessionservice-resource-type)
 <div class="PropertyDescription">This indicates the known state of the resource, such as if it is enabled.</div>
 </div>
 <div id="SessionService:Status/State" class="ExternalDoc">
@@ -221,22 +189,12 @@ This property is a member of <a href="#SessionService">SessionService</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Enabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Disabled"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Offline"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "InTest"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Starting"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "Absent"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-</code></pre>
-<p></div>
-<div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
 <table>
