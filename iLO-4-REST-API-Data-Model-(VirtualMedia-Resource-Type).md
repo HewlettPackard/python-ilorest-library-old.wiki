@@ -6,12 +6,14 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/VirtualMedia/{item}">/rest/v1/Managers/{item}/VirtualMedia/{item}</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+
+
+[/rest/v1/Managers/{item}/VirtualMedia/{item} ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item}/VirtualMedia/{item})
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
+
+
 <p>This is the schema definition for the Virtual Media service.</p>
 <div id="VirtualMedia" class="ExternalDoc">
 <!-- tag1 -->
@@ -22,9 +24,9 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "ConnectedVia"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#VirtualMedia">VirtualMedia</a></p>
+
+This property is a member of [VirtualMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(VirtualMedia-Resource-Type)#virtualmedia-resource-type)
+
 <div class="PropertyDescription">Specifies how the virtual media is connected to the server.</div>
 </div>
 <div id="VirtualMedia:ConnectedVia" class="ExternalDoc">
@@ -35,15 +37,9 @@ This property is a member of <a href="#VirtualMedia">VirtualMedia</a></p>
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:
-<table><tr><td class="EnumValue">
 "NotConnected"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "URI"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr><tr><td class="EnumValue">
 "Applet"
-</td><td class="EnumDescription"><!-- tag4 --></td></tr></table></div>
-<p></div>
-<div>
 <!-- tag5 -->
 <h4>HTTP Operations</h4>
 <table>
@@ -58,9 +54,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Image"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#VirtualMedia">VirtualMedia</a></p>
+This property is a member of [VirtualMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(VirtualMedia-Resource-Type)#virtualmedia-resource-type)
 <div class="PropertyDescription">The valid URI indicating the image that is mounted on this server. A null value indicates that no image exists.</div>
 </div>
 <div id="VirtualMedia:Image" class="ExternalDoc">
@@ -101,9 +95,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "ImageName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#VirtualMedia">VirtualMedia</a></p>
+This property is a member of [VirtualMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(VirtualMedia-Resource-Type)#virtualmedia-resource-type)
 <div class="PropertyDescription">The name of the image that is mounted on this server. This is usually provided when a URL image is mounted through scripted virtual media.</div>
 </div>
 <div id="VirtualMedia:ImageName" class="ExternalDoc">
@@ -129,9 +121,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Inserted"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#VirtualMedia">VirtualMedia</a></p>
+This property is a member of [VirtualMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(VirtualMedia-Resource-Type)#virtualmedia-resource-type)
 <div class="PropertyDescription">Indicates whether the virtual media is mounted on the server.</div>
 </div>
 <div id="VirtualMedia:Inserted" class="ExternalDoc">
@@ -159,9 +149,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "Oem/Hp/BootOnNextServerReset"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#VirtualMedia">VirtualMedia</a></p>
+This property is a member of [VirtualMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(VirtualMedia-Resource-Type)#virtualmedia-resource-type)
 <div class="PropertyDescription">If set to true, the server will boot to this image on the next server reboot. The image will be ejected automatically on the second server reboot so that the server does not boot to this image twice.</div>
 </div>
 <div id="VirtualMedia:Oem/Hp/BootOnNextServerReset" class="ExternalDoc">
@@ -204,9 +192,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "WriteProtected"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#VirtualMedia">VirtualMedia</a></p>
+This property is a member of [VirtualMedia](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(VirtualMedia-Resource-Type)#virtualmedia-resource-type)
 <div class="PropertyDescription">Indicates whether the virtual media is protected against write operations.</div>
 </div>
 <div id="VirtualMedia:WriteProtected" class="ExternalDoc">
