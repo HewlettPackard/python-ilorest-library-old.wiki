@@ -110,7 +110,7 @@
 * ["Collection" Resource Type ]["collection" Resource Type ]
 * ["ComputerSystem" Resource Type ]["computerSystem" Resource Type ]
 * ["EthernetNetworkInterface" Resource Type]["EthernetNetworkInterface" Resource Type]
-* ["EventService" Resource Type ]["EventService" Resource Type ]
+* ["EventService" Resource Type]["EventService" Resource Type]
 * ["ExtendedInfo" Resource Type]["ExtendedInfo" Resource Type]
 * ["FwSwVersionInventory" Resource Type]["FwSwVersionInventory" Resource Type]
 * ["HPPowerMeter" Resource Type]["HPPowerMeter" Resource Type]
@@ -262,7 +262,6 @@
 [How to Use This Document]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#how-to-use-this-document
 [Resource Map]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map
 [ "AccountService" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(AccountServiceType)#accountservice-resource-type
-[https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type]: 
 ["BaseNetworkAdapter" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(BaseNetworkAdapter-Resource-Type)#basenetworkadapter-resource-type
 ["Chassis" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Chassis-Resource-Type)#chassis-resource-type
 ["Collection" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Collection-Resource-Type)#collection-resource-type
@@ -270,7 +269,7 @@
 ["EthernetNetworkInterface" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EthernetNetworkInterface-Resource-Type)#ethernetnetworkinterface-resource-type
 ["EventService" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EventService-Resource-Type)#eventservice-resource-type
 ["ExtendedInfo" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ExtendedInfo-Resource-Type)#extendedinfo-resource-type
-["FwSwVersionInventory" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type
+["FwSwVersionInventory" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(FwSwVersionInventory-Resource-Type)#fwswversioninventory-resource-type
 ["HPPowerMeter" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HPPowerMeter-Resource-Type)#hppowermeter-resource-type
 ["HpBaseConfigs" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBaseConfigs-Resource-Type)#hpbaseconfigs-resource-type
 ["HpBios" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Resource-Type)#hpbios-resource-type
