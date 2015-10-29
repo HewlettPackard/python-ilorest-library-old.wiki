@@ -137,16 +137,28 @@
 * ["HpiLOFederationGroup" Resource Type ]["HpiLOFederationGroup" Resource Type ]
 * ["HpiLOFederationPeers" Resource Type ]["HpiLOFederationPeers" Resource Type ]
 * ["HpiLOFirmwareUpdate" Resource Type ]["HpiLOFirmwareUpdate" Resource Type ]
-* [][]
-* [][]
-* [][]
-* [][]
-* [][]
-* [][]
-* [][]
-* [][]
-* [][]
-* [][]
+* ["HpiLOLicense" Resource Type ]["HpiLOLicense" Resource Type ]
+* ["HpiLOResourceDirectory" Resource Type ]["HpiLOResourceDirectory" Resource Type ]
+* ["HpiLOSSO" Resource Type ]["HpiLOSSO" Resource Type ]
+* ["HpiSCSISoftwareInitiator" Resource Type ]["HpiSCSISoftwareInitiator" Resource Type ]
+* ["LogEntry" Resource Type ]["LogEntry" Resource Type ]
+* ["LogService" Resource Type]["LogService" Resource Type]
+* ["Manager" Resource Type ]["Manager" Resource Type ]
+* ["ManagerNetworkService" Resource Type ]["ManagerNetworkService" Resource Type ]
+* ["PowerMetrics" Resource Type ]["PowerMetrics" Resource Type ]
+* ["ServiceRoot" Resource Type ]["ServiceRoot" Resource Type ]
+* ["Session" Resource Type]["Session" Resource Type]
+* ["SessionService" Resource Type ]["SessionService" Resource Type ]
+* ["SnmpService" Resource Type ]["SnmpService" Resource Type ]
+* ["ThermalMetrics" Resource Type]["ThermalMetrics" Resource Type]
+* ["VirtualMedia" Resource Type ]["VirtualMedia" Resource Type ]
+
+**Message Reference**
+
+* [Message Reference][Message Reference]
+
+
+
 
 
 
@@ -283,18 +295,19 @@
 ["HpiLOFederationGroup" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationgroup-resource-type[]: 
 ["HpiLOFederationPeers" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFederationGroup-Resource-Type)#hpilofederationpeers-resource-type[]: 
 ["HpiLOFirmwareUpdate" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOFirmwareUpdate-Resource-Type)#hpilofirmwareupdate-resource-type
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
-[]: 
+["HpiLOLicense" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOLicense-Resource-Type)#hpilolicense-resource-type
+["HpiLOResourceDirectory" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOResourceDirectory-Resource-Type)#hpiloresourcedirectory-resource-type
+["HpiLOSSO" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOSSO-Resource-Type)#hpilosso-resource-type
+["HpiSCSISoftwareInitiator" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiSCSISoftwareInitiator-Resource-Type)#hpiscsisoftwareinitiator-resource-type
+["LogEntry" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogEntry-Resource-Type)#logentry-resource-type
+["LogService" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(LogService-Resource-Type)#logservice-resource-type
+["Manager" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Manager-Resource-Type)#manager-resource-type
+["ManagerNetworkService" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerNetworkService-Resource-Type)#managernetworkservice-resource-type
+["PowerMetrics" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#powermetrics-resource-type
+["ServiceRoot" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ServiceRoot-Resource-Type)#serviceroot-resource-type
+["Session" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Session-Resource-Type)#session-resource-type
+["SessionService" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(SessionService-Resource-Type)#sessionservice-resource-type
+["SnmpService" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(SnmpServic-Resource-Type)#snmpservice-resource-type
+["ThermalMetrics" Resource Type]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ThermalMetrics-Resource-Type)#thermalmetrics-resource-type
+["VirtualMedia" Resource Type ]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(VirtualMedia-Resource-Type)#virtualmedia-resource-type
+[Message Reference]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Message-Reference#message-reference
