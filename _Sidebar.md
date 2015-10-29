@@ -68,9 +68,14 @@
       * [Prerequisites][prerequisites]
 * [Error messages and registries in the HP RESTful API for iLO][error messages and registries in the HP RESTful API for iLO]
 * [Creating clients and avoiding incorrect assumptions][creating clients and avoiding incorrect assumptions]
-* [][]
-* [][]
-* [][]
+  * [API Architecture][aPI Architecture]
+  * [Traversing the data model to find URIs][traversing the data model to find URIs]
+  * [On HTTP POST to Create new Resources][on HTTP POST to Create new Resources]
+  * [HTTP Redirect][hTTP Redirect]
+  * [FUTURE: Asynchronous tasks][fUTURE: Asynchronous tasks]
+  * [Schema vs. Implementation][schema vs. Implementation]
+* [Additional client information][additional client information]
+* [RESTful Events and the Event Service][RESTful Events and the Event Service]
 * [][]
 * [][]
 * [][]
@@ -136,10 +141,14 @@
 [Prerequisites]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#prerequisites-4
 [Error messages and registries in the HP RESTful API for iLO]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#error-messages-and-registries-in-the-hp-restful-api-for-ilo
 [Creating clients and avoiding incorrect assumptions]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#creating-clients-and-avoiding-incorrect-assumptions
-[]: 
-[]: 
-[]: 
-[]: 
+[API Architecture]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#api-architecture
+[Traversing the data model to find URIs]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#traversing-the-data-model-to-find-uris
+[On HTTP POST to Create new Resources]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#on-http-post-to-create-new-resources
+[HTTP Redirect]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#on-http-post-to-create-new-resources
+[FUTURE: Asynchronous tasks]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#future-asynchronous-tasks
+[Schema vs. Implementation]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#schema-vs-implementation
+[Additional client information]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#additional-client-information
+[RESTful Events and the Event Service]: https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#restful-events-and-the-event-service
 []: 
 []: 
 []: 
