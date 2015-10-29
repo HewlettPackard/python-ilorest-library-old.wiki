@@ -6,13 +6,12 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/AccountService/Accounts/{item}">/rest/v1/AccountService/Accounts/{item}</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
-<p></p>
+
+[/rest/v1/Managers/{item} ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item})
+
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 <div id="ManagerAccount" class="ExternalDoc">
 <!-- tag1 -->
 </div>
@@ -22,9 +21,9 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "Oem/Hp/LoginName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+
+This property is a member of [ManagerAccount](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerAccount-Resource-Type)#manageraccount-resource-type)
+
 <div class="PropertyDescription">Descriptive login name that helps to easily identify the owner of each user name. The login name does not have to be the same as the user name and must use printable characters. The maximum length for a user name is 39 characters.</div>
 </div>
 <div id="ManagerAccount:Oem/Hp/LoginName" class="ExternalDoc">
@@ -65,9 +64,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/Privileges/LoginPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+This property is a member of [ManagerAccount](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerAccount-Resource-Type)#manageraccount-resource-type)
 <div class="PropertyDescription">This privilege enables a user to log in to management processor. All local accounts have the login privilege. This privilege is added automatically if it is not specified.</div>
 </div>
 <div id="ManagerAccount:Oem/Hp/Privileges/LoginPriv" class="ExternalDoc">
@@ -110,9 +107,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/Privileges/RemoteConsolePriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+This property is a member of [ManagerAccount](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerAccount-Resource-Type)#manageraccount-resource-type)
 <div class="PropertyDescription">This privilege enables a user to remotely access the host system Remote Console, including video, keyboard, and mouse control.</div>
 </div>
 <div id="ManagerAccount:Oem/Hp/Privileges/RemoteConsolePriv" class="ExternalDoc">
@@ -155,9 +150,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/Privileges/UserConfigPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+This property is a member of [ManagerAccount](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerAccount-Resource-Type)#manageraccount-resource-type)
 <div class="PropertyDescription">This privilege enables a user to add, edit, and delete local management processor user accounts. A user with this privilege can change privileges for all users.</div>
 </div>
 <div id="ManagerAccount:Oem/Hp/Privileges/UserConfigPriv" class="ExternalDoc">
@@ -200,9 +193,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/Privileges/VirtualMediaPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+This property is a member of [ManagerAccount](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerAccount-Resource-Type)#manageraccount-resource-type)
 <div class="PropertyDescription">This privilege enables a user to use the Virtual Media feature on the host system.</div>
 </div>
 <div id="ManagerAccount:Oem/Hp/Privileges/VirtualMediaPriv" class="ExternalDoc">
@@ -245,9 +236,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/Privileges/VirtualPowerAndResetPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+This property is a member of [ManagerAccount](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerAccount-Resource-Type)#manageraccount-resource-type)
 <div class="PropertyDescription">This privilege enables a user to power-cycle or reset the host system. These activities interrupt system availability. A user with this privilege can diagnose the system by using the Generate NMI to System button.</div>
 </div>
 <div id="ManagerAccount:Oem/Hp/Privileges/VirtualPowerAndResetPriv" class="ExternalDoc">
@@ -290,9 +279,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/Privileges/iLOConfigPriv"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+This property is a member of [ManagerAccount](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerAccount-Resource-Type)#manageraccount-resource-type)
 <div class="PropertyDescription">This privilege enables a user to configure most management processor settings, including security settings, and to remotely update the management processor firmware. This privilege does not enable local user account administration.</div>
 </div>
 <div id="ManagerAccount:Oem/Hp/Privileges/iLOConfigPriv" class="ExternalDoc">
@@ -335,9 +322,8 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Password"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+This property is a member of [ManagerAccount](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerAccount-Resource-Type)#manageraccount-resource-type)
+
 <div class="PropertyDescription">The password used to log in to the management processor. The maximum length for a password is 39 characters. The minimum length for a password is specified in the MinPasswordLength property of the AccountService schema.</div>
 </div>
 <div id="ManagerAccount:Password" class="ExternalDoc">
@@ -378,9 +364,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "UserName"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#ManagerAccount">ManagerAccount</a></p>
+This property is a member of [ManagerAccount](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ManagerAccount-Resource-Type)#manageraccount-resource-type)
 <div class="PropertyDescription">The name used to log in to the management processor. The user name does not have to be the same as the login name. The maximum length for the user name is 39 characters. The user name must use printable characters.</div>
 </div>
 <div id="ManagerAccount:UserName" class="ExternalDoc">
