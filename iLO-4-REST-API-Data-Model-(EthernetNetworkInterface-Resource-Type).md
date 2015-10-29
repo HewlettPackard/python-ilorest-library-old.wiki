@@ -8,13 +8,11 @@
 Resource Instances
 </h4>
 
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Managers/{item}/EthernetInterfaces/{item}">/rest/v1/Managers/{item}/EthernetInterfaces/{item}</a>
-</p>
 
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+[/rest/v1/Managers/{item}/EthernetInterfaces/{item} ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Managers/{item}/EthernetInterfaces/{item})
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
 
 <p>The schema definition of a simple Ethernet NIC resource.</p>
 
@@ -30,9 +28,7 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 "Autosense"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#EthernetNetworkInterface">EthernetNetworkInterface</a></p>
+This property is a member of [EthernetNetworkInterface](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EthernetNetworkInterface-Resource-Type)#ethernetnetworkinterface-resource-type)
 <div class="PropertyDescription">The autosense speed/duplex enabled or disabled. Autosense can only be disabled if the SpeedMbps and FullDuplex values are specified. Autosense is only applicable and modifiable for a dedicated network port and cannot be modified for blade servers.</div>
 </div>
 
@@ -81,10 +77,7 @@ on skipped array entries.
 "FQDN"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#EthernetNetworkInterface">EthernetNetworkInterface</a></p>
-<div class="PropertyDescription">The complete, fully qualified domain name obtained by DNS for this NIC.</div>
+This property is a member of [EthernetNetworkInterface](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(EthernetNetworkInterface-Resource-Type)#ethernetnetworkinterface-resource-type)<div class="PropertyDescription">The complete, fully qualified domain name obtained by DNS for this NIC.</div>
 </div>
 
 <div id="EthernetNetworkInterface:FQDN" class="ExternalDoc">
