@@ -6,12 +6,12 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}">/rest/v1/Systems/{item}</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+
+[/rest/v1/Systems/{item} ](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ComputerSystem-Resource-Type)#/rest/v1/Systems/%7Bitem%7D)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
+
 <p>The schema definition of a computer system and its properties. A computer system represents a physical or virtual machine and the local resources, such as memory, CPU, and other devices that can be accessed from that machine.</p>
 <div id="ComputerSystem" class="ExternalDoc"><!-- tag1 --><div class="Annotation" id="ComputerSystem">
 ComputerSystem resources are members of the Systems collection at /rest/v1/Systems.
@@ -28,7 +28,8 @@ type will contain all the properties listed below.
 </h3>
 <div>
 <p>
-This property is a member of <a href="#ComputerSystem">ComputerSystem</a></p>
+This property is a member of [ComputerSystem](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(ComputerSystem-Resource-Type)#computersystem-resource-type)
+
 <div class="PropertyDescription">A user-definable tag that is used to track this system for inventory or other client purposes.</div>
 </div>
 <div id="ComputerSystem:AssetTag" class="ExternalDoc">
