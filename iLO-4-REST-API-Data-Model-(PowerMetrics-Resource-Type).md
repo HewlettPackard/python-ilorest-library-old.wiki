@@ -6,12 +6,11 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Chassis/{item}/Power">/rest/v1/Chassis/{item}/Power</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+
+[/rest/v1/Chassis/{item}/Power ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Chassis/{item}/Power)
+
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
 <p></p>
 <div id="PowerMetrics" class="ExternalDoc">
 <!-- tag1 -->
@@ -22,9 +21,7 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 <h3 class="PropertyName">
 "Oem/Hp/SNMPPowerThresholdAlert/DurationInMin"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Sets the length of time, in minutes, that power consumption must remain above the warning threshold before an SNMP alert is triggered. The maximum duration is 240 minutes, and the duration must be a multiple of 5.</div>
 </div>
 <div id="PowerMetrics:Oem/Hp/SNMPPowerThresholdAlert/DurationInMin" class="ExternalDoc">
@@ -67,9 +64,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/SNMPPowerThresholdAlert/ThresholdWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Sets the power consumption threshold (watts). If power consumption exceeds this value for the specified time duration, an SNMP alert is triggered.</div>
 </div>
 <div id="PowerMetrics:Oem/Hp/SNMPPowerThresholdAlert/ThresholdWatts" class="ExternalDoc">
@@ -110,9 +105,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "Oem/Hp/SNMPPowerThresholdAlert/Trigger"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Trigger determines whether alerts are based on peak power consumption, average power consumption, or if they are disabled. Trigger property can only be enabled if the ThresholdWatts and DurationInMin values are specified/configured.</div>
 </div>
 <div id="PowerMetrics:Oem/Hp/SNMPPowerThresholdAlert/Trigger" class="ExternalDoc">
@@ -158,9 +151,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "PowerAllocatedWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The total power (Watts) allocated to the chassis.</div>
 </div>
 <div id="PowerMetrics:PowerAllocatedWatts" class="ExternalDoc">
@@ -188,9 +179,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerAvailableWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Amount of power (Watts) not already budgeted and therefore available for additional allocation. (PowerCapacity - PowerAllocated). This indicates how much reserve power capacity is left.</div>
 </div>
 <div id="PowerMetrics:PowerAvailableWatts" class="ExternalDoc">
@@ -218,9 +207,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerCapacityWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The total power (Watts) available to the chassis from all power supplies (adjusting for redundancy settings).</div>
 </div>
 <div id="PowerMetrics:PowerCapacityWatts" class="ExternalDoc">
@@ -248,9 +235,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerConsumedWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The latest observed power (Watts) being drawn by this chassis. The update interval may vary depending upon implementation but is usually measured in seconds.</div>
 </div>
 <div id="PowerMetrics:PowerConsumedWatts" class="ExternalDoc">
@@ -278,9 +263,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerLimit/CorrectionInMs"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Time in milliseconds that it takes for the limiting process to react and correct the power consumption below the limit.</div>
 </div>
 <div id="PowerMetrics:PowerLimit/CorrectionInMs" class="ExternalDoc">
@@ -306,9 +289,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerLimit/CorrelatableID"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The value of this property shall represent a reference to the resource that is being limited.</div>
 </div>
 <div id="PowerMetrics:PowerLimit/CorrelatableID" class="ExternalDoc">
@@ -334,9 +315,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerLimit/LimitException"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Action that is taken if the power cannot be maintained below the LimitInWatts.</div>
 </div>
 <div id="PowerMetrics:PowerLimit/LimitException" class="ExternalDoc">
@@ -380,9 +359,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "PowerLimit/LimitInWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The Power (Watts) limit (also known as 'Power Cap'). Set to null to disable the power cap.</div>
 </div>
 <div id="PowerMetrics:PowerLimit/LimitInWatts" class="ExternalDoc">
@@ -425,9 +402,7 @@ on skipped array entries.
 <h3 class="PropertyName">
 "PowerMetrics/AverageConsumedWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The average power consumed during the interval specified by 'IntervalInMin'.</div>
 </div>
 <div id="PowerMetrics:PowerMetrics/AverageConsumedWatts" class="ExternalDoc">
@@ -455,9 +430,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerMetrics/IntervalInMin"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The interval between power metric evaluation in minutes.</div>
 </div>
 <div id="PowerMetrics:PowerMetrics/IntervalInMin" class="ExternalDoc">
@@ -485,9 +458,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerMetrics/MaxConsumedWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The maximum power consumed during the interval specified by 'IntervalInMin'.</div>
 </div>
 <div id="PowerMetrics:PowerMetrics/MaxConsumedWatts" class="ExternalDoc">
@@ -515,9 +486,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerMetrics/MinConsumedWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The minimum power consumed during the interval specified by 'IntervalInMin'.</div>
 </div>
 <div id="PowerMetrics:PowerMetrics/MinConsumedWatts" class="ExternalDoc">
@@ -545,9 +514,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerRequestedWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Potential power (Watts) that the chassis is requesting that might be higher than the current level being consumed. This is because the requested power includes budget that the chassis has reserved for future use.</div>
 </div>
 <div id="PowerMetrics:PowerRequestedWatts" class="ExternalDoc">
@@ -603,9 +570,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/FirmwareVersion"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The power supply firmware version.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/FirmwareVersion" class="ExternalDoc">
@@ -631,9 +596,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/LastPowerOutputWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The average power (Watts) consumed.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/LastPowerOutputWatts" class="ExternalDoc">
@@ -661,9 +624,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/LineInputVoltage"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Line input voltage at which the power supply is operating at this moment (in Volts).</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/LineInputVoltage" class="ExternalDoc">
@@ -690,9 +651,7 @@ The value of this property may also be null if it is unavailable at the time of 
 "PowerSupplies[]/LineInputVoltageType"
 </h3>
 
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Line voltage type: ACLowLine, ACMidLine, ACHighLine, DCNeg48V, DC420V, or Unknown.</div>
 </div>
 
@@ -731,9 +690,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/Model"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The power supply model name.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Model" class="ExternalDoc">
@@ -759,9 +716,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/AveragePowerOutputWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The latest observed average power being drawn by the power supply (Watts). This is usually updated every 10 seconds but the period can vary in some circumstances.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/AveragePowerOutputWatts" class="ExternalDoc">
@@ -789,9 +744,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/BayNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The power supply bay number.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/BayNumber" class="ExternalDoc">
@@ -819,9 +772,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/HotplugCapable"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">If true, this power supply (and power supply bay) is capable of being hot-plugged.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/HotplugCapable" class="ExternalDoc">
@@ -849,9 +800,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/MaxPowerOutputWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The latest observed maximum output power being drawn by the power supply (Watts). This is usually updated every 10 seconds but the period can vary in some circumstances.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/MaxPowerOutputWatts" class="ExternalDoc">
@@ -879,9 +828,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/Mismatched"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">If true, this power supply is mismatched with others in the system.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/Mismatched" class="ExternalDoc">
@@ -909,9 +856,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/PowerSupplyStatus/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Indicates the known state of the resource.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/PowerSupplyStatus/State" class="ExternalDoc">
@@ -954,9 +899,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/iPDU/IPAddress"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The IP address of the iPDU connected to this power supply.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDU/IPAddress" class="ExternalDoc">
@@ -982,9 +925,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/iPDU/MacAddress"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The Ethernet MAC address of the iPDU connected to this power supply.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDU/MacAddress" class="ExternalDoc">
@@ -1010,9 +951,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/iPDU/Model"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The model number of the iPDU connected to this power supply.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDU/Model" class="ExternalDoc">
@@ -1038,9 +977,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/iPDU/SerialNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The serial number of the iPDU connected to this power supply.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDU/SerialNumber" class="ExternalDoc">
@@ -1066,9 +1003,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/iPDU/iPDUStatus/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Indicates the known state of the resource.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDU/iPDUStatus/State" class="ExternalDoc">
@@ -1111,9 +1046,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/Oem/Hp/iPDUCapable"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">If true, this power supply is capable of being connected to an iPDUs.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Oem/Hp/iPDUCapable" class="ExternalDoc">
@@ -1141,9 +1074,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/PartNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The power supply part number.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/PartNumber" class="ExternalDoc">
@@ -1169,9 +1100,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/PowerCapacityWatts"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The power capacity of the power supply, in Watts.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/PowerCapacityWatts" class="ExternalDoc">
@@ -1199,9 +1128,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/PowerSupplyType"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The power supply type: AC, DC, or Unknown.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/PowerSupplyType" class="ExternalDoc">
@@ -1229,9 +1156,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/SerialNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The power supply serial number.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/SerialNumber" class="ExternalDoc">
@@ -1257,9 +1182,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/SparePartNumber"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">The power supply spare part number.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/SparePartNumber" class="ExternalDoc">
@@ -1285,9 +1208,7 @@ The value of this property may also be null if it is unavailable at the time of 
 <h3 class="PropertyName">
 "PowerSupplies[]/Status/Health"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Indicates the health state of this resource without considering its dependent resources.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Status/Health" class="ExternalDoc">
@@ -1315,9 +1236,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Indicates the overall health state of this resource and its dependent resources.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Status/HealthRollUp" class="ExternalDoc">
@@ -1346,9 +1265,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "PowerSupplies[]/Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Indicates the known state of this resource (for example, if the resource is enabled). Enabled indicates that the resource is available. Disabled indicates that the resource has been made unavailable intentionally, but it can be enabled. Offline indicates that the resource is unavailable intentionally and requires action to be made available. InTest indicates that the component is undergoing testing. Starting indicates that the resource is on its way to becoming available. Absent indicates that the resource is physically unavailable.</div>
 </div>
 <div id="PowerMetrics:PowerSupplies[]/Status/State" class="ExternalDoc">
@@ -1379,9 +1296,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Status/Health"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Indicates the health state of this resource without considering its dependent resources.</div>
 </div>
 <div id="PowerMetrics:Status/Health" class="ExternalDoc">
@@ -1409,9 +1324,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Status/HealthRollUp"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Indicates the overall health state of this resource and its dependent resources.</div>
 </div>
 <div id="PowerMetrics:Status/HealthRollUp" class="ExternalDoc">
@@ -1439,9 +1352,7 @@ Rendered if supported by the implementation or omitted if not.
 <h3 class="PropertyName">
 "Status/State"
 </h3>
-<div>
-<p>
-This property is a member of <a href="#PowerMetrics">PowerMetrics</a></p>
+This property is a member of [PowerMetrics](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(PowerMetrics-Resource-Type)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
 <div class="PropertyDescription">Indicates the known state of this resource (for example, if the resource is enabled). Enabled indicates that the resource is available. Disabled indicates that the resource has been made unavailable intentionally, but it can be enabled. Offline indicates that the resource is unavailable intentionally and requires action to be made available. InTest indicates that the component is undergoing testing. Starting indicates that the resource is on its way to becoming available. Absent indicates that the resource is physically unavailable.</div>
 </div>
 <div id="PowerMetrics:Status/State" class="ExternalDoc">
