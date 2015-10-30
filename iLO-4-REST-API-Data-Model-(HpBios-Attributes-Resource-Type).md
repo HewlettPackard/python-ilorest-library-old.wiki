@@ -6,15 +6,15 @@
 <h4>
 Resource Instances
 </h4>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios">/rest/v1/Systems/{item}/Bios</a>
-</p>
-<p class="TypeInstanceLink">
-<a href="#/rest/v1/Systems/{item}/Bios/Settings">/rest/v1/Systems/{item}/Bios/Settings</a>
-</p>
-<p>
-See <a href="#ResourceMap">Resource Map</a> for more details.
-</p>
+
+[/rest/v1/Systems/{item}/Bios ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios)
+[/rest/v1/Systems/{item}/Bios/Settings ](http://h22208.www2.hp.com/eginfolib/servers/docs/HPRestfultool/iLo4/data_model_reference.html#/rest/v1/Systems/{item}/Bios/Settings)
+
+See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) for more details.
+
+
+
+
 <p>This registry defines a representation of HP BIOS Attribute instances</p>
 <div id="HpBios Attributes" class="ExternalDoc">
 <!-- tag1 -->
@@ -23,9 +23,8 @@ See <a href="#ResourceMap">Resource Map</a> for more details.
 "HpBios Attributes" defines the following properties:
 </p>
 <h3 class="PropertyName">
-"AcpiRootBridgePxm"</p>
-<pre><code> : Memory Proximity Reporting for I/O&lt;/h3&gt;
-</code></pre>
+"AcpiRootBridgePxm : Memory Proximity Reporting for I/O
+
 <p><div>
 <h4>Description</h4>
 <p>
