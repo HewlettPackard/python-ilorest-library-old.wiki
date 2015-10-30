@@ -1663,8 +1663,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </table>
 </div>
 <h3 class="PropertyName">
-"FCScanPolicy"</p>
-<pre><code> : Fibre Channel/FCoE Scan Policy
+"FCScanPolicy" : Fibre Channel/FCoE Scan Policy
 </code></pre>
 <p><div>
 <h4>Description</h4>
