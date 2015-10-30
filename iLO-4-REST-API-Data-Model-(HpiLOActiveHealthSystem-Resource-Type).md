@@ -86,9 +86,8 @@ String
 <h3 class="PropertyName">
             "LocationParameters/co_name"
             </h3>
-
-              This property is a member of [HpiLOActiveHealthSystem](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOActiveHealthSystem-Resource-Type)#----------hpiloactivehealthsystem-resource-type--------)
-  
+This property is a member of [HpiLOActiveHealthSystem](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOActiveHealthSystem-Resource-Type)#----------hpiloactivehealthsystem-resource-type--------)
+             
 This query parameter may be added to the AHS location URI to insert the company name into the AHS log header. For example, http://iloname.example.net/ahsdata/HP_xxxxxxxxxx_20140821.ahs?downloadAll=1&amp;&amp;co_name=myCompany.</div>
 </div>
 <div id="HpiLOActiveHealthSystem:LocationParameters/co_name" class="ExternalDoc">
@@ -114,8 +113,8 @@ This query parameter may be added to the AHS location URI to insert the company 
 <h3 class="PropertyName">
             "LocationParameters/contact_name"
             </h3>
-              This property is a member of [HpiLOActiveHealthSystem](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOActiveHealthSystem-Resource-Type)#----------hpiloactivehealthsystem-resource-type--------)
-
+This property is a member of [HpiLOActiveHealthSystem](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOActiveHealthSystem-Resource-Type)#----------hpiloactivehealthsystem-resource-type--------) 
+            
   <div class="PropertyDescription">This query parameter may be added to the AHS location URI to insert the contact name into the AHS log header. For example, http://iloname.example.net/ahsdata/HP_xxxxxxxxxx_20140821.ahs?downloadAll=1&amp;&amp;contact_name=JohnDoe.</div>
 </div>
 <div id="HpiLOActiveHealthSystem:LocationParameters/contact_name" class="ExternalDoc">
@@ -141,7 +140,7 @@ This query parameter may be added to the AHS location URI to insert the company 
 <h3 class="PropertyName">
             "LocationParameters/downloadAll"
             </h3>
-              This property is a member of [HpiLOActiveHealthSystem](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOActiveHealthSystem-Resource-Type)#----------hpiloactivehealthsystem-resource-type--------)  
+This property is a member of [HpiLOActiveHealthSystem](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpiLOActiveHealthSystem-Resource-Type)#----------hpiloactivehealthsystem-resource-type--------)             
 
 <div class="PropertyDescription">This query parameter should be used to download entire AHS log. For example, http://iloname.example.net/ahsdata/HP_xxxxxxxxxx_20140821.ahs?downloadAll=1.</div>
 </div>
