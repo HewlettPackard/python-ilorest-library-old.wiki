@@ -28,7 +28,9 @@ See [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iL
 <p><div>
 <h4>Description</h4>
 
+
 This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
+
 
 <div class="PropertyDescription">When enabled, the System ROM reports the proximity relationship between I/O devices and system memory to the operating system. Most operating systems can use this information to efficiently assign memory resources for devices, such as network controllers and storage devices. Additionally, certain I/O devices might not be able to take advantage of I/O handling benefits if their OS drivers are not properly optimized to support this feature. See your operating system and I/O device documentation for more details.</div>
 </div>
