@@ -4174,7 +4174,6 @@ This property is a member of [HpBios Attributes](https://github.com/HewlettPacka
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "DynamicPowerSavings"
 "StaticLowPower"
 "StaticHighPerf"
