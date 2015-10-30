@@ -1738,8 +1738,8 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </div>
 <h3 class="PropertyName">
 "FanInstallReq"</p>
-<pre><code> : Fan Installation Requirements
-</code></pre>
+Fan Installation Requirements
+
 <p><div>
 <h4>Description</h4>
 This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
