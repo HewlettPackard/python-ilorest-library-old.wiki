@@ -1115,7 +1115,7 @@ This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 #### Description
 
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 
 <div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
@@ -1156,7 +1156,7 @@ This property is a member of [HpBios Attributes](https://github.com/HewlettPacka
 
 #### Description
 
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
 
@@ -1196,8 +1196,7 @@ This property is a member of [HpBios Attributes](https://github.com/HewlettPacka
 
 #### Description
 
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When configured for Auto mode, the external video connection to the embedded video controller is automatically disabled to save power when a monitor is not attached. It is automatically enabled when a monitor is attached, including when the server is operating. When configured for Always Disabled, the external video connection to the embedded video controller is disabled and a monitor connected to this port does not display except during system boot. This can be used for security reasons. When configured for Always Enabled, the external video connection to the embedded video controller is always enabled. This option is only required if a monitor is attached with a monitor detection that does not function properly (making AUTO mode not work properly). Note: This option does not affect Integrated Remote Console video. Also, if you press F9 or F11 during system boot, the configured video connector behavior is overridden and the video console remains enabled. This lets you reconfigure the Embedded Video Connection option even if the video is disabled.</div>
 
@@ -1237,7 +1236,7 @@ This property is a member of [HpBios Attributes](https://github.com/HewlettPacka
 
 #### Description
 
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 
 <div class="PropertyDescription">Use this option to enable or disable Embedded Diagnostics functionality. If disabled, you cannot launch Embedded Diagnostics. Enable this option to use the Embedded Diagnostics functionality.</div>
@@ -1280,8 +1279,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 "EmbeddedDiagsMode" : Embedded Diagnostics Mode
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to configure Embedded Diagnostics in Auto or Text Console mode.</div>
 </div>
 <div id="HpBios Attributes:EmbeddedDiagsMode" class="ExternalDoc">
@@ -1318,7 +1316,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Important: Dynamic Smart Array RAID is not supported when the Boot Mode is configured in Legacy BIOS Mode. </p>
 <p>Use this option to configure the embedded chipset SATA controller. When selecting the Advanced Host Controller Interface (AHCI) or RAID (if supported), make sure the proper operating system drivers are used for proper operation.</div>
@@ -1354,7 +1352,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Select this option to assign the logical COM Port address and associated default resources to the selected physical serial port. The operating system can overwrite this setting.</div>
 </div>
@@ -1391,7 +1389,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable or disable the Embedded UEFI Shell. If enabled, you can launch the Embedded UEFI Shell from the pre-boot environment. When enabled, you can add the Embedded UEFI Shell to the UEFI Boot Order if the boot mode is configured for UEFI by selecting the option entitled 'Add Embedded UEFI Shell to Boot Order'. When disabled, the Embedded UEFI Shell is not available in the pre-boot environment, and you cannot add it to the UEFI boot order. The Embedded UEFI Shell is a pre-boot command line environment that you can use for scripting and running UEFI applications. It provides CLI-based commands to configure the server, update the System ROM and other firmware, and obtain system information and error logs.</div>
 </div>
@@ -1427,7 +1425,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to control the Embedded User Partition. The Embedded User Partition is a general purpose disk partition on non-volatile flash memory that is embedded on the system board.</div>
 </div>
@@ -1463,8 +1461,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to configure the ACPI serial port settings, which include redirecting the Windows Server Emergency Management console (EMS) through the serial port. If you select this option for redirecting EMS through a network connection, two options are available: 
 1) When redirecting EMS through a virtual serial port, select the value (COM1 or COM2) that corresponds to the resources assigned to the Virtual Serial Port in the System Options menu. 
 2) When redirecting EMS through a physical serial port, select the value (COM1 or COM2) that corresponds to the resources assigned to the embedded serial port in the System Options menu.
@@ -1503,7 +1500,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">You can only configure this option if the Power Profile is set to Custom. Use this option to configure several processor subsystems to optimize the performance and power usage of the processor. Balanced Performance provides optimum power efficiency and is recommended for most environments. Maximum Performance Mode is recommended for environments that require the highest performance and lowest latency but are not sensitive to power consumption. Only use Power Savings Mode in environments that are power sensitive and can accept reduced performance.</div>
 </div>
@@ -1544,7 +1541,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Select this option to erase the user defaults backup.</div>
 </div>
@@ -1586,7 +1583,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable the server to operate at higher ambient temperatures than normally supported. These options are only supported with specific hardware configurations. See your server documentation before configuring the server to enable extended ambient temperature support. Improper system operation or damage to hardware components can result from enabling these options in unsupported configurations. Selecting Enabled for 40c Ambient (ASHRAE 3) enables the server to operate in environments with ambient temperatures up to 40 degrees Celsius. Selecting Enabled for 45c Ambient (ASHRAE 4) enables the server to operate in environments with ambient temperatures up to 45 degrees Celsius. Not all servers support both 40c Ambient (ASHRAE 3) and 45c Ambient (ASHRAE 4).</div>
 </div>
@@ -1623,7 +1620,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When enabled, the system validates memory during the memory initialization process. If uncorrectable memory errors are detected, the memory is mapped out and the failed DIMMs are logged to the Integrated Management Log (IML). Enabling this option can result in a significant increase in system boot time.</div>
 </div>
@@ -1659,7 +1656,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to disable the POST One-Time Boot F11 Prompt.</div>
 </div>
@@ -1695,7 +1692,8 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </code></pre>
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
+
 
 <div class="PropertyDescription">Use this option to change the default Fibre Channel or FCoE policy for scanning for boot targets. When configured for Scan All Targets, each installed FC/FCoE adapter scans all available targets. When configured for Scan Configured Targets Only, the FC/FCoE adapters scan only targets that are preconfigured in the devices settings. This option overrides any individual device settings configured in the device specific setup.</div>
 </div>
@@ -1731,7 +1729,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to configure how the server reacts when fans fail resulting in the server not having required fans in operation. When configured for "Shutdown/Halt on Critical Fan Failures," the server cannot boot or operate when it does not have required fans operating due to one or more fan failures. When configured for "Allow Operation with Critical Fan Failures," the server can boot and operate if it does not have required fans operating due to one or more fan failures. It is recommended that you configure the Fan Failure Policy to the default state of "Shutdown/Halt on Critical Fan Failures." Operating without the required fans operating can result in damage to hardware components.</div>
 </div>
@@ -1768,7 +1766,8 @@ Fan Installation Requirements
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
+
 
 <div class="PropertyDescription">Use this option to configure how the server reacts when all required fans are not installed. When configured for Enable Messaging, the server displays messages and log events to the Integrated Management Log (IML) when required fans are not installed. The server can still boot and operate. When configured for Disable Messaging, the server does not display messages and log events when required fans are not installed. All indications that the server is operating without required fans are removed. It is recommended that you leave Fan Installation Requirements in the default state of Enable Messaging. Operating without the required fans can result in damage to hardware components.</div>
 </div>
@@ -1807,8 +1806,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
 </div>
 
@@ -1850,7 +1848,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to disable the processor HW prefetch feature. In some cases, setting this option to disabled can improve performance. Typically, setting this option to enabled provides better performance. Only disable this option after performing application benchmarking to verify improved performance in the environment.</div>
 </div>
@@ -1886,8 +1884,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to force the link speed between the processor and the southbridge to run at slower speeds to save power.</div>
 </div>
 <div id="HpBios Attributes:IntelDmiLinkFreq" class="ExternalDoc">
@@ -1922,7 +1919,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to select the Intel NIC DMA Channels support. This is a NIC acceleration option that runs only on Intel-based NICs.</div>
 </div>
@@ -1958,8 +1955,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">This option does not impact performance. When enabled, this option exposes certain chipset devices that can be used with the Intel Performance Monitoring Toolkit.</div>
 </div>
 <div id="HpBios Attributes:IntelPerfMonitoring" class="ExternalDoc">
@@ -1994,8 +1990,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">If enabled, a hypervisor or operating system supporting this option can use hardware capabilities provided by Intel's Virtualization Technology for Directed I/O. You can leave this set to enabled even if you are not using a hypervisor or an operating system that uses this option.</div>
 </div>
 <div id="HpBios Attributes:IntelProcVtd" class="ExternalDoc">
@@ -2030,8 +2025,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a></p>
 <div class="PropertyDescription">Use this option to set the QPI Link frequency to a lower speed. Running at a lower frequency can reduce power consumption, but can also affect system performance. You can only configure this option if two or more CPUs are present and the Power Profile is set to custom.</div>
 </div>
@@ -2067,8 +2061,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to configure the QPI topology to use fewer links between processors, when available. Changing from the default can reduce QPI bandwidth performance in exchange for less power consumption.</div>
 </div>
 <div id="HpBios Attributes:IntelQpiLinkEn" class="ExternalDoc">
@@ -2103,8 +2096,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to place the Quick Path Interconnect (QPI) links into a low power state when the links are not being used. This lowers power usage with minimal effect on performance. You can only configure this option if two or more CPUs are present and the Power Profile is set to custom.</div>
 </div>
 <div id="HpBios Attributes:IntelQpiPowerManagement" class="ExternalDoc">
@@ -2139,7 +2131,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to modify Intel TXT support.</div>
 </div>
@@ -2175,7 +2167,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 
 <div class="PropertyDescription">Use this option to enable or disable the Intelligent Provisioning functionality. When disabled, you are prevented from entering the Intelligent Provisioning environment by pressing F10 during server boot. You must set this option to enabled to use Intelligent Provisioning functionality.</div>
@@ -2248,7 +2240,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Disabling non-posted prefetching for I/O can significantly improve performance for a small set of configurations that require a balanced mix of read/write I/O traffic (for example, configurations that include Infiniband) or multiple x16 devices that utilize max bandwidth of the PCI-e bus. Disabling this feature does, however, have a slight impact on 100% I/O read bandwidth.</div>
 </div>
@@ -2284,7 +2276,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to specify the pre-boot network IPv4 address. Enter a static IP addresses using dotted-decimal notation (for example, 127.0.0.1). If DHCP is used (DHCPv4 option is enabled), this setting is unavailable because the value is supplied automatically.</div>
 </div>
@@ -2321,7 +2313,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to specify the pre-boot network gateway IPv4 address. Enter a static IP addresses using dotted-decimal notation (for example, 127.0.0.1). If DHCP is used (DHCPv4 option is enabled), this setting is unavailable because the value is supplied automatically.</div>
 </div>
@@ -2358,7 +2350,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to specify the pre-boot network Primary DNS Server IPv4 address. Enter a static IP addresses using dotted-decimal notation (for example, 127.0.0.1). If DHCP is used (DHCPv4 option is enabled), this setting is unavailable because the value is supplied automatically.</div>
 </div>
@@ -2398,8 +2390,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to specify the pre-boot network Secondary DNS Server IPv4 address. Enter a static IP addresses using dotted-decimal notation (for example, 127.0.0.1). If DHCP is used (DHCPv4 option is enabled), this setting is unavailable because the value is supplied automatically.</div>
 </div>
 
@@ -2442,7 +2433,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to specify the pre-boot network subnet mask. Enter a static IP addresses using dotted-decimal notation (for example, 255.255.255.0). If DHCP is used (DHCPv4 option is enabled), this setting is unavailable because the value is supplied automatically.</div>
 </div>
@@ -2486,7 +2477,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to control the IPv6 DHCP Unique Identifier (DUID). If configured for Auto, the DUID is set using the server's Universal Unique Identifier (UUID), or using the DUID-LLT method if the server UUID is not available. If configured for DUID-LLT, the DUID is set based on Link-layer Address Plus Time [DUID-LLT] method. You can configure this option only when Boot Mode is set to UEFI.</div>
 </div>
@@ -2529,7 +2520,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">You can only configure this option if the Power Profile is set to Custom. Use this option to configure the memory system to run memory at a lower maximum speed than that supported by the installed processor and DIMM configuration. Setting this option to Auto configures the system to run memory at the maximum speed supported.</div>
 </div>
@@ -2568,7 +2559,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">You can only configure this option if the Power Profile is set to Custom. If a PCI Express device does not run properly at its optimal speed, lowering the speed at which the device is running can address this issue. This option enables you to lower the maximum PCI Express speed at which the server allows PCI Express devices to operate. You can also use it to address issues with problematic PCI Express devices. Setting this value to Maximum Supported configures the platform to run at the maximum speed supported by the platform or the PCIe device, whichever is lower.</div>
 </div>
@@ -2604,7 +2595,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to configure memory training on server reboots. When enabled, the platform uses the previously saved memory training parameters determined from the last cold boot of the server, which improves the server boot time. When disabled, the platform performs a full-memory training on every server reboot.</div>
 </div>
@@ -2640,7 +2631,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">You can configure this option only if the Power Profile is set to Custom. Use this option to select the lowest idle package power state (C-state) of the processor. The processor automatically transitions into package C-states based on the Core C-states in which cores on the processor have transitioned. The higher the package C-state, the lower the power usage of that idle package state. (Package C6 (retention) is the lowest power idle package state supported by the processor).</div>
 </div>
@@ -2677,8 +2668,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">You can only configure this option if Power Profile is set to Custom. Use this option to select the lowest idle power state (C-state) of the processor that the operating system uses. The higher the C-state, the lower the power usage of that idle state. (C6 is the lowest power idle state supported by the processor).</div>
 </div>
 <div id="HpBios Attributes:MinProcIdlePower" class="ExternalDoc">
@@ -2715,7 +2705,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When enabled, the server logs a message that a mixed power supply configuration is present. When disabled, the server no longer logs messages that a mixed power supply configuration is present.</div>
 </div>
@@ -2751,8 +2741,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to disable the Network Boot Retry setting. By default, the System BIOS attempts to boot the Network device (such as a PXE device) up to 20 times before moving to the next IPL device.</div>
 </div>
 <div id="HpBios Attributes:NetworkBootRetry" class="ExternalDoc">
@@ -2787,7 +2776,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </code></pre>
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
@@ -2823,7 +2812,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </code></pre>
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
@@ -2859,7 +2848,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
@@ -2895,7 +2884,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
@@ -2931,7 +2920,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
@@ -2967,7 +2956,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
@@ -3004,7 +2993,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
@@ -3047,7 +3036,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
@@ -3083,7 +3072,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
@@ -3120,8 +3109,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
 <div id="HpBios Attributes:NicBoot7" class="ExternalDoc">
@@ -3156,8 +3144,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
 <div id="HpBios Attributes:NicBoot8" class="ExternalDoc">
@@ -3192,8 +3179,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to enable network boot (PXE, iSCSI, or FCoE) for the selected NIC. You might need to configure the NIC firmware for the boot option to be active.</div>
 </div>
 <div id="HpBios Attributes:NicBoot9" class="ExternalDoc">
@@ -3228,7 +3214,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to generate an NMI via the NMI button/jumper.</div>
 </div>
@@ -3263,7 +3249,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 "NodeInterleaving" : Node Interleaving
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to disable the NUMA architecture properties for the system. All operating system platforms support NUMA architectures. In most cases, optimum performance is obtained by disabling the Node Interleaving option. When this option is enabled, memory addresses are interleaved across the memory installed for each processor. Some workloads might experience improved performance when this option is enabled.</div>
 </div>
@@ -3300,7 +3286,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to configure how the System ROM reports the size of a NUMA node (number of logical processors), which assists the Operating System in grouping processors for application use (referred to as Kgroups). The default setting of Clustered provides better performance due to the resulting groups being optimized along NUMA boundaries. However, some applications might not be optimized to take advantage of processors spanning multiple groups. In such cases, selecting the Flat option might be necessary in order for those applications to utilize more logical processors.</div>
 </div>
@@ -3336,7 +3322,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When enabled, the ACPI interface will support NVDIMM error injection requests.</div>
 </div>
@@ -3372,7 +3358,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">This option controls whether the system will wait during system boot for batteries to charge if sufficient battery backup power for the installed NVDIMMs of type NVDIMM-N is not available. If this option is configured for &#8220;Continue Boot without Backup Power&#8221;, the server will boot even if sufficient battery backup power is not installed. In this case, if sufficient battery backup power is not enabled, the installed NVDIMMs of type NVDIMM-N will NOT be used by the operating system as persistent storage or as system memory.</div>
 </div>
@@ -3411,7 +3397,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">This option controls whether NVDIMM-N functionality (including backing up the contents of the memory to flash on power down/reset) is enabled. If this option is configured for Disabled, then the NVDIMMs of type NVDIMM-N in the system will NOT be used by the operating system as persistent storage and will NOT be used by the operating system as system memory.</div>
 </div>
@@ -3449,7 +3435,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">This option is ONLY available if ALL NVDIMMs of type NVDIMM-N in the system were Sanitized/Erased in the previous boot. This option controls whether the NVDIMMs of type NVDIMM-N installed on a particular processor will be interleaved with each other in the memory map. This option does NOT impact the interleaving of standard DIMMs, and interleaving is never enabled across NVDIMMs of type NVDIMM-N and standard DIMMs. NVDIMMs of type NVDIMM-N installed on different processors are never interleaved together. To change this option, you must first Sanitize/Erase ALL NVDIMMs of type NVDIMM-N in the system and then modify the interleave setting after the next reboot.</div>
 </div>
@@ -3487,7 +3473,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">This option is used to Sanitize/Erase all user data and error status data saved in the selected NVDIMMs of type NVDIMM-N. Selected NVDIMMs of type NVDIMM-N will be sanitized/erased on the next reboot of the system. This process is required BEFORE the NVDIMM-N Memory Interleaving option can be modified. An NVDIMM-N must be sanitized/erased before it can be installed in a different system or installed in a different DIMM slot on this system. In addition, an NVDIMM-N can be restored to operation if it has received an Uncorrectable Memory Error, a Backup Error, a Restore Error, or an Arming Error (if the NVDIMM hardware is functional). Note that the largest group of NVDIMMs of type NVDIMM-N selected will be sanitized/erased. For instance, if &#8220;Sanitize/Erase all NVDIMM-N on Processor 1&#8221; is Enabled and &#8220;Sanitize/Erase Processor 1 DIMM 8&#8221; is Disabled, all NVDIMMs of type NVDIMM-N on Processor 1 will be sanitized/erased including Processor 1 DIMM 8.</div>
 </div>
@@ -3528,7 +3514,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When enabled, the Microsoft specific NVDIMM-N ACPI device objects will be generated.</div>
 </div>
@@ -3571,7 +3557,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">In order to set a new Admin Password, the previous Admin Password must be specified.</div>
 </div>
@@ -3606,7 +3592,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">In order to set a new Power On Password, the previous Power On Password must be specified.</div>
 </div>
@@ -3641,7 +3627,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to disable the default PCI Bus setting where each expansion slot is provided with an extra PCI Bus number. By default, the System BIOS pads one PCI bus per expansion slot so that expansion cards with PCI-PCI bridges do not effect current bus numbering schemes. Disabling this option works around issues with certain expansion cards. It is recommended that you do not disable this option unless a specific issue is encountered.</div>
 </div>
@@ -3679,7 +3665,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
 </div>
@@ -3717,7 +3703,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
 </div>
@@ -3755,8 +3741,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
 </div>
 <div id="HpBios Attributes:PciSlot3Enable" class="ExternalDoc">
@@ -3793,7 +3778,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
 </div>
@@ -3831,7 +3816,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 
 <div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
@@ -3870,8 +3855,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Select this option to enable or disable PCI devices.</div>
 </div>
 <div id="HpBios Attributes:PciSlot6Enable" class="ExternalDoc">
@@ -3908,8 +3892,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to control the PCI Express End-to-End CRC (ECRC) policy for all installed PCIe Devices. When set to enabled, a PCI Express device that supports this option can take advantage of end-to-end CRC checking to increase the reliability of data transfers. </div>
 </div>
 <div id="HpBios Attributes:PcieExpressEcrcSupport" class="ExternalDoc">
@@ -3946,7 +3929,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to configure the system to display the F1 key in the server POST screen. If an error is encountered, you can press the F1 key to continue with the server power-up sequence. Select one of the following options: 
 Delayed 20 Seconds - If an error occurs, the system pauses for 20 seconds at the F1 prompt and continues to boot the OS. 
@@ -3989,7 +3972,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Disabling this option disables the momentary power button functionality. This option does not affect the four-second power button override or the remote power control functionality.</div>
 </div>
@@ -4027,7 +4010,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to delay the server from turning on for a specified time. Pressing the power button (using the Virtual Power Button), or Wake-ON LAN events, and RTC Wake-up events override the delay and immediately turn on the server. This enables staggering when servers power-up after a power loss to prevent power usage spikes.</div>
 </div>
@@ -4042,7 +4025,6 @@ String containing one of the following supported values:</p>
 "None"
 "Random"
 "15Sec"
-&lt;/td&gt;&lt;td class="EnumDescription"&gt;&lt;!-- tag4 --&gt;15 Second Delay&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
 "30Sec"
 "45Sec"
 "60Sec"
@@ -4070,7 +4052,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to disable the display of the logo during system boot. This option does not affect system boot times.</div>
 </div>
@@ -4104,11 +4086,11 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </table>
 </div>
 <h3 class="PropertyName">
-"PowerOnPassword" : Set Power On Password&lt;/h3&gt;
+"PowerOnPassword" : Set Power On Password
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When the server powers on, a prompt is displayed to enter a password before continuing the boot process. In the event of an ASR reboot, the Power-On Password is bypassed and the server boots normally.</div>
 </div>
@@ -4143,8 +4125,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">- Balanced Power and Performance: Provides the optimum settings to maximize power savings with minimal impact to performance for most operating systems and applications. 
 - Minimum Power Usage: Enables power reduction mechanisms that can negatively affect performance. This mode guarantees a lower maximum power usage by the system. 
 - Maximum Performance: Disables all power management options that can negatively affect performance.</div>
@@ -4186,7 +4167,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">You can only configure this option if the Power Profile is set to Custom. Use this option to configure the following Power Regulator support: 
 - Dynamic Power Savings Mode: Automatically varies processor speed and power usage based on processor utilization. Allows for the reduction of overall power consumption with little or no impact on performance. Does not require OS support. 
@@ -4230,7 +4211,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to select the network interface used for pre-boot network connections. If the selected NIC has more than one port, only the first port with a network connection is used. When the selection is Auto, the system uses the first available port with a network connection.</div>
 </div>
@@ -4275,7 +4256,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable or disable the Advanced Encryption Standard Instruction Set (AES-NI) in the processor.</div>
 </div>
@@ -4313,7 +4294,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to disable processor cores using Intel's Core Multi-Processing (CMP) Technology. This option disables a specific number of the cores on each physical processor, which can reduce processor power usage and can improve performance for some applications, such as those that benefit from higher performance cores rather than more processing cores. This option also addresses issues with software that is licensed on a per-core basis. Enter a value equal to the number of enabled cores per socket.</div>
 </div>
@@ -4350,7 +4331,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable or disable Intel Hyperthreading. When enabled, each physical processor core operates as two logical processor cores. When disabled, each physical processor core operates as only one logical processor core. Enabling this option can improve overall performance for applications that benefit from a higher processor core count.</div>
 </div>
@@ -4388,7 +4369,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to protect your system against malicious code and viruses. Memory is marked as non-executable unless the location contains executable code. Some viruses attempt to insert and execute code from non-executable memory locations. Attacks are intercepted and an exception is generated. Your operating system must support this option. </p>
 <p>Certain operating systems (including Windows 2012 and Windows 2012 R2) require this option to be enabled and override this setting. See your operating system documentation for more details.</div>
@@ -4427,7 +4408,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Turbo Boost Technology enables the processor to transition to a higher frequency than the processor's rated speed if the processor has available power and is within temperature specifications. Disabling this option reduces power usage and also reduces the system's maximum achievable performance under some workloads.</div>
 </div>
@@ -4465,7 +4446,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When enabled, a hypervisor or operating system supporting this option can use hardware capabilities provided by Intel's Virtualization Technology. Some hypervisors require thatyou enable Virtualization Technology. You can leave this set to enabled even if you are not using a hypervisor or an operating system that uses this option.</div>
 </div>
@@ -4503,7 +4484,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">x2APIC support enables operating systems to run more efficiently on high core count configurations. It also optimized interrupt distribution in virtualized environments. In most cases, set this option to enabled. This configures the operating system to optionally enable x2APIC support when it loads. Some older hypervisors and operating systems might have issues with optional x2APIC support, in which case disabling x2APIC might be necessary to address those issues. Additionally, some hypervisors and operating systems will not use X2APIC unless this option is set to Force Enabled prior to booting. The Force Enabled option also causes the Intel(R) VT-d setting to be set to enabled.</div>
 </div>
@@ -4542,7 +4523,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to set the system product ID. This value must always match the product ID sticker located on the chassis.</div>
 </div>
@@ -4581,7 +4562,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">The QPI link between two processors provides the best performance for most applications. The Balanced option provides the best performance for most applications and benchmarks. The optimized for I/O option can increase bandwidth from I/O devices, such as GPUs that rely on direct access to system memory. This option is only configurable if two or more CPUs are present.</div>
 </div>
@@ -4624,7 +4605,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to select the snoop mode used by the processor and QPI bus. Changing this option can have an impact on memory performance. The Home Snoop option provides high-memory bandwidth in an average NUMA environment. The Cluster on Die option can provide increased memory bandwidth in highly optimized NUMA workloads. The Early Snoop option can decrease memory latency, but can also result in lower overall bandwidth as compared to the other modes. </div>
 </div>
@@ -4663,8 +4644,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to configure how the system handles redundant power supply configurations. Balanced Mode shares the power delivery equally between all installed power supplies. All High Efficiency Mode options provide the most power efficient operation with redundant power supplies by keeping half of the power supplies in standby mode at lower power usage levels. The High Efficiency Mode options enable the system to select which power supply to place in standby. Auto enables the system to select between the odd or even power supply based on a semi-random distribution within a group of systems.</div>
 </div>
 <div id="HpBios Attributes:RedundantPowerSupply" class="ExternalDoc">
@@ -4703,7 +4683,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to select which USB or SD Card devices you want to search for first when enumerating boot devices. You can select whether the systemboots to external USB drive keys, internal USB drive keys, or the internal SD card slot. This option does not override the device boot order in the Standard Boot Order (IPL) option. You can only configure this option when Boot Mode is set to Legacy BIOS.</div>
 </div>
@@ -4742,7 +4722,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to reset all configuration settings to their default values. Changes that have been made might be lost. You need to reboot the system for changes to take effect.</div>
 </div>
@@ -4780,7 +4760,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to reset all configuration settings to their default manufacturing values. Changes that have been made might be lost. If Secure Boot is enabled, related security settings might be lost. You need to reboot the system for changes to take effect.</div>
 </div>
@@ -4817,7 +4797,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 "RomSelection": ROM Selection
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to revert the server to a previous BIOS ROM image. The backup image is the BIOS ROM image that was used prior to the last flash event.</div>
 </div>
@@ -4854,8 +4834,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 "SanitizeAllNvDimmN" : Sanitize/Erase all NVDIMM-N in the System
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">When Enabled, all user data in ALL NVDIMMs of type NVDIMM-N in the system will be erased on the next reboot.</div>
 </div>
 <div id="HpBios Attributes:SanitizeAllNvDimmN" class="ExternalDoc">
@@ -4892,7 +4871,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -4930,8 +4909,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
 <div id="HpBios Attributes:SanitizeProc1Dimm10" class="ExternalDoc">
@@ -4968,7 +4946,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -4980,7 +4958,7 @@ This property is a member of [HpBios Attributes](https://github.com/HewlettPacka
 <div class="TypeLabel">JSON type:</div>
 <div class="TypeValue">
 String containing one of the following supported values:</p>
-<pre><code> &lt;table&gt;&lt;tr&gt;&lt;td class="EnumValue"&gt;
+
 "Enabled"
 "Disabled"
 <p></div>
@@ -5007,8 +4985,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
 <div id="HpBios Attributes:SanitizeProc1Dimm12" class="ExternalDoc">
@@ -5045,7 +5022,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5083,8 +5060,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
 <div id="HpBios Attributes:SanitizeProc1Dimm3" class="ExternalDoc">
@@ -5121,8 +5097,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
 <div id="HpBios Attributes:SanitizeProc1Dimm4" class="ExternalDoc">
@@ -5160,7 +5135,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5198,7 +5173,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5236,7 +5211,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5319,7 +5294,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5357,7 +5332,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in ALL NVDIMMs of type NVDIMM-N installed on the selected processor will be erased on the next reboot.</div>
 </div>
@@ -5395,7 +5370,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5433,7 +5408,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5471,7 +5446,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5509,7 +5484,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5548,7 +5523,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5586,7 +5561,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5624,7 +5599,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5700,8 +5675,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
 <div id="HpBios Attributes:SanitizeProc2Dimm6" class="ExternalDoc">
@@ -5738,8 +5712,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
 <div id="HpBios Attributes:SanitizeProc2Dimm7" class="ExternalDoc">
@@ -5813,7 +5786,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Enabled, all user data in the selected NVDIMM-N will be erased on the next reboot.</div>
 </div>
@@ -5851,8 +5824,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">When Enabled, all user data in ALL NVDIMMs of type NVDIMM-N installed on the selected processor will be erased on the next reboot.</div>
 </div>
 <div id="HpBios Attributes:SanitizeProc2NvDimmN" class="ExternalDoc">
@@ -5927,7 +5899,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Select this option to save the current settings as the system defaults.</div>
 </div>
@@ -5965,8 +5937,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">The current state of Secure Boot configuration.</div>
 </div>
 <div id="HpBios Attributes:SecureBootStatus" class="ExternalDoc">
@@ -5998,7 +5969,7 @@ Rendered if supported by the implementation or omitted if not.
 </code></pre>
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">This is the transfer rate at which data is transmitted through the serial port.</div>
 </div>
@@ -6039,7 +6010,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to select the emulation mode type. The option you select depends on the emulation you want to use in your serial terminal program (such as Hyperterminal or Putty). The BIOS emulation mode must match the mode you select in your terminal program.</div>
 </div>
@@ -6078,7 +6049,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to re-direct video and keystrokes through the serial port to OS boot. This option can interfere with non-terminal devices attached to the serial port. In such cases, set this option to Disabled. This option is only supported in English language mode when running in the UEFI pre-boot System Utilities.</div>
 </div>
@@ -6118,7 +6089,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to set the system serial number. This value must always match the serial number sticker located on the chassis.</div>
 </div>
@@ -6155,8 +6126,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Select this option to modify the Server Asset Tag text line.</div>
 </div>
 <div id="HpBios Attributes:ServerAssetTag" class="ExternalDoc">
@@ -6192,7 +6162,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Select this option to modify the server name text line.</div>
 </div>
@@ -6228,7 +6198,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 "ServerOtherInfo" : Server Other Information
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to modify the Other Server text line.</div>
 </div>
@@ -6265,8 +6235,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to modify the Server Primary OS text line.</div>
 </div>
 <div id="HpBios Attributes:ServerPrimaryOs" class="ExternalDoc">
@@ -6302,8 +6271,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Enter the server service contact e-mail address.</div>
 </div>
 <div id="HpBios Attributes:ServiceEmail" class="ExternalDoc">
@@ -6339,7 +6307,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Enter the server service contact name text.</div>
 </div>
@@ -6376,8 +6344,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Enter the other server service contact information text.</div>
 </div>
 <div id="HpBios Attributes:ServiceOtherInfo" class="ExternalDoc">
@@ -6413,7 +6380,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Enter the server service contact phone number text.</div>
 </div>
@@ -6450,7 +6417,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
 </div>
@@ -6488,8 +6455,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
 </div>
 <div id="HpBios Attributes:Slot1NicBoot2" class="ExternalDoc">
@@ -6526,7 +6492,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
 </div>
@@ -6564,7 +6530,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
 </div>
@@ -6604,7 +6570,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
 </div>
@@ -6647,7 +6613,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable/disable UEFI network boot for the selected NIC card.This option applies only for PXE Boot and iSCSI Software Initiator boot attempts in UEFI Boot Mode.</div>
 </div>
@@ -6685,7 +6651,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When Boot All Targets is selected, the UEFI BIOS will allow all valid boot targets attached to the storage controller to be made available in the UEFI Boot Order List. If Boot No Targets is selected, no boot targets from this storage controller will be made available in the UEFI Boot Order.If Boot Limit to 3 Targets is selected, 3 boot targets attached to the storage controller will be made available in the UEFI Boot Order.</div>
 </div>
@@ -6725,7 +6691,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">If enabled, SR-IOV support enables a hypervisor to create virtual instances of a PCI-express device, potentially increasing performance. If enabled, the BIOS allocates additional resources to PCI-express devices. You can leave this option set to enabled even if you are not using a hypervisor.</div>
 </div>
@@ -6763,7 +6729,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to select the fan cooling solution for the system. Optimal Cooling provides the most efficient solution by configuring fan speeds to the minimum required speedto provide adequate cooling. Increased Cooling runs fans at higher speeds to provide additional cooling. Select Increased Cooling when third-party storage controllers are cabled to the embedded hard drive cage, or if the system is experiencing thermal issues that cannot be resolved. Maximum cooling provides the maximum cooling available on this platform.</div>
 </div>
@@ -6802,7 +6768,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to control the reaction of the system to caution level thermal events. When disabled, the System Management Firmware ignores thermal events and the system immediately powers off in data-destructive situations.</div>
 </div>
@@ -6840,7 +6806,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">This option controls how the system time is stored in the hardware Real Time Clock (RTC). When configured to 'Coordinated Universal Time (UTC)' (default) the local time is calculated from the associated time zone value. When configured to 'Local Time' the time is stored directly as local time and the time zone option does not have meaning. Setting this option to 'Local Time' works around an issue when using Microsoft Windows operating systems in Legacy Boot Mode where the time is set incorrectly.</div>
 </div>
@@ -6878,7 +6844,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">This option displays the current time zone setting for the system.</div>
 </div>
@@ -6950,7 +6916,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable the Trusted Module (TM) and BIOS secure startup. When enabled, the TM is fully functional. When disabled, the TM is visible; however, functionality is limited. This option also enables you to reset the TM to factory settings, which clears any assigned passwords, keys, or ownership data. Clearing the TM can prevent the server from booting to a TM-aware operating system if the operating system uses TM's measurements.</div>
 </div>
@@ -6990,7 +6956,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to hide the Trusted Module (TM) from the operating system. When the TM is hidden, BIOS secure startup is disabled, and the TM does not respond to any commands. Intended use is for removing the TM option from the system without removing the actual hardware.</div>
 </div>
@@ -7028,8 +6994,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to perform a clear operation on the TPM. Clearing the TPM can prevent the server from booting to a TPM-aware operating system if the operating system uses TPM's measurements. TPM 2.0 is supported only in UEFI Boot Mode.</div>
 </div>
 <div id="HpBios Attributes:Tpm2Operation" class="ExternalDoc">
@@ -7066,7 +7031,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to control Physical Presence Interface for TPM 2.0 operation. This option is used to control whether the user is prompted during the next boot after a TPM 2.0 operation request was initiated by the Operating System. When TPM 2.0 Physical Presence Confirmation is Enabled, the system will prompt for confirmation during POST. When TPM 2.0 Physical Presence Confirmation is Disabled, the system will not prompt for confirmation during POST.</div>
 </div>
@@ -7104,7 +7069,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to hide TPM from the operating system. When the TPM is hidden, BIOS secure startup is disabled, and the TPM does not respond to any commands. Intended use is for removing the TPM option from the system without removing the actual hardware. TPM 2.0 is only supported in UEFI boot mode.</div>
 </div>
@@ -7142,8 +7107,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to bind the TPM module to the system board by using a value that is unique to each server board. This option ensures that the TPM measurement in PCR[0] is unique for every server regardless of hardware and firmware configuration.</div>
 </div>
 <div id="HpBios Attributes:TpmBinding" class="ExternalDoc">
@@ -7181,7 +7145,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable the Trusted Platform Module and BIOS secure startup. When enabled, the TPM is fully functional. When disabled, the TPM is visible; however, functionality is limited. This option also enables you to reset the TPM to factory settings, which clears any assigned passwords, keys, or ownership data. Clearing the TPM can prevent the server from booting to a TPM-aware operating system if the operating system uses TPM's measurements.</div>
 </div>
@@ -7221,7 +7185,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Current TPM device state: Not Present; Present and Disabled; Present and Enabled.</div>
 </div>
@@ -7254,8 +7218,7 @@ Rendered if supported by the implementation or omitted if not.
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Current TPM device type.</div>
 </div>
 <div id="HpBios Attributes:TpmType" class="ExternalDoc">
@@ -7287,7 +7250,7 @@ Rendered if supported by the implementation or omitted if not.
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable measuring the UEFI PCI option ROMs. Disabling this option skips measuring the UEFI PCI option ROMs.</div>
 </div>
@@ -7325,8 +7288,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to hide TPM from the operating system. When the TPM is hidden, BIOS secure startup is disabled, and the TPM does not respond to any commands. Intended use is for removing the TPM option from the system without removing the actual hardware.</div>
 </div>
 <div id="HpBios Attributes:TpmVisibility" class="ExternalDoc">
@@ -7363,8 +7325,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">When enabled, the System BIOS boots using native UEFI graphics drivers. When disabled, the System BIOS boots using INT10 legacy video support. You cannot disable this option if Secure Boot is enabled. You can only configure this option if Boot Mode is configured to UEFI. 
 Set this option to disabled for compatibility with Microsoft Windows 2008 and Windows 2008 R2 operating systems on a system configured for UEFI Boot Mode. 
 Set this option to enabled for compatibility with VMWare ESXi operating systems on a system configured for UEFI Boot Mode.</div>
@@ -7403,7 +7364,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to control the ordering of network boot targets in the UEFI Boot Order list.
 If configured for Auto, the order of the existing network boot targets is not modified in the UEFI Boot Order list. New network boot targets are added to the end of the list using the default policy of the System ROM.
@@ -7450,7 +7411,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">When enabled, this option adds the Embedded UEFI Shell as an entry in the UEFI Boot Order list. This option is only available when the Boot Mode is configured as UEFI, and the Embedded UEFI Shell is enabled.</div>
 </div>
@@ -7488,7 +7449,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable or disable automatic execution of the Embedded UEFI Shell startup script. You can store the script file on local media or access it from a network location. The script file must be named "startup.nsh" and must be placed on local media or a network location accessible to the server.</div>
 </div>
@@ -7526,8 +7487,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to select the location of the Embedded UEFI Shell startup script. For the 'File Systems on Attached Media' option, you must name the script file "startup.nsh" and place it on a UEFI accessible local file system, such as a FAT32 partition on a USB disk or HDD. For the 'Network Location' option, the file must end with a .nsh extension, and must be placed at an HTTP or FTP location accessible to the server. When you select the 'Auto' option, the system attempts to retrieve the startup script from the network location first, followed by locally attached media.</div>
 </div>
 <div id="HpBios Attributes:UefiShellStartupLocation" class="ExternalDoc">
@@ -7565,8 +7525,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to configure a network URL to a UEFI Shell startup script. URLs in HTTP or FTP formats are accepted using either an IPv4 server address or host name. For example, this can be http://192.168.0.0/file/file.nsh or http://example.com/file/file.nsh. IPv6 server addresses are not supported. The file must end with an .nsh extension. When configured, the Embedded UEFI Shell attempts to load and execute the startup script from the network location pointed to by this URL.</div>
 </div>
 <div id="HpBios Attributes:UefiShellStartupUrl" class="ExternalDoc">
@@ -7602,8 +7561,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to configure a network URL to a bootable ISO or EFI file. URLs in HTTP or FTP formats are accepted using either an IPv4 server address or host name. For example, this can be http://192.168.0.0/file/image.iso or http://example.com/file/image.efi. IPv6 server addresses are not supported. When configured, this URL is listed as a boot option in the UEFI boot menu. Selecting the boot option downloads the file to the system memory and attempts booting from it. This setting requires configuring the pre-boot network settings to access the URL location. It is supported only in UEFI boot mode. 
 Note: Booting from an ISO file is limited to files that enable the system to boot a preliminary OS environment (such as WinPE or a mini Linux) where further installation can proceed over an OS network connection. ISO files that contain the full OS installation media are not supported.</div>
 </div>
@@ -7640,7 +7598,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to configure the operating mode of the USB 3.0 ports. If set to Auto Mode, USB 3.0 capable devices operate at USB 2.0 speeds in the pre-boot environment and during boot. When a USB 3.0 capable OS USB driver loads, USB 3.0 devices transition to USB 3.0 speeds. This mode provides compatibility with operating systems that do not support USB 3.0, while enabling USB 3.0 devices to operate at USB 3.0 speeds with current operating systems. If enabled, USB 3.0 capable devices operate at USB 3.0 speeds at all times (including the pre-boot environment) when in UEFI Boot Mode. Do not use this mode with operating systems that do not support USB 3.0. If operating in Legacy Boot Mode, the USB 3.0 ports do not function in the pre-boot environment, and are not bootable. If set to disabled, USB 3.0 capable devices function at USB 2.0 speeds at all times.</div>
 </div>
@@ -7675,13 +7633,11 @@ This property may be PATCHed if the resource instance of this type supports PATC
 </table>
 </div>
 <h3 class="PropertyName">
-"UsbBoot"</p>
-<pre><code> : USB Boot Support&lt;/h3&gt;
-</code></pre>
+"UsbBoot": USB Boot Support
+
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Set this option to disabled to prevent the system from booting to any USB devices connected to the server. This includes preventing boot to virtual media devices and the embedded SD or uSD card slot (if supported).</div>
 </div>
 <div id="HpBios Attributes:UsbBoot" class="ExternalDoc">
@@ -7718,8 +7674,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">USB Enabled: Enables all USB ports and embedded devices. External USB Ports Disabled: Disables only external USB ports.</div>
 </div>
 <div id="HpBios Attributes:UsbControl" class="ExternalDoc">
@@ -7756,7 +7711,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Select this option to adjust the current language for the system.</div>
 </div>
@@ -7795,8 +7750,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to configure video settings in the system. When set to Add-in Video Enabled, Embedded Video Disabled, the system only displays video to the first discovered add-in video controller. When set to Both Add-in and Embedded Video Enabled, the system displays video to both the embedded and the first discovered add-in video controllers. In both modes, early system startup video is displayed to the embedded video controller.</div>
 </div>
 <div id="HpBios Attributes:VideoOptions" class="ExternalDoc">
@@ -7833,8 +7787,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
-
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 <div class="PropertyDescription">Use this option to control the Virtual Install Disk. The Virtual Install Disk contains drivers specific to this server that an OS can use during installation. If enabled, the Virtual Install Disk appears as a drive in the operating system.</div>
 </div>
 <div id="HpBios Attributes:VirtualInstallDisk" class="ExternalDoc">
@@ -7871,7 +7824,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to assign the logical COM port address and associated default resources used by the Virtual Serial Port (VSP). VSP enables the Management Processor topresent an emulated serial port to support the BIOS Serial Console and operating system serial console.</div>
 </div>
@@ -7910,7 +7863,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to enable or disable VLAN tagging on all enabled network interfaces.</div>
 </div>
@@ -7948,7 +7901,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to set the global VLAN ID for all enabled network interfaces. Possible values are 0 to 4094.A value of 0 indicates that the device will send untagged frames.</div>
 </div>
@@ -7985,7 +7938,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">Use this option to set the priority for the VLAN tagged frames. Possible values are 0 to 7.</div>
 </div>
@@ -8022,7 +7975,7 @@ This property may be PATCHed if the resource instance of this type supports PATC
 
 <p><div>
 <h4>Description</h4>
-This property is a member of [HpBios Attributes](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(HpBios-Attributes-Resource-Type)#hpbios-attributes-resource-type)
+This property is a member of <a href="#HpBios Attributes">HpBios Attributes</a>
 
 <div class="PropertyDescription">You can configure the server to be powered on remotely when it receives a special packet. This option requires a NIC, NIC driver, and operating system that are WOL-capable.</div>
 </div>
