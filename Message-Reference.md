@@ -286,7 +286,8 @@ HpCommon.0.10.ResourceNotReadyRetry
 <p>A task was created in response to the operation.</p>
 <p>Severity: OK</p>
 <p>Resolution: Perform an HTTP GET request on the supplied URI for task status.</p>
-<p>HpCommon.0.10.UnsupportedHwConfiguration</p>
+
+**HpCommon.0.10.UnsupportedHwConfiguration**
 <p>A previously requested property value change was reverted because the current hardware configuration does not support it.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Ensure that the system's hardware configuration supports the property value.</p>
