@@ -804,13 +804,14 @@ PATCH <i>{ilo-ip-address}</i>/rest/v1/Systems/1/BIOS
 
 [[images/Python Example5.PNG]]
 
-Server power control is a system-node-level entity, not a chassis-level control. For example, you<br>can turn on one node in a multi-node chassis. You control power by performing an HTTP operation<br>on a computer system node object. For more information about computer system node objectssee <A href="displays.html#18">"Computer system" (page 18).
+Server power control is a system-node-level entity, not a chassis-level control. For example, you<br>can turn on one node in a multi-node chassis. You control power by performing an HTTP operation<br>on a computer system node object. For more information about computer system node objects see [Computer System](https://github.com/HewlettPackard/python-proliant-sdk/wiki/Getting-Started#computer-system).
+
 Some operations in the interface are not truly RESTful GET, PUT, POST, DELETE, or PATCH. They are called custom actions and are performed with an HTTP POST containing a specific request<br>payload. Typically, actions are defined when the action you want to perform is not adequately<br>represented by the properties available in the type. For example, a power button is not readable,so you cannot GET the status of the power button. In this case, pressing the power button is an action.
-Actions are POST operations with an Action property that names the action to perform and zero<br>or more parameter properties.
+Actions are POST operations with an Action property that names the action to perform and zero or more parameter properties.
 
 ### Prerequisites
 
-* Minimum required session ID privileges: Configure<br>
+* Minimum required session ID privileges: Configure
 Resetting a server example
 1. Iterate through /rest/v1/Systems and choose a member ComputerSystem that allows POST operations.
 <i>{ilo-ip-address}</i>/rest/v1/Systems/1
