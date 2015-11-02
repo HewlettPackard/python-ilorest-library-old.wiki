@@ -7,6 +7,7 @@
 </a>
 
 **Managing HP Servers Using the HP RESTful API for ILO**
+
   **Getting Started**
 
 * [Introduction][introduction]
