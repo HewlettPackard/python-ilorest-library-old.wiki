@@ -262,17 +262,17 @@ Bas**e.0.10.PropertyValueFormatError**
 <p>Severity: Warning</p>
 <p>Resolution: Correct the value for the property in the request body, and then retry the operation.</p>
 
-HpCommon.0.10.ResetInProgress
+**HpCommon.0.10.ResetInProgress**
 <p>A device or service reset is in progress.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Wait for device or service reset to complete, and then retry the operation.</p>
 
-HpCommon.0.10.ResetRequired
+**HpCommon.0.10.ResetRequired**
 <p>One or more properties were changed, but these changes will not take effect until the device or service is reset.</p>
 <p>Severity: Warning</p>
 <p>Resolution: To enable the changed properties, reset the device or service.</p>
 
-HpCommon.0.10.ResourceNotReadyRetry
+**HpCommon.0.10.ResourceNotReadyRetry**
 <p>The resource is present but is not ready to perform operations due to an internal condition such as initialization or reset.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the operation when the resource is ready.</p>
@@ -347,7 +347,7 @@ HpCommon.0.10.ResourceNotReadyRetry
 <p>Severity: Warning</p>
 <p>Resolution: Retry the operation using an ETag with a length of 63 bytes or less.</p>
 
-iLO.0.10.EmptyDNSName
+**iLO.0.10.EmptyDNSName**
 <p>DNS name is empty.</p>
 <p>Severity: Warning</p>
 <p>Resolution: Retry the request with a valid DNS name.</p>
