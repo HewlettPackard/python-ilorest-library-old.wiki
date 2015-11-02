@@ -34,9 +34,10 @@ To learn more about Redfish 1.0 and the HP RESTful API, see _Managing HP Servers
 
 This document has three main sections. 
 
-The [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model/_edit#resource-map) documents the resources in the data model including the URIs and types of the resources as well as the relationships between resources. Not all implementations of the API will contain all the resources in this table and the model may expand in future versions of firmware.
+The [Resource Map](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model#resource-map) documents the resources in the data model including the URIs and types of the resources as well as the relationships between resources. Not all implementations of the API will contain all the resources in this table and the model may expand in future versions of firmware.
 
-The [Data Model Type Reference](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(Data-Model-Type-Reference)#data-model-type-reference) contains a chapter for each resource type and a section for each property in each resource type. 
+The [Data Model Reference](https://github.com/HewlettPackard/python-proliant-sdk/wiki/iLO-4-REST-API-Data-Model-(AccountServiceType)#hp-restful-api-data-model-reference-for-ilo-4redfish-10-conformance-cont)
+contains a chapter for each resource type and a section for each property in each resource type. 
 
 The [Message Reference](https://github.com/HewlettPackard/python-proliant-sdk/wiki/Message-Reference#message-reference) documents the MessageID values that may be returned in [ExtendedError](#ExtendedError) responses to HTTP operations.
 
