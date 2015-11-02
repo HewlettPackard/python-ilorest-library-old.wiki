@@ -6,7 +6,8 @@
 <a href="http://h17007.www1.hpe.com/us/en/enterprise/servers/solutions/info-library/index.aspx?cat=hp_restful_interface&subcat=restful_interface_tool#.VieXyE2FOM8">Detailed Technical Documentation on Python-Proliant-SDK
 </a>
 
-**Getting Started**
+**Managing HP Servers Using the HP RESTful API for ILO**
+****Getting Started**
 
 * [Introduction][introduction]
 * [Redfish 1.0 Conformance][redfish 1.0 Conformance]
