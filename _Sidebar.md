@@ -7,7 +7,7 @@
 </a>
 
 **Managing HP Servers Using the HP RESTful API for ILO**
-****Getting Started**
+  **Getting Started**
 
 * [Introduction][introduction]
 * [Redfish 1.0 Conformance][redfish 1.0 Conformance]
