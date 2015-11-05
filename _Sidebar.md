@@ -6,7 +6,7 @@
 <a href="http://h17007.www1.hpe.com/us/en/enterprise/servers/solutions/info-library/index.aspx?cat=hp_restful_interface&subcat=restful_interface_tool#.VieXyE2FOM8">Detailed Technical Documentation on Python-Proliant-SDK
 </a>
 
-**Managing HP Servers Using the HP RESTful API for ILO**
+**Managing HPE Servers Using the RESTful API for ILO**
 
   **Getting Started**
 
