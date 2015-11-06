@@ -7,5 +7,5 @@ With modern scripting languages, you can easily write simple REST clients for RE
 About Python-<br />Proliant-SDK  | Project & Community| Technical Documentation
 ------------- | -------------| -------------
 [[images/Question.PNG]]| [[images/Community.PNG]] | [[images/Documentation.PNG]]
-<a href="http://hp.com/go/restfulapi">About HP ProLiant <br /> REST API</a>| <a href="http://hp.com/go/restfulapi">About the Python-<br />Proliant-SDK Project</a> | <a href="http://h17007.www1.hpe.com/us/en/enterprise/servers/solutions/info-library/index.aspx?cat=hp_restful_interface&subcat=restful_interface_tool#.VieXyE2FOM8">Detailed Technical<br /> Documentation on <br />Python-Proliant-SDK
+<a href="http://hp.com/go/restfulapi">About <br /> REST API</a>| <a href="http://hp.com/go/restfulapi">About the Python-<br />Proliant-SDK Project</a> | <a href="http://h17007.www1.hpe.com/us/en/enterprise/servers/solutions/info-library/index.aspx?cat=hp_restful_interface&subcat=restful_interface_tool#.VieXyE2FOM8">Detailed Technical<br /> Documentation on <br />Python-Proliant-SDK
 </a>
