@@ -996,6 +996,17 @@ to Support Materials</b> page: <A href="http://www.hpe.com/support/AccessToSuppo
 through the Hewlett Packard Enterprise Support Center. You must have an HP Passport
 set up with relevant entitlements. <br>
 
+### Websites<br>
+* HPE ProLiant Gen9 Server Management: <A href="http://www.hpe.com/servers/proliantgen9/docs">http://www.hpe.com/servers/proliantgen9/docs</a><br>
+* HPE UEFI: <A href="http://www.hpe.com/info/ProLiant/servers/docs">http://www.hpe.com/info/ProLiant/servers/docs</a><br>
+* HPE Service Pack for ProLiant: <A href="http://www.hpe.com/servers/spp/documentation">http://www.hpe.com/servers/spp/documentation</a><br>
+* HPE iLO 4: <A href="http://www.hpe.com/info/ilo/docs">http://www.hpe.com/info/ilo/docs</a><br>
+* HPE iLO University videos: <A href="http://www.hpe.com/info/ilo/videos">http://www.hpe.com/info/ilo/videos</a><br>
+* HPE Systems Insight Manager: <A href="http://www.hpe.com/info/hpsim">http://www.hpe.com/info/hpsim</a><br>
+* HPE Onboard Administrator: <A href="http://www.hpe.com/info/oa">http://www.hpe.com/info/oa</a><br>
+* HPE VMware Vibs Depot<A href="http://vibsdepot.hpe.com/">http://vibsdepot.hpe.com/</a><br>
+
+
 
 ### How to use Software Technical Support and Update Service<br>
 After you are registered, you will receive a service contract in the mail. The contract contains the<br>Customer Service phone number and your SAID. You will need your SAID when you call for<br>technical support. By using your SAID, you can also go to the HP Support Center website to view<br>your contract online.<br>
@@ -1020,16 +1031,6 @@ For the name of the nearest HP authorized reseller, see the following sources:<b
 * HP iLO Federation User Guide</i><br>
 * HP Service Pack for ProLiant Quick Start Guide</i><br>
 
-### Websites<br>
-* HP ProLiant Gen9 Server Management: <A href="http://www.hp.com/go/proliantgen8/docs">http://www.hp.com/go/proliantgen9/docs</a><br>
-* HP UEFI: <A href="http://www.hp.com/go/ProLiantUEFI/docs">http://www.hp.com/go/ProLiantUEFI/docs</a><br>
-* HP Insight Remote Support: <A href="www.hp.com/go/insightremotesupport/docs">www.hp.com/go/insightremotesupport/docs</a><br>
-* HP Service Pack for ProLiant: <A href="http://www.hp.com/go/spp/documentation">http://www.hp.com/go/spp/documentation</a><br>
-* HP iLO 4: <A href="http://www.hp.com/go/ilo/docs">http://www.hp.com/go/ilo/docs</a><br>
-* HP iLO University videos: <A href="http://www.hp.com/go/ilo/videos">http://www.hp.com/go/ilo/videos</a><br>
-* HP Systems Insight Manager: <A href="http://www.hp.com/go/hpsim">http://www.hp.com/go/hpsim</a><br>
-* HP Onboard Administrator: <A href="http://www.hp.com/go/oa">http://www.hp.com/go/oa</a><br>
-* HP VMware Vibs Depo<A href="http://vibsdepot.hp.com">t:http://vibsdepot.hp.com</a><br>
 
 # Documentation feedback<br>
 HP is committed to providing documentation that meets your needs. To help us improve the<br>documentation, send any errors, suggestions, or comments to Documentation Feedback<br>(<A href="mailto:docsfeedback@hp.com">docsfeedback@hp.com)</a>. Include the document title and part number, version number, or the URL<br>when submitting your feedback.<br>
