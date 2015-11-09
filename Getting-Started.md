@@ -1,7 +1,7 @@
 # Managing HP Servers Using the HP RESTful API for ILO
 
 # Introduction
-The HP RESTful API for iLO 4 and iLO Chassis Management Module is a programming
+The RESTful API for iLO 4 and iLO Chassis Management Module is a programming
 interface enabling state-of-the-art server management. This document contains helpful information
 about how to interact with the HP RESTful API. The HP RESTful API uses the basic HTTP operations
 <code>(GET, PUT, POST, DELETE, and PATCH)</code> to submit or return a JSON formatted resource to or from
