@@ -983,12 +983,12 @@ Center website:<br>
 ## Accessing updates<br>
 * Some software products provide a mechanism for accessing software updates through the
 product interface. Review your product documentation to identify the recommended software
-update method.<br>
+update method.<br><br>
 To download product updates, go to either of the following:<br>
 * Hewlett Packard Enterprise Support Center Get connected with updates page:<br>
 <A href="http://www.hpe.com/support/e-updates">http://www.hpe.com/support/e-updates</a><br>
 Software Depot website:<br>
-<A href="http://www.hpe.com/support/softwaredepot">http://www.hpe.com/support/softwaredepot</a><br>
+<A href="http://www.hpe.com/support/softwaredepot">http://www.hpe.com/support/softwaredepot</a><br><br>
 * To view and update your entitlements, and to link your contracts and warranties with your
 profile, go to the Hewlett Packard Enterprise Support Center <b>More Information on Access
 to Support Materials</b> page: <A href="http://www.hpe.com/support/AccessToSupportMaterials">http://www.hpe.com/support/AccessToSupportMaterials</a><br>
