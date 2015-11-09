@@ -981,14 +981,27 @@ Center website:<br>
 * Third-party products or components<br>
 
 ## Accessing updates<br>
-All HP iLO licenses include one or three years of 24x7 HP Software Technical Support and Update<br>Service. This service provides access to HP technical resources for help in resolving software<br>implementation or operational problems. The service also provides access to software updates<br>and reference manuals either in electronic form or on physical media as they are made available<br>from HP.<br>
-For more information, see the iLO QuickSpecs document at the following website: <A href="http://www.hp.com/go/qs">http://<br>www.hp.com/go/qs.</a><br>
+* Some software products provide a mechanism for accessing software updates through the
+product interface. Review your product documentation to identify the recommended software
+update method.<br>
+* To download product updates, go to either of the following:<br>
+* Hewlett Packard Enterprise Support Center Get connected with updates page:<br>
+<A href="http://www.hpe.com/support/e-updates">http://www.hpe.com/support/e-updates</a><br>
+Software Depot website:<br>
+<A href="http://www.hpe.com/support/softwaredepot">http://www.hpe.com/support/softwaredepot</a><br>
+* To view and update your entitlements, and to link your contracts and warranties with your
+profile, go to the Hewlett Packard Enterprise Support Center <b>More Information on Access
+to Support Materials</b> page: <A href="http://www.hpe.com/support/AccessToSupportMaterials">http://www.hpe.com/support/AccessToSupportMaterials</a><br>
+* <B>IMPORTANT</B>: Access to some updates might require product entitlement when accessed
+through the Hewlett Packard Enterprise Support Center. You must have an HP Passport
+set up with relevant entitlements. <br>
+
 
 ### How to use Software Technical Support and Update Service<br>
 After you are registered, you will receive a service contract in the mail. The contract contains the<br>Customer Service phone number and your SAID. You will need your SAID when you call for<br>technical support. By using your SAID, you can also go to the HP Support Center website to view<br>your contract online.<br>
 
 ## HP Support Center<br>
-Join the discussion. The HP Support Center at <A href="http://www.hp.com/go/hpsc">http://www.hp.com/go/hpsc </a>is a community-based,<br>user-supported tool for HP customers to participate in discussions among the customer community<br>about HP products. For discussions related to iLO Advanced and iLO Advanced for BladeSystem<br>software, see the **Management Software and System Tools **area.<br>
+Join the discussion. The HP Support Center at <A href="http://www.hp.com/go/hpsc">http://www.hp.com/go/hpsc</a> is a community-based,<br>user-supported tool for HP customers to participate in discussions among the customer community<br>about HP products. For discussions related to iLO Advanced and iLO Advanced for BladeSystem<br>software, see the **Management Software and System Tools **area.<br>
 
 ## HP Authorized Resellers
 For the name of the nearest HP authorized reseller, see the following sources:<br>·<br>
