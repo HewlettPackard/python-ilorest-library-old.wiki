@@ -108,7 +108,7 @@ If you prefer not to implement a client in Python, this serves as a good pseudoc
 the logic required to perform an operation.
 
 ## Perform your First REST API Operation
-Let’s perform our first GET operation using the HP RESTful API. We will do an HTTP GET on the
+Let’s perform our first GET operation using the RESTful API. We will do an HTTP GET on the
 iLO HTTPS port, typically port 443 (although it could be different if you have previously configured
 iLO to use another port). Your client should be prepared to handle the HTTPS certificate challenge.
 The interface is not available over open HTTP (port 80), so you must use HTTPS.
@@ -121,7 +121,7 @@ It is best to perform this initial <code>GET</code> with a tool like the CURL or
 above. Later you will want to do this with your own scripting code, but for now it’s useful to see
 the HTTP header information exchanged using a browser.
 
-**NOTE:** This tutorial contains pseudocode for accessing resources in the HP RESTful API on iLO.
+**NOTE:** This tutorial contains pseudocode for accessing resources in the RESTful API on iLO.
 To best follow this code, we highly recommend you perform the operations in the Postman REST
 client or CURL so you can easily see how the data structures match the pseudocode. The same
 principles illustrated here also apply to Moonshot iLO Chassis Management Module.
@@ -130,7 +130,7 @@ principles illustrated here also apply to Moonshot iLO Chassis Management Module
 
 ## Using CURL
 CURL is a command line utility available for many Operating Systems that enables easy access to
-the HP RESTful API. CURL is available at http://curl.haxx.se/. Note that all the CURL examples
+the RESTful API. CURL is available at http://curl.haxx.se/. Note that all the CURL examples
 will use a flag –insecure. This causes CURL to bypass validation of the HTTPS certificate. In real
 use iLO should be configured to use a user-supplied certificate and this option is not necessary.
 Notice also that we use the –L option to force CURL to follow HTTP redirect responses. If iLO
@@ -153,8 +153,8 @@ JSON content. <code>ET</code>ag handing is an advanced topic, so we will ignore 
 that the string value of an <code>ET</code>ag is not intended to be parsed by the client. It is an opaque string
 and iLO might change its <code>ET</code>ag generation algorithm in a future version.
 
-The second interesting header is the <code>Allow</code> header. Allow is supplied on all <code>GET</code> operations by the HP RESTful API and indicates which HTTP operations are allowed on this resource. You will
-10 Get started using the HP RESTful API notice that only <code>GET</code> is allowed against <code>/rest/v1</code>. This means it is a read-only object because you cannot use <code>PATCH</code>, <code>PUT</code>, or <code>DELETE</code> (the modification operations.) On many resources, you
+The second interesting header is the <code>Allow</code> header. Allow is supplied on all <code>GET</code> operations by the RESTful API and indicates which HTTP operations are allowed on this resource. You will
+10 Get started using the RESTful API notice that only <code>GET</code> is allowed against <code>/rest/v1</code>. This means it is a read-only object because you cannot use <code>PATCH</code>, <code>PUT</code>, or <code>DELETE</code> (the modification operations.) On many resources, you
 will discover that the interface supports <code>PATCH</code>. <code>PATCH</code> is specifically intended to update an existing object instead of replacing it (like <code>PUT</code> would.) This enables you to <code>PATCH</code> a partial object and not worry that you are removing any properties you omitted.
 
 ## Root JSON object
@@ -173,7 +173,7 @@ status.
 
 #### Type and Resource Version
 Notice that the JSON response has a property named <code>Type</code> with a value of
-<code>"ServiceRoot.1.0.0”. </code> Type is very important in the HP RESTful API. It is the key to understanding
+<code>"ServiceRoot.1.0.0”. </code> Type is very important in the RESTful API. It is the key to understanding
 what all of the other properties in the object mean. Resources that have the same type follow the
 same _schema definition _(meaning that like-named properties mean the same thing.)
 
@@ -185,25 +185,25 @@ property added to an object might result in minor Type increments (for example, 
 becomes <code>Chassis.1.1.0</code>). Moving to a major version change (for example, <code>Chassis.2.0.0</code>)
 is a breaking change without any guarantee of backward compatibility.
 
-The initial releases of the HP RESTful API contained many resources of type version 0.9.5 where
+The initial releases of the RESTful API contained many resources of type version 0.9.5 where
 major version is 0. However, as of iLO 4 2.30 many types are transitioning to version 1.0.0. We
 have maintained backward compatibility with previous versions of iLO 4, so this type changes
-from 0 to 1 do not indicate breaking changes in this case but a maturing of the HP RESTful API
+from 0 to 1 do not indicate breaking changes in this case but a maturing of the RESTful API
 data model.
 
 [[images/Redfish 2.PNG]]
 
-#### HP OneView Information
-If the server is managed by HP OneView, information about the HP OneView instance is included
-in this root resource. See the property at JSON pointer path <code>/rest/v1#/Oem/Hp/Manager/0/IPManager</code> . The content of this sub-object includes a reference back to the HP OneView server.
+#### HPE OneView Information
+If the server is managed by HPE OneView, information about the HPE OneView instance is included
+in this root resource. See the property at JSON pointer path <code>/rest/v1#/Oem/Hp/Manager/0/IPManager</code> . The content of this sub-object includes a reference back to the HPE OneView server.
 
-**NOTE: **If the server is managed by HP OneView, many of the settings are specifically configured
-for HP OneView use. Use care in modifying any properties in the HP RESTful API directly when
-the server is managed by HP OneView as it might result in the server being out of sync with HP
+**NOTE: **If the server is managed by HPE OneView, many of the settings are specifically configured
+for HPE OneView use. Use care in modifying any properties in the RESTful API directly when
+the server is managed by HPE OneView as it might result in the server being out of sync with HPE
 OneView’s view of the system for some time.
 
 #### Links
-Finally, let’s take a look at the links property. In the HP RESTful API, the navigation of the data is
+Finally, let’s take a look at the links property. In the RESTful API, the navigation of the data is
 included in the data itself, not in the spec, and can therefore adapt as needed to different servers
 over time without the specification changes. This is called a hypermedia API where the navigation
 is built into the data (like web pages). The links property contains the pointers to other related
@@ -213,27 +213,27 @@ resource. A relationship type (for example, <code>Systems</code>) distinguishes 
 navigate to. For instance, Systems navigates to a collection of <code>ComputerSystem</code> resources.
 
 #### Navigating the Data Model
-The HP RESTful API does not define all of the URIs to various items, like temperatures or power
+The RESTful API does not define all of the URIs to various items, like temperatures or power
 supplies on a server. You cannot assume the BIOS version information is always at a particular
 URI. This is more complex for the client, but is necessary to make sure the data model can change
 to accommodate various future server architectures without requiring specification changes. As an
 example, if the BIOS version is at <code>/rest/v1/Systems/1</code>, and a client assumed it is always
 there, the client would then break when the interface is implemented on a Moonshot with 180
 compute nodes, each with its own BIOS version. Defining pointers to specific features in the
-specification makes the HP RESTful API too rigid. For this reason, only a select few URIs are published
+specification makes the RESTful API too rigid. For this reason, only a select few URIs are published
 and guaranteed to be stable starting points. Client code must not assume anything about the URIs
 that you see in the data model. You must treat them as opaque strings or your client will not
-interoperate with other implementations of the HP RESTful API.
+interoperate with other implementations of the RESTful API.
 
 Do not hardcode URI parsing templates in your client. Instead, you should start at /rest/v1 or one
 of the fixed entry point URIs below and crawl the data model using the defined relationship types
 and find instances of types that interest you.
 
-_**Redfish:** Redfish uses the @odata.id property to indicate a link to another resource. These links may be in a “Links” section (for related resources) or in the root object itself (for child resources.) Note that Redfish uses a “Links” (capital L) vs. “links” for the compatibility HP RESTful API. iLO will render either Links or links based upon the presence or absence of the OData-Version HTTP header in the request._
+_**Redfish:** Redfish uses the @odata.id property to indicate a link to another resource. These links may be in a “Links” section (for related resources) or in the root object itself (for child resources.) Note that Redfish uses a “Links” (capital L) vs. “links” for the compatibility RESTful API. iLO will render either Links or links based upon the presence or absence of the OData-Version HTTP header in the request._
 
 #### Fixed Entry Point URIs in the Data Model
 The following URIs are fixed in the data model and client software may start with any of these as
-it accesses the HP RESTful API.
+it accesses the RESTful API.
 * <code>/rest/v1</code>
   The root resource.
 * <code>/rest/v1/Systems</code>
@@ -309,7 +309,7 @@ For example:
 If you perform a GET on any other resource other than the root <code>/rest/v1</code> resource, you receive
 an HTTP 401 (Forbidden) error indicating that you don’t have the authentication needed to access
 the resource.
-The HP RESTful API allows you to use HTTP Basic Authentication if you wish for one-time operations.
+The RESTful API allows you to use HTTP Basic Authentication if you wish for one-time operations.
 This is one reason the Postman plugin or CURL is so useful. These tools can easily insert the correct
 base64 encoding for basic authentication credentials into your requests.
 
@@ -355,7 +355,7 @@ As you crawl the data model, you will notice a large number of objects are of ty
 
 [[images/Redfish 5.PNG]]
 
-Collections are a frequently used type of object in the HP RESTful API. Collections always have a
+Collections are a frequently used type of object in the RESTful API. Collections always have a
 generic type of Collection (which means they all conform to the same schema and share the same
 property names). Collections are very versatile and are distinguished by a property called
 <code>MemberType</code> that indicates the type of the members it collects. The <code>MemberType</code> only specifies
@@ -391,7 +391,7 @@ deletion, or modification is not needed. There are no child resources and there 
 a links section. The <code>Items</code> array carries entire schema-compliant members. The advantages
 are size efficiency, no links section, and no need to iterate using separate GET operations.
 This is ideal for things that are best represented as read-only arrays.
-To iterate collection in the HP RESTful API see <code>collection()</code> in the Python example code—this
+To iterate collection in the RESTful API see <code>collection()</code> in the Python example code—this
 is a Python generator function that returns each collection member using the yield keyword.
 
 ## Computer System
@@ -436,7 +436,7 @@ strategy to leverage industry-standard tool chains.
 Schema defines the class of resource and each instance of the class might implement a subset of
 the available properties. A client must be aware that not every property in the schema is implemented
 in every instance. Omissions might be the result of one or more of the following:
-* The property might not apply to a specific HP server model.
+* The property might not apply to a specific HPE server model.
 
 **NOTE: **Each property is identified as <code>readonly = true or readonly = false</code>. This indicates
 that a PATCH operation can be performed on the property, but only if the resource has an <code>Allow
@@ -444,23 +444,23 @@ that a PATCH operation can be performed on the property, but only if the resourc
 headers, that allow or disallow a <code>PATCH</code> operation, even for properties that are <code>readonly = false</code> .
 
 #### Finding Message Registries and Schema
-There are two methods, online and offline, for finding the schema defines the data in the HP RESTful
+There are two methods, online and offline, for finding the schema defines the data in the RESTful
 API. Online, means the schema information is available by performing a GET operation to iLO.
-Offline means the schema files are available on the HP ProLiant Support Pack DVD.
+Offline means the schema files are available on the HPE ProLiant Support Pack DVD.
 
-#### Offline .zip File in HP Service Pack for ProLiant
-The HP Service Pack for ProLiant (SPP) contains a folder called <code>hp_restful_api</code> which contains
-several ZIP files consisting of the schema and registries of the HP RESTful API.
+#### Offline .zip File in HPE Service Pack for ProLiant
+The HPE Service Pack for ProLiant (SPP) contains a folder called <code>hp_restful_api</code> which contains
+several ZIP files consisting of the schema and registries of the RESTful API.
 Within this .zip file is a structure identical to the structure found in the RESTful interface on iLO
 except that you begin the search by reading either <code>/Schemas/index.json</code> or
 <code>/Registries/index.json</code>. The format of these two <code>index.json</code> files matches the
 SchemaFile.0.9.5 format of the iLO resources referenced by <code>/rest/v1.Schemas/href</code>.
 In addition, the SPP contains a .zip file of the published schemas and registries for the UEFI BIOS
 of each supported ProLiant server. Those .zip files are named as <code>hp-rest-classes-bios-P89-1.00_07_11_2014.zip</code>, where the P89 is the ROM family name (for each ProLiant system), and the <code>1.00-07_011_2014</code> is the ROM version and date.
-To download the offline schema and registry .zip files, see: www.hp.com.
+To download the offline schema and registry .zip files, see: www.hpe.com.
 
 #### Handling Schema Version: Forward and Backward Compatibility
-Resources in the HP RESTful API are typed by name and version (e.g.<code>“ServiceRoot.1.0.0"</code>).
+Resources in the RESTful API are typed by name and version (e.g.<code>“ServiceRoot.1.0.0"</code>).
 This provides enough information to identify not only the correct schema but also the precise version.
 There are cases where the precise schema version may not be available either online or offline
 (for example a BIOS update may use a newer schema than iLO presents in its schema repository.)
@@ -492,14 +492,14 @@ One possible _best-match _schema algorithm might attempt to calculate the mathem
 between the version of a resource and all candidate schema, and choose the schema with the
 smallest difference.
 
-# Examples using the HP RESTful API for iLO
-This section contains examples to complete a specific task using the HP REST API for iLO.
+# Examples using the RESTful API for iLO
+This section contains examples to complete a specific task using the REST API for iLO.
 
-## Accessing the HP RESTful API for iLO Using Python
+## Accessing the RESTful API for iLO Using Python
 Python is a popular language for REST API development and includes powerful tools for rest queries.
 The following is a simple example of a python query to the ServiceRoot resource:
 
-[[images/Accessing the HP RESTful API for iLO using Python.PNG]]
+[[images/Accessing the RESTful API for iLO using Python.PNG]]
 
 This is a simple request example that shows the basic libraries involved and how to properly form
 the request. There are many additional parameters that can be used to tighten or loosen the security
@@ -508,7 +508,7 @@ robust picture of the libraries capabilities.
 Beyond the built-in libraries like httplib, there are many other popular libraries available for Python
 to perform REST operations. The requests library is one of the most popular HTTP python libraries
 available today, and is also well suited for REST API development.
-To see a more complete set of how to use Python with the HP RESTful API, review the set of examples
+To see a more complete set of how to use Python with the RESTful API, review the set of examples
 at https://github.com/HewlettPackard/python-proliant-sdk .
 
 ## BIOS
@@ -516,12 +516,12 @@ The examples in this section are not applicable to Moonshot servers running iLO 
 
 [[images/Python Examples3.PNG]]
 
-**NOTE:** The HP RESTful API for iLO can be used to change BIOS settings on HP ProLiant Gen9
+**NOTE:** The RESTful API for iLO can be used to change BIOS settings on HPE ProLiant Gen9
 servers or later.
 
 ## About BIOS
 To GET the current BIOS configuration:
-The HP RESTful API for iLO enables a UEFI BIOS configuration. BIOS is a system-level entity on
+The RESTful API for iLO enables a UEFI BIOS configuration. BIOS is a system-level entity on
 current architectures. The link to the BIOS configuration is from the computer system node object.
 <code>SystemCollection = GET /rest/v1/Systems</code>
 <code>For each item in SystemCollection.links.Member # this is a collection</code>
@@ -763,7 +763,7 @@ As with the BIOS current configuration resource, the UEFI Boot Order current con
 is read only (as evident by the allow header, which do not list <code>PATCH</code> as an allowed operation).
 To change the UEFI Boot Order, you need to follow the link to a separate Settings resource that
 you can perform a <code>PATCH</code> operation on that contains the pending UEFI Boot Order settings, and
-Examples using the HP RESTful API for iLO update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in that <code>Settings</code> resource. The settings remain pending until next reboot, and the results are reflected back in the <code>SettingsResults</code> property in the UEFI Boot Order current configuration resource. Update that <code>PersistentBootConfigOrder</code> and/or the <code>DesiredBootDevices</code> properties in that <code>Settings</code> resource. The settings remain pending until next reboot, and the results are reflected back in the <code>SettingsResults</code> property in the UEFI Boot Order current configuration resource.
+Examples using the RESTful API for iLO update that PersistentBootConfigOrder and/or the DesiredBootDevices properties in that <code>Settings</code> resource. The settings remain pending until next reboot, and the results are reflected back in the <code>SettingsResults</code> property in the UEFI Boot Order current configuration resource. Update that <code>PersistentBootConfigOrder</code> and/or the <code>DesiredBootDevices</code> properties in that <code>Settings</code> resource. The settings remain pending until next reboot, and the results are reflected back in the <code>SettingsResults</code> property in the UEFI Boot Order current configuration resource.
 
 #### Prerequisites
 * Minimum required session ID privileges: Configure
@@ -819,9 +819,9 @@ Resetting a server example
 POST <i>{ilo-ip-address}</i>/rest/v1/Systems/1
 The server resets and reboots.<br>
 
-# Error messages and registries in the HP RESTful API for iLO
+# Error messages and registries in the RESTful API for iLO
 
-Error messages appear in several places in the HP RESTful API for iLO.
+Error messages appear in several places in the RESTful API for iLO.
 * An immediate response to an HTTP operation.
 * A SettingsResult in the data model where other providers, such as BIOS, processed the<br>settings at some point and want to communicate status in the model.
 
@@ -844,10 +844,10 @@ Many error messages can also return parameters. These parameters might be plugge
 
 # Creating clients and avoiding incorrect assumptions
 
-When developing a client for the HP RESTful API, be sure to not code based upon assumptions that are not guaranteed. The reason avoiding these assumptions is so important is that implementations may vary across systems and firmware versions, and we want your code to work consistently.
+When developing a client for the RESTful API, be sure to not code based upon assumptions that are not guaranteed. The reason avoiding these assumptions is so important is that implementations may vary across systems and firmware versions, and we want your code to work consistently.
 
 ## API Architecture
-The HP RESTful API is a hypermedia API by design. This is to avoid building in restrictive assumptions to the data model that will make it difficult to adapt to future hardware implementations. A hypermedia API avoids these assumptions by making the data model discoverable via links between resources.
+The RESTful API is a hypermedia API by design. This is to avoid building in restrictive assumptions to the data model that will make it difficult to adapt to future hardware implementations. A hypermedia API avoids these assumptions by making the data model discoverable via links between resources.
 
 The client should not interact with a URI as if it will remain static. Only specific top-level URIs (any URI in this sample code) can be assumed as static.
 
@@ -908,22 +908,22 @@ Much of the above content depends entirely upon your needs and setup:
 Consult the ListenerDestination schema for more details on each property. The subscription<br>will automatically expire after the TTL information specified and must be renewed.
 
 # Troubleshooting
-## Resetting the HP RESTful API
-HP ProLiant Gen9 servers could possibly experience a RESTful API error during system boot that<br>results in inability to configure the BIOS settings using the RESTful API and you can use this<br>workaround to resolve it. In addition, the following persistent error message might display during<br>system boot (POST) and is logged to the Integrated Management Log:
-335 HP RESTful API Error- RESTful API PUT request failed (HTTP: Status
+## Resetting the RESTful API
+HPE ProLiant Gen9 servers could possibly experience a RESTful API error during system boot that<br>results in inability to configure the BIOS settings using the RESTful API and you can use this<br>workaround to resolve it. In addition, the following persistent error message might display during<br>system boot (POST) and is logged to the Integrated Management Log:
+335 RESTful API Error- RESTful API PUT request failed (HTTP: Status
 Code = 404)
 
-With iLO firmware v2.20 or later, you can reset the HP REST API. You do this through the HP<br>RESTful API using any 3rd party REST web client, the HP RESTful interface tool, or from the HP<br>Embedded UEFI shell restclient command.<br>
+With iLO firmware v2.20 or later, you can reset the REST API. You do this through the <br>RESTful API using any 3rd party REST web client, the HPE RESTful interface tool, or from the HPE<br>Embedded UEFI shell restclient command.<br>
 
-**Procedure 1 Resolution 1: resetting the HP RESTful API using a 3rd party REST web client:**
+**Procedure 1 Resolution 1: resetting the RESTful API using a 3rd party REST web client:**
 1.Execute a POST operation to the resource at URI &lt;ilo-ip&gt;/rest/v1/managers/1 with<br>the following JSON in the request body.<br>
 
 [[images/CopyStart.PNG]]
 
 2.Restart the server.
-For more information on how to use a 3rd party REST web client, see <i>Managing HP Servers Using<br>the HP RESTful API </i>at <A href="http://www.hp.com/go/restfulapi">http://www.hp.com/go/restfulapi</a>.<br>
+For more information on how to use a 3rd party REST web client, see <i>Managing HPE Servers Using<br>the RESTful API </i>at <A href="http://www.hpe.com/info/restfulapi">http://www.hpe.com/info/restfulapi</a>.<br>
 
-1. Download and install the HP RESTful Interface Tool. For more information on using this tool,refer to <A href="http://www.hp.com/go/resttool">http://www.hp.com/go/resttool.
+1. Download and install the HPE RESTful Interface Tool. For more information on using this tool,refer to <A href="http://www.hpe.com/info/resttool">http://www.hpe.com/info/resttool.
 2. Copy and paste the following JSON into a text file and save it as hprest_tool_clear_api.json.
 
 [[images/CopyStart1.PNG]]
@@ -936,33 +936,33 @@ hprest&gt; login &lt;ilo-ip&gt;<br>
 hprest&gt; rawpost hprest_tool_clear_api.json
 6. Restart the server.
 
-**Procedure 3 Resolution 3: resetting the HP RESTful API using the HP Embedded UEFI Shell<br>restclient command**
-1. Enter the Embedded UEFI Shell. For more information, refer to the <i>HP UEFI Shell User Guide<br></i>at <A href="http://www.hp.com/go/proliant/uefi">http://www.hp.com/go/proliant/uefi.</a><br>
+**Procedure 3 Resolution 3: resetting the RESTful API using the HPE Embedded UEFI Shell<br>restclient command**
+1. Enter the Embedded UEFI Shell. For more information, refer to the <i>HPE UEFI Shell User Guide<br></i>at <A href="http://www.hpe.com/servers/proliant/uefi">http://www.hpe.com/servers/proliant/uefi.</a><br>
 
 2. Copy and paste the following JSON into an ASCII text file save it as clear_api.json on<br>FAT formatted USB media.<br>
 
 [[images/CopyStart2.PNG]]
 
 3. Attach the USB media to the server.
-4. Turn on the server and boot to the HP Embedded UEFI Shell.<br>
+4. Turn on the server and boot to the HPE Embedded UEFI Shell.<br>
 5. At the UEFI shell prompt, use the partitions command to find the file system that corresponds<br>to the USB media. For example, FS0, FS1, and so on.<br>
 6. To switch to the file system, type the file system name (for example, shell&gt;FS0: ).<br>
 7. Execute the following command:<br>
 Fs0:&gt; restclient ­m POST ­uri "/rest/v1/managers/1" ­i clear_api.json<br>
 8. Restart the server.<br>
 
-**Procedure 4 Resolution 4: Resetting the HP RESTful API using the iLO SSH CLI**
-1. Open an SSH connection with iLO, log in using an account with administrator privileges. For<br>more information, see the <i>HP iLO 4 Scripting and Command Line Guide </i>at <A href="http://www.hp.com/go/iLO">http://<br>www.hp.com/go/iLO</a>.<br>
+**Procedure 4 Resolution 4: Resetting the RESTful API using the iLO SSH CLI**
+1. Open an SSH connection with iLO, log in using an account with administrator privileges. For<br>more information, see the <i>HPE iLO 4 Scripting and Command Line Guide </i>at <A href="http://www.hpe.com/info/iLO">http://www.hpe.com/info/iLO</a>.<br>
 2. At the CLI prompt, execute the command oemhp_clearRESTAPIstate. Note that this<br>command might take a few seconds to complete.<br>
 3. Restart the server.<br>
 
-# HP RESTful API functionality for Gen9 servers<br>
+# RESTful API functionality for Gen9 servers<br>
 The following table lists the additional REST API functionality available for Gen9 servers running<br>iLO 4 2.30 as compared to Gen8 servers running iLO 4 2.30.<br>
 
 [[images/UEFI Table.png]]
 
 # Support and other resources<br>
-## Information to collect before you contact HP<br>
+## Information to collect before you contact HPE<br>
       Be sure to have the following information available before you contact HP:<br>·<br>
 * Software product name<br>
 * Hardware product model number<br>
