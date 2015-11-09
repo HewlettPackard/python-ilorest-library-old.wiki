@@ -962,24 +962,25 @@ The following table lists the additional REST API functionality available for Ge
 [[images/UEFI Table.png]]
 
 # Support and other resources<br>
-## Information to collect before you contact HPE<br>
-      Be sure to have the following information available before you contact HP:<br>·<br>
-* Software product name<br>
-* Hardware product model number<br>
-* Operating system type and version<br>
-* Applicable error message<br>
-* Third-party hardware or software<br>
+## Accessing Hewlett Packard Enterprise Support<br>
+* For live assistance, go to the Contact Hewlett Packard Enterprise Worldwide website:<br>
+<A href="http://www.hpe.com/assistance">http://www.hpe.com/assistance</a><br>
+
+* To access documentation and support services, go to the Hewlett Packard Enterprise Support
+Center website:<br>
+<A href="http://www.hpe.com/support/hpesc">http://www.hpe.com/support/hpesc</a><br>
+
+### Information to collect<br>
 * Technical support registration number (if applicable)<br>
+* Product name, model or version, and serial number<br>
+* Operating system name and version<br>
+* Firmware version<br>
+* Error messages<br>
+* Product-specific reports and logs<br>
+* Add-on products or components<br>
+* Third-party products or components<br>
 
-## How to contact HP<br>
-      Use the following methods to contact HP technical support:<br>·<br>
-* See the Contact HP worldwide website:<br>
-<A href="http://www.hp.com/go/assistance">http://www.hp.com/go/assistance</a><br>
-* Use the Get Help from HP link on the HP Support Center website:<br>
-<A href="http://www.hp.com/go/hpsc">http://www.hp.com/go/hpsc</a><br>
-* In the United States, call +1 800 334 5144 to contact HP by telephone. This service is available<br>24 hours a day, 7 days a week. For continuous quality improvement, conversations might be<br>recorded or monitored.<br>
-
-## Software Technical Support and Update Service<br>
+## Accessing updates<br>
 All HP iLO licenses include one or three years of 24x7 HP Software Technical Support and Update<br>Service. This service provides access to HP technical resources for help in resolving software<br>implementation or operational problems. The service also provides access to software updates<br>and reference manuals either in electronic form or on physical media as they are made available<br>from HP.<br>
 For more information, see the iLO QuickSpecs document at the following website: <A href="http://www.hp.com/go/qs">http://<br>www.hp.com/go/qs.</a><br>
 
