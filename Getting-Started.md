@@ -1004,7 +1004,20 @@ set up with relevant entitlements. <br>
 * HPE iLO University videos: <A href="http://www.hpe.com/info/ilo/videos">http://www.hpe.com/info/ilo/videos</a><br>
 * HPE Systems Insight Manager: <A href="http://www.hpe.com/info/hpsim">http://www.hpe.com/info/hpsim</a><br>
 * HPE Onboard Administrator: <A href="http://www.hpe.com/info/oa">http://www.hpe.com/info/oa</a><br>
-* HPE VMware Vibs Depot<A href="http://vibsdepot.hpe.com/">http://vibsdepot.hpe.com/</a><br>
+* HPE VMware Vibs Depot: <A href="http://vibsdepot.hpe.com/">http://vibsdepot.hpe.com/</a><br>
+* Hewlett Packard Enterprise Information Library: <A href="http://www.hpe.com/info/enterprise/docs">http://www.hpe.com/info/enterprise/docs</a><br>
+* Hewlett Packard Enterprise Support Center: <A href="http://www.hpe.com/support/hpesc">http://www.hpe.com/support/hpesc</a><br>
+* Contact Hewlett Packard Enterprise Worldwide: <A href="http://www.hpe.com/assistance">http://www.hpe.com/assistance</a><br>
+* Subscription Service/Support Alerts: <A href="http://www.hpe.com/support/e-updates">http://www.hpe.com/support/e-updates</a><br>
+* Software Depot: <A href="http://www.hpe.com/support/softwaredepot">http://www.hpe.com/support/softwaredepot</a><br>
+* Customer Self Repair: <A href="http://www.hpe.com/support/selfrepair">http://www.hpe.com/support/selfrepair</a><br>
+* Insight Remote Support: <A href="http://www.hpe.com/info/insightremotesupport/docs">http://www.hpe.com/info/insightremotesupport/docs</a><br>
+* Serviceguard Solutions for HP-UX: <A href="http://www.hpe.com/info/hpux-serviceguard-docs">http://www.hpe.com/info/hpux-serviceguard-docs</a><br>
+* Single Point of Connectivity Knowledge (SPOCK) Storage compatibility matrix: <A href="http://www.hpe.com/storage/spock">http://www.hpe.com/storage/spock</a><br>
+* Storage white papers and analyst reports: <A href="http://www.hpe.com/storage/whitepapers">http://www.hpe.com/storage/whitepapers</a><br>
+
+
+
 
 
 
