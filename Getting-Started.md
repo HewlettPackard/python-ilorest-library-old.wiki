@@ -1,21 +1,21 @@
-# Managing HP Servers Using the HP RESTful API for ILO
+# Managing HPE Servers Using the RESTful API for ILO
 
 # Introduction
 The RESTful API for iLO 4 and iLO Chassis Management Module is a programming
 interface enabling state-of-the-art server management. This document contains helpful information
-about how to interact with the HP RESTful API. The HP RESTful API uses the basic HTTP operations
+about how to interact with the RESTful API. The RESTful API uses the basic HTTP operations
 <code>(GET, PUT, POST, DELETE, and PATCH)</code> to submit or return a JSON formatted resource to or from
 a URI on iLO 4 or Moonshot iLO Chassis Management Module.
 
 With modern scripting languages, you can easily write simple REST clients for RESTful APIs. Most
 languages, like Python, can transform JSON into internal-data structures, like dictionaries, allowing
-for easy access to data. This enables you to write custom code directly to the HP RESTful API,
-instead of using intermediate tools such as HP’s HPQLOCFG or CONREP.
+for easy access to data. This enables you to write custom code directly to the RESTful API,
+instead of using intermediate tools such as HPE’s HPQLOCFG or CONREP.
 
 This document has been updated with examples from iLO 4 version 2.30 firmware.
 
 # 2 Redfish 1.0 Conformance
-The HP RESTful API was first released with iLO 4 2.00 on HP Gen9 servers. The HP RESTful API
+The RESTful API was first released with iLO 4 2.00 on HP Gen9 servers. The HP RESTful API
 also functioned as the starting point for the new Redfish 1.0 DMTF standard (see http://
 www.dmtf.org/standards/redfish).
 
