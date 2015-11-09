@@ -984,7 +984,7 @@ Center website:<br>
 * Some software products provide a mechanism for accessing software updates through the
 product interface. Review your product documentation to identify the recommended software
 update method.<br>
-* To download product updates, go to either of the following:<br>
+To download product updates, go to either of the following:<br>
 * Hewlett Packard Enterprise Support Center Get connected with updates page:<br>
 <A href="http://www.hpe.com/support/e-updates">http://www.hpe.com/support/e-updates</a><br>
 Software Depot website:<br>
