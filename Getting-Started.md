@@ -1024,28 +1024,35 @@ set up with relevant entitlements. <br>
 
 ## Documents <br>
 <I>RESTful API Data Model Reference</I><br>
-HPE iLO 4 Scripting and Command Line Guide<br>
-HPE iLO 4 Release Notes<br>
-HPE UEFI System Utilities User Guide<br>
-HPE ProLiant Gen9 Troubleshooting Guide, Volume I: Troubleshooting<br>
-HPE iLO Federation User Guide<br>
-HPE Service Pack for ProLiant Quick Start Guide<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+<I>HPE iLO 4 Scripting and Command Line Guide</I><br>
+<I>HPE iLO 4 Release Notes</I><br>
+<I>HPE UEFI System Utilities User Guide</I><br>
+<I>HPE ProLiant Gen9 Troubleshooting Guide, Volume I: Troubleshooting</I><br>
+<I>HPE iLO Federation User Guide</I><br>
+<I>HPE Service Pack for ProLiant Quick Start Guide</I><br>
 
-## Related information<br>
-### Documents
-* HP RESTful API Data Model Reference<br>
-* HP iLO 4 Scripting and Command Line Guide</i><br>
-* HP iLO 4 Release Notes</i><br>
-* HP UEFI System Utilities User Guide</i><br>
-* HP ProLiant Gen9 Troubleshooting Guide, Volume I: Troubleshooting</i><br>
-* HP iLO Federation User Guide</i><br>
-* HP Service Pack for ProLiant Quick Start Guide</i><br>
+## Customer self repair <br>
+Hewlett Packard Enterprise customer self repair (CSR) programs allow you to repair your product.
+If a CSR part needs to be replaced, it will be shipped directly to you so that you can install it at
+your convenience. Some parts do not qualify for CSR. Your Hewlett Packard Enterprise authorized
+service provider will determine whether a repair can be accomplished by CSR.<br>
+For more information about CSR, contact your local service provider or go to the CSR website: <A href="http://www.hpe.com/support/selfrepair">http://www.hpe.com/support/selfrepair</a><br>
+
+## Remote support <br>
+Remote support is available with supported devices as part of your warranty or contractual support
+agreement. It provides intelligent event diagnosis, and automatic, secure submission of hardware
+event notifications to Hewlett Packard Enterprise, which will initiate a fast and accurate resolution
+based on your product’s service level. Hewlett Packard Enterprise strongly recommends that
+you register your device for remote support.<br>
+For more information and device support details, go to the following website: <A href="www.hpe.com/info/insightremotesupport/docs">www.hpe.com/info/insightremotesupport/docs</a><br>
+
+
 
 
 # Documentation feedback<br>
-HP is committed to providing documentation that meets your needs. To help us improve the<br>documentation, send any errors, suggestions, or comments to Documentation Feedback<br>(<A href="mailto:docsfeedback@hp.com">docsfeedback@hp.com)</a>. Include the document title and part number, version number, or the URL<br>when submitting your feedback.<br>
+Hewlett Packard Enterprise is committed to providing documentation that meets your needs. To
+help us improve the documentation, send any errors, suggestions, or comments to Documentation
+Feedback (<A href="mailto:docsfeedback@hpe.com">docsfeedback@hpe.com</a>). When submitting your feedback, include the document title, part number, edition, and publication date located on the front cover of the document. For
+online help content, include the product name, product version, help edition, and publication date
+located on the legal notices page.<br>
+
