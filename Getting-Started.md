@@ -1021,18 +1021,20 @@ set up with relevant entitlements. <br>
 
 
 
-### How to use Software Technical Support and Update Service<br>
-After you are registered, you will receive a service contract in the mail. The contract contains the<br>Customer Service phone number and your SAID. You will need your SAID when you call for<br>technical support. By using your SAID, you can also go to the HP Support Center website to view<br>your contract online.<br>
 
-## HP Support Center<br>
-Join the discussion. The HP Support Center at <A href="http://www.hp.com/go/hpsc">http://www.hp.com/go/hpsc</a> is a community-based,<br>user-supported tool for HP customers to participate in discussions among the customer community<br>about HP products. For discussions related to iLO Advanced and iLO Advanced for BladeSystem<br>software, see the **Management Software and System Tools **area.<br>
-
-## HP Authorized Resellers
-For the name of the nearest HP authorized reseller, see the following sources:<br>·<br>
-* In the United States, see the HP U.S. service locator website:<br>
-<A href="http://www.hp.com/service_locator">http://www.hp.com/service_locator</a><br>
-* In other locations, see the Contact HP worldwide website:<br>
-<A href="http://www.hp.com/go/assistance">http://www.hp.com/go/assistance</a><br>
+## Documents <br>
+<I>RESTful API Data Model Reference</I><br>
+HPE iLO 4 Scripting and Command Line Guide<br>
+HPE iLO 4 Release Notes<br>
+HPE UEFI System Utilities User Guide<br>
+HPE ProLiant Gen9 Troubleshooting Guide, Volume I: Troubleshooting<br>
+HPE iLO Federation User Guide<br>
+HPE Service Pack for ProLiant Quick Start Guide<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ## Related information<br>
 ### Documents
