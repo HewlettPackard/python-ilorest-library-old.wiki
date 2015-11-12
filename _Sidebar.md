@@ -98,8 +98,8 @@
 
 * [Prerequisites and Audience][prerequisites and Audience]
 * [First Things][first Things]
-* [Key Benefits of the HP RESTful API][key Benefits of the HP RESTful API]
-* [Requirements for using the HP RESTful API][requirements for using the HP RESTful API]
+* [Key Benefits of the RESTful API][key Benefits of the HP RESTful API]
+* [Requirements for using the RESTful API][requirements for using the HP RESTful API]
 * [Redfish 1.0][redfish 1.0]
 * [How to Use This Document][how to Use This Document]
 * [Resource Map][resource Map]
