@@ -97,6 +97,7 @@
 **RESTful API Data Model Reference for iLO 4—Redfish 1.0 Conformance**
 
 * [Prerequisites and Audience][prerequisites and Audience]
+* [Prerequisites and Audience][prerequisites and Audience]
 * [First Things][first Things]
 * [Key Benefits of the RESTful API][key benefits of the RESTful API]
 * [Requirements for using the RESTful API](Requirements for using the RESTful API)
