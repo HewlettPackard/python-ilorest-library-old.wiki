@@ -99,6 +99,7 @@
 * [Prerequisites and Audience][prerequisites and Audience]
 * [First Things][first Things]
 * [Key Benefits of the RESTful API]
+* [Prerequisites and Audience](Prerequisites and Audience)
 * [Requirements for using the RESTful API][requirements for using the RESTful API]
 * [Redfish 1.0][redfish 1.0]
 * [How to Use This Document][how to Use This Document]
