@@ -5,7 +5,7 @@ Redfish changes the linking between resources, for example  “**href**” is re
 
 
 
-The following examples can all be used as guidance for `managing iLO using iLO RESTful API </jack-g-garcia/python-ilorestful-library/blob/master/docs/Managing_HPE_Servers_Using_RESTful_API.md>`_.
+The following examples can all be used as guidance for `managing iLO using iLO RESTful API </HewlettPackard/python-ilorest-library/blob/master/docs/Managing_HPE_Servers_Using_RESTful_API.md>`_.
 
 
 Examples
