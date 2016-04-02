@@ -99,6 +99,6 @@ First download the python-ilorest-library-master.zip file from the github. Next 
 
 ::
 
-A successful installation will display that python-ilorest-python-x.x.x and the dependencies have been successfully installed.  
+A successful installation will display that python-ilorest-library-x.x.x and the dependencies have been successfully installed.  
 
 
