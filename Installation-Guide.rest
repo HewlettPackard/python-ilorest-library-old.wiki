@@ -95,7 +95,7 @@ First download the hp-sdk.zip file from the github. Next unzip hp-sdk.zip file t
 
   python setup.py sdist --formats=zip
   cd dist
-  pip install --upgrade python-proliant-sdk-0.0.1.zip
+  pip install --upgrade python-proliant-sdk-1.0.0.zip
 
 ::
 
