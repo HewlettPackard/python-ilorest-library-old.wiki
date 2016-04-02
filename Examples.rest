@@ -1,0 +1,44 @@
+**RestfulApiExamples.py** and **RedfishAPiExamples.py** modules contain a few examples for performing different iLO tasks using legacy RESTful API and Redfish API respectively. The examples in this page are legacy RESTful examples and are very similar to their  Redfish equivalents. The HP RESTful API 1.x expresses the root Uniform Resource Identifier (URI) protocol version as “**/rest/v1**”. Redfish 1.0 expresses
+the starting URI as “**/redfish/v1/**”.
+
+Redfish changes the linking between resources, for example  “**href**” is renamed to “**@odata.id**”. For more information about Redfish implementation click `here <http://www8.hp.com/h20195/v2/GetPDF.aspx/4AA6-1727ENW.pdf>`_ .
+
+
+
+The following examples can all be used as guidance for `managing iLO using iLO RESTful API </jack-g-garcia/python-ilorestful-library/blob/master/docs/Managing_HPE_Servers_Using_RESTful_API.md>`_.
+
+
+Examples
+========
+
+* `Example 1: get resource directory <Get-resource-directory>`_
+* `Example 2: get base registry <Get-base-registry>`_
+* `Example 3: change server BIOS settings <change-BIOS-setting>`_
+* `Example 4: reset the server <Reset-server>`_
+* `Example 5: enable secure boot <Enable-secure-boot>`_
+* `Example 6: revert to default BIOS settings <Revert-to-default-BIOS-setting>`_
+* `Example 7: change UEFI boot order <Change-UEFI-boot-order>`_
+* `Example 8: change temporary boot order <Change-temporary-boot-order>`_
+* `Example 9: find iLO mac address <Find-iLO-mac-address>`_
+* `Example 10: add iLO user account <Add-iLO-user-account>`_
+* `Example 11: modify iLO user account <Modify-iLO-user-account>`_
+* `Example 12: remove an iLO user account <Remove-iLO-user-account>`_
+* `Example 13: dump iLO NIC state <Dump-iLO-NIC-state>`_
+* `Example 14: create, use and delete user session <Create-use-delete-user-session>`_
+* `Example 15: set UID led <Set-UID-LED>`_
+* `Example 16: get computer details <Get-computer-details>`_
+* `Example 17: mount virtual media ISO <Mount-virtual-media-ISO>`_
+* `Example 18: set server asset tag <Set-server-asset-tag>`_
+* `Example 19: reset iLO <Reset-iLO>`_
+* `Example 20: get iLO NIC <Get-iLO-NIC>`_
+* `Example 21: set iLO NIC active <Set-iLO-NIC-active>`_
+* `Example 22: dump Integrated Management Log <Dump-Integrated-Management-Log>`_
+* `Example 23: dump iLO Event Log <Get-iLO-Event-Log>`_
+* `Example 24: clear Integrated Management Log <Clear-Integrated-Management-Log>`_
+* `Example 25: clear iLO Event Log <Clear-iLO-Event-Log>`_
+* `Example 26: configure SNMP <Configure-SNMP>`_
+* `Example 27: get schema <Get-schema>`_
+* `Example 28: set iLO time zone <Set-iLO-time-zone>`_
+* `Example 29: set iLO NTP servers <Set-iLO-NTP-servers>`_
+* `Example 30: get power metrics average <Get-power-metrics-average>`_
+* `Example 31: set license key <Set-license-key>`_

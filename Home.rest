@@ -1,0 +1,34 @@
+Python iLO RESTful Library
+===============
+
+The Python iLO RESTful library is the platform on which the HP RESTful tool was built on. It's main purpose is to simplify  the inband and outband communication to the HP RESTful API.The HPE RESTful API for iLO is a RESTful application programming interface for the management of iLO and iLO Chassis Manager based HP servers. REST (Representational State Transfer) is a web based software architectural style consisting a set of constraints that focus on a system's resource. HP REST SDK performs the basic HTTP operations GET, POST, PUT, PATCH and DELETE on resources using the HATEOS (Hypermedia as the Engine of Application) REST architecture. The API allows the clients to manage and interact with iLO through a fixed URL and several URIs. Go to the `API overview <wiki/API-Overview>`_ section for more details.
+
+Documentation
+-------------
+* `API Overview <wiki/API-Overview>`_
+* `Installation Guide <wiki/Installation-Guide>`_
+* `Quick Start <wiki/Quick-Start>`_
+* `Quick Start (Inband/Local) <wiki/Quick-Start-Local>`_
+* `Examples <wiki/Examples>`_
+* `Frequently Asked Questions <wiki/Frequently-Asked-Questions>`_
+
+Mailing list
+-------------
+
+| Join the <Google groups link> to discuss and get support from the community and team. 
+
+Get in touch with the team
+--------------------------
+
+If you have further questions, please contact the team:
+
+* `Jack Garcia <http://github.com/LumbaJack>`_
+* Matthew Kocurek
+* Prithvi Subrahmanya
+* `Tony Wang <http://github.com/injan0913>`_
+* `Willy Chen <http://github.com/catsass19>`_
+
+Contributors
+-------------
+
+Contributors are listed `here <../../python-ilorestful-library/graphs/contributors>`_.
