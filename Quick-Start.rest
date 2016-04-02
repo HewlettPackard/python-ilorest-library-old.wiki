@@ -3,11 +3,11 @@ Overall Test Structure
 
 This is a basic detailed breakdown of `quickstart.py </jack-g-garcia/python-ilorestful-library/tree/master/examples/quickstart.py>`_ examples. This will cover object creation and a simple call to the API. For more elaborate example that use the API and Python library look at the examples in `RestfulApiExamples.py </jack-g-garcia/python-ilorestful-library/tree/master/examples/RestfulApiExamples.py>`_ and `RedfishApiExamples.py </jack-g-garcia/python-ilorestful-library/tree/master/examples/RedfishApiExamples.py>`_.
 
-Make sure that hpsdk library is imported.
+Make sure that ilorest library is imported.
 
 .. code-block:: python
 
- import hpsdk
+ import ilorest
 
 ..
 
@@ -16,12 +16,12 @@ The very first thing that needs to be done for a restful request is to create a 
 Create a Redfish Object
 -----------------------
 
-A Redfish Rest object instance  is created by calling the  **redfish_client** method of the imported **hpsdk** library. The **redfish_client** method returns an instance of the Redfish RESTful client and takes as parameters iLO hostname/ ip address, user name, password, default rest prefix ('**/redfish/v1**') and other optional arguments.
+A Redfish Rest object instance  is created by calling the  **redfish_client** method of the imported **ilorest** library. The **redfish_client** method returns an instance of the Redfish RESTful client and takes as parameters iLO hostname/ ip address, user name, password, default rest prefix ('**/redfish/v1**') and other optional arguments.
 
 
 .. code-block:: python
 
-   REST_OBJ = hpsdk.redfish_client(base_url=host,username=login_account, 
+   REST_OBJ = ilorest.redfish_client(base_url=host,username=login_account, 
                                    password=login_password, default_prefix='/redfish/v1')
 ::
 
@@ -32,11 +32,11 @@ A Redfish Rest object instance  is created by calling the  **redfish_client** me
 Create a Rest Object
 ---------------------
 
-A Rest object instance is created by calling the **rest_client** method of the imported **hpsdk** library. The **rest_client** method returns an instance of the RESTful client and takes as parameters iLO hostname/ ip address, user name, password, default rest prefix ('**/rest/v1**') and other optional arguments.
+A Rest object instance is created by calling the **rest_client** method of the imported **ilorest** library. The **rest_client** method returns an instance of the RESTful client and takes as parameters iLO hostname/ ip address, user name, password, default rest prefix ('**/rest/v1**') and other optional arguments.
 
 .. code-block:: python
 
-   REST_OBJ = hpsdk.rest_client(base_url=host,username=login_account,
+   REST_OBJ = ilorest.rest_client(base_url=host,username=login_account,
                                 password=login_password, default_prefix='/rest/v1')
 
 
@@ -60,7 +60,7 @@ Please remember to call  **logout** method once the session is completed.
 Perform first Restful API operation
 -----------------------------------
 
-This is a very simple request example that shows the basic libraries involved and how to properly form the request. The following example performs a GET operation on the systems resource (/rest/v1/systems/1) using the HP Restful API for iLO. It does an HTTP GET request on the iLO SSL(HTTPS) port (typically 443 but the iLO can be configured to use another port as well). The interface is not available over open HTTP (port 80), so SSL handshake must be used.
+This is a very simple request example that shows the basic libraries involved and how to properly form the request. The following example performs a GET operation on the systems resource (/rest/v1/systems/1) using the HPE Restful API for iLO. It does an HTTP GET request on the iLO SSL(HTTPS) port (typically 443 but the iLO can be configured to use another port as well). The interface is not available over open HTTP (port 80), so SSL handshake must be used.
 
 
 After creating a Redfish/Rest object as mentioned above in `Create a Rest Object`_ section followed by a login session. 
