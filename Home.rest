@@ -23,8 +23,8 @@ Get in touch with the team
 If you have further questions, please contact the team:
 
 * `Jack Garcia <http://github.com/LumbaJack>`_
-* Matthew Kocurek <http://github.com/Yergidy>`_
-* Prithvi Subrahmanya <http://github.com/PrithviBS>`_
+* `Matthew Kocurek <http://github.com/Yergidy>`_
+* `Prithvi Subrahmanya <http://github.com/PrithviBS>`_
 * `Tony Wang <http://github.com/injan0913>`_
 * `Willy Chen <http://github.com/catsass19>`_
 
