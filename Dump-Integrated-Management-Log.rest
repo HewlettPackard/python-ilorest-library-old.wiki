@@ -48,25 +48,33 @@ Send HTTP GET request to log service IML URI(s).
 
 ::
 
-Send another GET request to IML entries URI.
+From the IML entries link response print log entry. 
+
+.. code-block:: python
+
+    def print_log_entries(log_entries):
+        for log_entry in log_entries:
+            sys.stdout.write(log_entry["Severity"] + ": Class " + str(log_entry["Oem"]["Hp"]["Class"]) + " / Code " +  str(log_entry["Oem"]["Hp"]["Code"]) + ":\t" + log_entry["Message"] + "\n")
+
+::
+
+
+Send another GET request to IML entries URI. Followed by calling the print function.
 
 .. code-block:: python
 
         for entry in tmp.dict["links"]["Entries"]:
             response = restobj.rest_get(entry["href"])
+            print_log_entries(response.dict["Items"])
 ::
 
 
-
-
-From the IML entries link response print log entry.
+Check for additional pages and display entries.
 
 .. code-block:: python
 
- for log_entry in response.dict["Items"]:
-     sys.stdout.write(log_entry["Severity"] + ": Class " + \
-                      str(log_entry["Oem"]["Hp"]["Class"]) + \
-                      " / Code " + str(log_entry["Oem"]["Hp"]["Code"]) + \
-                      ":\t" + log_entry["Message"] + "\n")
+        while 'NextPage' in response.dict["links"]:
+             response = restobj.rest_get(entry["href"] + '?page=' + str(response.dict["links"]['NextPage']['page']))
+             print_log_entries(response.dict["Items"])
 
 ::

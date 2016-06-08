@@ -42,3 +42,17 @@ Examples
 * `Example 29: set iLO NTP servers <Set-iLO-NTP-servers>`_
 * `Example 30: get power metrics average <Get-power-metrics-average>`_
 * `Example 31: set license key <Set-license-key>`_
+* `Example 32: set BIOS DHCP <Set-BIOS-DHCP>`_
+* `Example 33: set BIOS service <Set-BIOS-service>`_
+* `Example 34: set BIOS UEFI shell startup <Set-BIOS-UEFI-shell-startup>`_
+* `Example 35: set BIOS iSCSI <Set-BIOS-iSCSI>`_
+* `Example 36: set BIOS url boot file <Set-BIOS-url-boot-file>`_
+* `Example 37: set ESKM PrimaryKeyServer <Set-ESKM-primarykeyserver>`_
+* `Example 38: set ESKM username password <Set-ESKM-username-password>`_
+* `Example 39: test ESKM connection <Test-ESKM-connection>`_
+* `Example 40: reset ESKM Event Log <Reset-ESKM-Event-Log>`_
+* `Example 41: dump ESKM Event Log <Dump-ESKM-Event-Log>`_
+* `Example 42: get ESKM <Get-ESKM>`_
+* `Example 43: get encryption settings <Get-encryption-settings>`_
+* `Example 44: get logical drives <Get-logical-drives>`_
+* `Example 45: get license key <Get-license-key>`_
